@@ -1,0 +1,108 @@
+@import '../../../../../styles/variables.scss';
+
+.product-detail {
+  position: relative;
+  padding: 20px 20px 10px;
+  background: $white;
+  flex-shrink: 0;
+  cursor: pointer;
+
+  @include respondTo(mobile) {
+    padding: 10px;
+  }
+
+  .discount-badge,
+  .discount-tag {
+    @include position(absolute, 20px, null, null, 0px, 5);
+    padding: 7.5px 28px 7.5px 16px;
+    background: $error;
+    border-radius: 0;
+    clip-path: polygon(100% 0, 0 0, 0 100%, 100% 100%, 85% 50%);
+    @include font(12px, 600, $white);
+    z-index: 0;
+
+    @include respondTo(mobile) {
+      @include position(absolute, 0, null, null, 0px, 5);
+    }
+  }
+
+  .oos {
+    background: $grey-48;
+  }
+
+  .wishlist-btn {
+    @include position(absolute, 26px, 20px, null, null, 0);
+    cursor: pointer;
+
+    @include respondTo(mobile) {
+      @include position(absolute, 10px, 12px, null, null, 0);
+    }
+  }
+
+  .product-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 42px 0px 10px;
+
+    .prodct-img-wrappr {
+      width: 120px;
+      height: 120px;
+
+      .product-img {
+        width: 100%;
+        height: 100%;
+        max-width: 120px;
+        max-height: 120px;
+      }
+
+      .oos-img {
+        mix-blend-mode: luminosity;
+      }
+    }
+  }
+
+  .tat {
+    min-height: 22px;
+    margin-bottom: 8px;
+
+    .deliveryTime {
+      background-color: $delivery-days;
+      border-radius: 5px;
+      padding: 4px 8px;
+      @include flex(row, center, center);
+      @include font(12px, 600, $primary-color);
+    }
+
+    .isPrepaid {
+      background-color: $prepaid-only;
+      padding: 4px 8px;
+      border-radius: 5px;
+      @include font(12px, 600, $prepaid-text);
+    }
+  }
+
+  .product-info {
+
+    .product-title {
+      @include font(16px, 500, $black, 20px);
+      @include lineClamp(2);
+      margin-bottom: 4px;
+      min-height: 40px;
+    }
+
+    .oos-prod-name {
+      @include font(16px, 500, $grey-33, 20px);
+      opacity: 0.4;
+    }
+
+    .product-unit {
+      @include font(14px, 500, $grey-7A);
+      min-height: 16px;
+    }
+
+    .oos-unit {
+      opacity: 0.4;
+    }
+  }
+}

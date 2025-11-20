@@ -1,0 +1,143 @@
+// font family
+$font-family: 'Source Sans 3', sans-serif;
+
+// defined theme color
+$primary-color: #1C6048;
+$primary-color-1: #016931;
+$primary-color-2: #199248;
+$light-color-EA: #FFFAEA;
+$light-color-2B: #F6282B;
+$light-color-F9: #E5F8F9;
+$light-color-EE: #E9FAEE;
+$light-color-D6: #FFEFD6;
+$light-color-ED: #FCF0ED;
+$light-color-E9: #FFF2E9;
+$light-color-FB: #F5F6FB;
+$secondary-color: #FFC51B;
+$error: red;
+$red-E2: #E21F26;
+$green-25: #259929;
+$light-color-01 : #0169311A;
+$light-blue : #F2F5F9;
+$light-green : #E6F2EE;
+$coupon-applied : #1C60481A;
+
+$slabBorder: #FFEFC2;
+
+$non-servicable: #FFF3D1;
+$delivery-days: #4A950C33;
+$prepaid-only: #ff777733;
+// default font color
+$white: #ffffff;
+$black: #000000;
+$black-1: #111111;
+$black2: #010101;
+$black-3: #242424;
+$grey-2A: #2A2A2A;
+$grey-33: #333333;
+$grey-41: #414141;
+$grey-48: #484848;
+$grey-62: #626262;
+$grey-7A: #7A7A7A;
+$grey-EE: #EEEEEE;
+$grey-D7: #D7D6D6;
+$grey-CD: #CDCDCD;
+$grey-8C: #8c8c8c;
+$grey-D9: #d9e0e1;
+$grey-77: #777777;
+$grey-F4: #F4F6F6;
+$grey-63: #636973;
+$grey-3E: #3E444D;
+$prepaid-text: #a81f1f;
+$primary: #111111;
+$grey-G500: #232027;
+$grey-G200: #5b5760;
+$tradeCredit: #b2295f;
+$tradeStatus: #d9d9d933;
+$tradeActiveDot: #00f076;
+$tradeSuspendDot: #eb001b;
+$pink: #FF2D55;
+
+// Shadow
+$shadow: #0000001F;
+$shadow-1: #0000000D;
+$shadow2: #1C604812;
+$shadow3: #1016300D;
+
+$overlay-light: rgba(0, 0, 0, 0.1);
+$overlay-dark: rgba(0, 0, 0, 0.5);
+
+$active-subcategory-mobile: linear-gradient(0deg, #d8f3dc 0%, #74c69d 100%);
+
+// mixins
+@mixin respondTo($breakpoint) {
+    @if $breakpoint ==mobile {
+        @media (max-width: 1023px) {
+            @content;
+        }
+    }
+
+    @else if $breakpoint ==tablet {
+        @media (min-width: 601px) and (max-width: 1023px) {
+            @content;
+        }
+    }
+
+    @else if $breakpoint ==desktop {
+        @media (min-width: 1024px) {
+            @content;
+        }
+    }
+}
+
+@mixin lineClamp($lineAllowed: 2) {
+    display: -webkit-box;
+    -webkit-line-clamp: $lineAllowed;
+    -webkit-box-orient: vertical;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+
+// Basic flexbox container
+@mixin flex($direction: row, $justify: flex-start, $align: stretch, $wrap: nowrap) {
+    display: flex;
+    flex-direction: $direction;
+    justify-content: $justify;
+    align-items: $align;
+    flex-wrap: $wrap;
+}
+
+// Mixin for font styling
+@mixin font($size, $weight, $color: unset, $lineHeight: normal, $letterSpacing: normal, $style: normal) {
+    font-size: $size;
+    font-weight: $weight;
+    line-height: $lineHeight;
+    letter-spacing: $letterSpacing;
+    font-style: $style;
+    color: $color;
+}
+
+// Mixin for position
+@mixin position($position, $top: null, $right: null, $bottom: null, $left: null, $zIndex: null) {
+    position: $position;
+
+    @if $top !=null {
+        top: $top;
+    }
+
+    @if $right !=null {
+        right: $right;
+    }
+
+    @if $bottom !=null {
+        bottom: $bottom;
+    }
+
+    @if $left !=null {
+        left: $left;
+    }
+
+    @if $zIndex !=null {
+        z-index: $zIndex;
+    }
+}

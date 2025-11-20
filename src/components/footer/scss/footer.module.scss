@@ -1,0 +1,153 @@
+@import "../../../styles/variables.scss";
+
+.footer {
+  background-color: #106B84;
+  // background: url("../../../../public/assets/images/footer/footerBackground.png") no-repeat center center;
+  background-size: cover;
+  padding: 0 0 2rem 0;
+  margin-top: 20px;
+  @include font(16px, 500, $white);
+
+  @include respondTo(mobile) {
+    background: url("../../../../public/assets/images/footer/mobileFooterBackground.svg") no-repeat center center;
+    background-size: cover;
+  }
+
+  .footer-content {
+    @include flex(row, space-between, stretch, wrap);
+    padding-top: 75px;
+
+    @include respondTo(mobile) {
+      @include flex(column, flex-start, flex-start);
+      padding-top: 30px;
+      gap: 20px;
+    }
+
+    .footer-left {
+      @include flex(column);
+      height: 100%;
+
+      @include respondTo(mobile) {
+        order: 1;
+        align-items: flex-start;
+        text-align: left;
+      }
+
+      .footer-logo {
+        img {
+          width: 104px;
+  filter: invert(1) brightness(200%) drop-shadow(0 0 0 white);
+
+        }
+
+        @include respondTo(mobile) {
+          margin-bottom: 16px;
+        }
+      }
+
+      .footer-address-heading {
+        @include font(18px, 700, $white);
+        margin-top: auto;
+        padding-bottom: 16px;
+        padding-top: 37px;
+
+        @include respondTo(mobile) {
+          padding-top: 20px;
+        }
+      }
+
+      .footer-address {
+        margin-top: auto;
+        padding-bottom: 20px;
+      }
+    }
+
+    .footer-right {
+      @include flex(row, space-between, flex-start, wrap);
+      margin-left: 145px;
+
+      .footer-mweb-handle {
+        @include flex(row);
+        gap: 72px;
+      }
+
+      @include respondTo(mobile) {
+        order: 2;
+        margin-left: 0;
+        @include flex(row, flex-start, flex-start, wrap);
+        gap: 20px;
+      }
+
+      .footer-section {
+        margin-bottom: 1rem;
+        gap: 72px;
+
+        .heading {
+          @include font(18px, 700, $white);
+          margin-bottom: 16px;
+        }
+
+        .list {
+          list-style: none;
+          padding: 0;
+          margin: 0;
+
+          li {
+            margin-bottom: 6px;
+
+            a {
+              color: $white;
+              text-decoration: none;
+
+              &:hover {
+                text-decoration: underline;
+              }
+            }
+          }
+        }
+      }
+
+      .social-icons {
+        @include flex(row, flex-start, center, nowrap);
+        gap: 24px;
+        margin-bottom: 24px;
+      }
+
+      .payment-icons {
+        @include flex(row, flex-start, center, nowrap);
+        gap: 0.5rem;
+      }
+
+      .download-icons {
+        @include flex(row, flex-start, center, nowrap);
+        gap: 0.5rem;
+        padding-top: 16px;
+      }
+    }
+  }
+
+  .footer-border {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin: 5px 0 24px 0;
+
+    @include respondTo(mobile) {
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      margin: 20px 0 4px 0;
+    }
+  }
+
+  .footer-bottom {
+    @include flex(row, space-between, center);
+    @include font(16px, 500, $white);
+    margin: 0 0 8px 0;
+    padding-top: 1rem;
+
+    @include respondTo(mobile) {
+      @include flex(column, flex-start, flex-start);
+      @include font(14px, 500, $white);
+      gap: 12px;
+      text-align: left;
+      margin-bottom: 70px;
+    }
+  }
+}

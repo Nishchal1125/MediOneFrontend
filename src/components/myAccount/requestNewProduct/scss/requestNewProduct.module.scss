@@ -1,0 +1,116 @@
+@import "../../../../styles/variables.scss";
+
+.formContainer {
+  background-color: $white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0px 0px 5px 0px $shadow;
+
+  @include respondTo(mobile) {
+    box-shadow: 0px 0px 5px 0px $shadow;
+    padding: 20px 16px;
+  }
+
+  .formHeading {
+    @include font(20px, 600, $black);
+    margin-bottom: 20px;
+
+    @include respondTo(mobile) {
+      display: none;
+    }
+  }
+
+  .formDesc {
+    @include font(16px, 500, $grey-8C);
+    margin-bottom: 20px;
+
+    @include respondTo(mobile) {
+      @include font(14px, 400, $grey-8C);
+      margin-bottom: 16px;
+    }
+  }
+
+  .formLabel {
+    @include font(18px, 400, $black);
+    margin-bottom: 8px;
+
+    .requiredSign {
+      color: $error;
+    }
+
+    @include respondTo(mobile) {
+      @include font(16px, 500, $black);
+    }
+  }
+
+  .formGroup {
+    margin-bottom: 20px;
+  }
+
+  .formInput {
+    padding: 16px 6px;
+    border: 1px solid $grey-D9;
+    border-radius: 8px;
+    width: 100%;
+  }
+
+  .formInput::placeholder {
+    @include font(16px, 400, $grey-77);
+
+    @include respondTo(mobile) {
+      @include font(14px, 400, $grey-77);
+    }
+  }
+
+  .buttonGroup {
+    @include respondTo(mobile) {
+      padding: 12px 16px;
+      box-shadow: 0px 0px 5px 0px $shadow;
+    }
+  }
+
+  .submitButton {
+    @include font(16px, 600, $white);
+    background-color: $primary-color-1;
+    padding: 12px 40px;
+    border: none;
+    border-radius: 4px;
+    width: 100%;
+    transition: opacity 0.3 ease;
+    margin-top: 20px;
+  }
+
+  @include respondTo(mobile) {
+    .btn-container {
+      padding: 12px 16px;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      border-radius: 0;
+      z-index: 100;
+      background-color: $white;
+      border-top: 1px solid $white;
+
+      .submitButton {
+        @include font(14px, 600, $white);
+        margin-top: 0;
+        padding: 12px 0px;
+        border-radius: 4px;
+        width: 100%;
+        background: $primary-color;
+        border: none;
+      }
+    }
+  }
+
+  .buttonDisabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  .buttonActive {
+    opacity: 1;
+    cursor: pointer;
+  }
+}

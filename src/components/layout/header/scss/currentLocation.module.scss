@@ -1,0 +1,26 @@
+@import '../../../../styles/variables.scss';
+
+.currectLocaBox {
+    cursor: pointer;
+
+    @include respondTo(mobile) {
+        @include flex(column);
+        gap: 2px;
+    }
+
+    .deliveryBy {
+        @include font(16px, 600);
+    }
+
+    .line1-clamp {
+        @include lineClamp(1);
+        max-width: 160px;
+        color: $grey-7A;
+    }
+
+    .outletAddrs {
+        svg {
+            width: 20px;
+        }
+    }
+}

@@ -1,0 +1,78 @@
+@import "../../../../styles/variables.scss";
+
+.upload-container {
+  margin-bottom: 12px;
+}
+
+.upload-area {
+  border: 2px dashed $grey-D9;
+  border-radius: 8px;
+  padding: 16px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: $white;
+  min-height: 80px;
+  @include flex(column, center, center);
+  
+  &:hover {
+    border-color: #0C728A;
+    background: rgba(12, 114, 138, 0.02);
+  }
+  
+  &.drag-active {
+    border-color: #0C728A;
+    background: rgba(12, 114, 138, 0.05);
+  }
+  
+  &.error {
+    border-color: $red-E2;
+  }
+}
+
+.file-input {
+  display: none;
+}
+
+.upload-content {
+  @include flex(column, center, center);
+  gap: 8px;
+}
+
+.upload-icon {
+  font-size: 32px;
+  margin-bottom: 8px;
+  opacity: 0.6;
+}
+
+.upload-text {
+  @include font(16px, 500, $black);
+  margin-bottom: 4px;
+}
+
+.upload-subtext {
+  @include font(14px, 400, $grey-8C);
+}
+
+.uploaded-file {
+  @include flex(row, center, center);
+  gap: 12px;
+  padding: 12px;
+  background: rgba(12, 114, 138, 0.05);
+  border-radius: 8px;
+  
+  .file-icon {
+    font-size: 20px;
+  }
+  
+  .file-name {
+    @include font(14px, 500, $black);
+  }
+}
+
+.error-text {
+  @include font(14px, 400, $red-E2);
+  margin-top: 6px;
+  display: block;
+  text-align: left;
+}

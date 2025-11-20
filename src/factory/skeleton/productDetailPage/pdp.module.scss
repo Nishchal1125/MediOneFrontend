@@ -1,0 +1,72 @@
+.skeletonContainer {
+  display: flex;
+  gap: 20px;
+  margin: 20px;
+}
+
+.leftContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.bigBox {
+  width: 250px;
+  height: 250px;
+  border-radius: 12px;
+  background: #e0e0e0;
+  animation: pulse 1.5s infinite ease-in-out;
+}
+
+.smallBox {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  margin-top: 15px;
+  background: #e0e0e0;
+  animation: pulse 1.5s infinite ease-in-out;
+}
+
+.rightContainer {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.titleBox {
+  width: 60%;
+  height: 30px;
+  border-radius: 6px;
+  background: #e0e0e0;
+  animation: pulse 1.5s infinite ease-in-out;
+  margin-bottom: 10px;
+}
+
+.line {
+  width: 80%;
+  height: 20px;
+  border-radius: 6px;
+  background: #e0e0e0;
+  animation: pulse 1.5s infinite ease-in-out;
+  margin-bottom: 20px;
+}
+
+.largeBox {
+  width: 100%;
+  height: 200px;
+  border-radius: 12px;
+  background: #e0e0e0;
+  animation: pulse 1.5s infinite ease-in-out;
+}
+
+@keyframes pulse {
+  0% {
+    background-color: #e0e0e0;
+  }
+  50% {
+    background-color: #f0f0f0;
+  }
+  100% {
+    background-color: #e0e0e0;
+  }
+}

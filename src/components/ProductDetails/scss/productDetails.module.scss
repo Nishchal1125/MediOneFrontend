@@ -1,0 +1,298 @@
+@import "../../../styles/variables.scss";
+
+.productDetailsContainer {
+  @include flex(row);
+  gap: 40px;
+
+  @include respondTo(mobile) {
+    @include flex(column);
+    gap: 16px;
+  }
+}
+
+.discount-tag {
+  @include position(absolute, 18px, null, null, 0px, 5);
+  padding: 7.5px 28px 7.5px 16px;
+  background: $error;
+  border-radius: 0;
+  clip-path: polygon(100% 0, 0 0, 0 100%, 100% 100%, 85% 50%);
+  @include font(12px, 600, $white);
+  z-index: 0;
+
+  @include respondTo(mobile) {
+    @include font(10px, 600, $white);
+    padding: 6px 16px 6px 12px;
+    top: 15px;
+    left: 0;
+  }
+}
+
+.wishlist-btn {
+  @include position(absolute, 18px, 0px, null, null, 5);
+  padding: 7.5px 28px 7.5px 16px;
+  border-radius: 0;
+  clip-path: polygon(100% 0, 0 0, 0 100%, 100% 100%, 85% 50%);
+  @include font(12px, 600, $white);
+  z-index: 0;
+  cursor: pointer;
+}
+
+.productDetailsLeftSideContainer {
+  @include flex(column);
+  gap: 20px;
+
+  .productDetailsLeftTop {
+    position: relative;
+    border: 1px solid $grey-EE;
+    border-radius: 16px;
+    padding: 50px;
+    box-shadow: 0px 0px 5px $shadow3;
+
+    .productmobileImage {
+      display: none;
+    }
+
+    @include respondTo(mobile) {
+      padding: 20px;
+
+      .productmobileImage {
+        display: block;
+      }
+
+      .productDesktopImg {
+        display: block;
+        width: 100%;
+      }
+    }
+  }
+
+  .productDetailsleftbottom {
+    @include flex(row, start, center);
+    gap: 12px;
+    overflow: auto;
+    max-width: 434px;
+
+    .productDetialsLeftbottomImgWrapper {
+      border: 1px solid $grey-EE;
+      border-radius: 8px;
+      padding: 12px;
+
+      @include respondTo(mobile) {
+        padding: 8px;
+      }
+
+      .productImages {
+        cursor: pointer;
+        max-width: 60px;
+
+        @include respondTo(mobile) {
+          max-width: 48px;
+        }
+      }
+    }
+
+    .active-img {
+      border: 2px solid $primary-color;
+    }
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+}
+
+.productDetailsRightSideContainer {
+  @include flex(column, flex-start);
+  width: 100%;
+  gap: 40px;
+
+  .packagingTypeContnet {
+    @include font(16px, 600, $grey-33);
+
+    @include respondTo(mobile) {
+      font-size: 14px;
+    }
+
+    .packagingType {
+      @include font(16px, 600, $grey-7A);
+    }
+  }
+
+  @include respondTo(mobile) {
+    gap: 16px;
+  }
+}
+
+.productName {
+  @include font(28px, 600, $grey-33);
+
+  @include respondTo(mobile) {
+    font-size: 18px;
+  }
+}
+
+.productQuantity {
+  @include font(18px, 500, $grey-7A);
+
+  @include respondTo(mobile) {
+    font-size: 14px;
+  }
+}
+
+.productDetailRightTopContainer {
+  @include flex(column);
+  gap: 24px;
+
+  @include respondTo(mobile) {
+    gap: 16px;
+  }
+}
+
+.productNameRightTopContainer {
+  @include flex(column);
+  gap: 8px;
+}
+
+.deliveryStatus {
+  @include flex(row);
+  gap: 8px;
+}
+
+.deliveryTime {
+  background: $delivery-days;
+
+  .delivery {
+    @include font(14px, 600, $primary-color);
+  }
+}
+
+.prepaidOnly {
+  background: $prepaid-only;
+
+  .prepaid {
+    @include font(14px, 600, $prepaid-text);
+  }
+}
+
+.deliveryTime,
+.prepaidOnly {
+  padding: 2px 8px;
+  border-radius: 4px;
+
+  @include respondTo(mobile) {
+    @include font(12px, 400);
+    padding: 2px 6px;
+  }
+}
+
+.product-footer {
+  @include flex(row, space-between, center);
+}
+
+.productDetailMiddleWrapper {
+  border: 1px solid $light-color-EA;
+  background: $light-color-EA;
+  border-radius: 5px;
+  // padding: 12px 24px;
+  @include flex(column);
+
+  .productDetailMiddleContainer {
+    @include flex(column, center);
+  }
+}
+
+.productDetailTopBottomWrapper {
+  @include flex(row, space-between, "", center);
+
+  @include respondTo(mobile) {
+    @include flex(column, flex-start);
+    gap: 8px;
+  }
+
+  .totalproductPricing {
+    @include flex(row);
+  }
+
+  .productDiscountedPrice {
+    @include font(24px, 600, $primary-color);
+
+    @include respondTo(mobile) {
+      font-size: 18px;
+    }
+  }
+
+  .productOriginalPrice {
+    @include font(18px, 400, $grey-7A);
+
+    @include respondTo(mobile) {
+      font-size: 14px;
+    }
+  }
+}
+
+.addBtn {
+  background: $primary-color;
+  border-radius: 4px;
+  border: 1px solid $primary-color;
+  @include font(16px, 600, $white);
+  padding: 12px 40px;
+  cursor: pointer;
+
+  @include respondTo(mobile) {
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+    font-size: 14px;
+  }
+}
+
+.productDetailsRightBottomWrapper {
+  @include flex(column);
+  gap: 8px;
+}
+
+.productDescriptionHeader {
+  @include font(16px, 600, $grey-33);
+
+  @include respondTo(mobile) {
+    font-size: 14px;
+  }
+}
+
+.productDescription {
+  @include font(16px, 400, $grey-7A);
+
+  @include respondTo(mobile) {
+    font-size: 14px;
+  }
+}
+
+.notifyBtnSection {
+  @include flex(column);
+  gap: 8px;
+
+  .notifyMeBtn {
+    background: $primary-color;
+    border-radius: 4px;
+    border: 1px solid $primary-color;
+    @include font(16px, 600, $white);
+    padding: 12px 40px;
+    cursor: pointer;
+
+    @include respondTo(mobile) {
+      width: 100%;
+      text-align: center;
+      padding: 12px;
+      font-size: 14px;
+    }
+  }
+
+  .outOfStockName {
+    @include font(16px, 400, $grey-7A);
+
+    @include respondTo(mobile) {
+      font-size: 14px;
+    }
+  }
+}

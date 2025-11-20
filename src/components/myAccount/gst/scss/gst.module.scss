@@ -1,0 +1,46 @@
+@import "../../../../styles/variables.scss";
+
+.supportPopupContainer {
+  padding: 40px 24px;
+  position: relative;
+  @include flex(column);
+
+  @include respondTo(mobile) {
+    padding: 20px 20px;
+  }
+
+  .supportContainer {
+    flex: 1;
+    @include flex(column, center, center);
+    text-align: center;
+
+    .supportImage {
+      margin-bottom: 32px;
+
+      @include respondTo(mobile) {
+        margin-bottom: 16px;
+      }
+    }
+
+    .supportHeading {
+      @include font(20px, 500, $black);
+      margin: 0px;
+
+      @include respondTo(mobile) {
+        @include font(16px, 600, $black);
+      }
+    }
+
+    .chatButton {
+      text-decoration: none;
+      width: 100%;
+      cursor: pointer;
+      background-color: $primary-color;
+      padding: 12px 40px;
+      border: none;
+      border-radius: 4px;
+      @include font(16px, 600, $white);
+      margin-top: 16px;
+    }
+  }
+}

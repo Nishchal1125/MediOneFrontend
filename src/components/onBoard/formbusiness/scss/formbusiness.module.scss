@@ -1,0 +1,92 @@
+@import "../../../../styles/variables.scss";
+
+.heading{
+  @include respondTo(mobile){
+
+    padding: 0px 16px;
+  }
+}
+
+.stepConatiner {
+  @include flex(row, space-between, center);
+  margin-top: 60px;
+  margin-bottom: 40px;
+  position: relative;
+
+  .progressSegment {
+    flex: 1;
+    height: 4px;
+    background: $light-color-FB;
+    transition: background 0.3s ease;
+
+    @include respondTo(mobile) {
+      margin: 0 -16px;
+    }
+
+    &.completed {
+      background: $primary-color;
+    }
+  }
+
+  @include respondTo(mobile) {
+    margin: 32px 0;
+  }
+
+  .steps {
+    @include flex(row);
+    @include font(20px, 600, $grey-7A);
+    background-color: $light-color-FB;
+    border-radius: 60px;
+    border: none;
+    padding: 14px 18px;
+    gap: 8px;
+    z-index: 2;
+
+    @include respondTo(mobile) {
+      @include flex(column, "", center);
+      @include font(14px, 600, $grey-7A);
+      background-color: none;
+      margin: 0 16px;
+    }
+
+    &.active {
+      background: $primary-color;
+      color: $white;
+      cursor: default;
+      box-shadow: 0px 0px 12px -1px $primary-color;
+    }
+
+    &.completed {
+      background: $primary-color;
+      color: $white;
+      cursor: default;
+      opacity: 0.8;
+    }
+  }
+}
+
+.detailConatiner {
+  @include respondTo(mobile) {
+    @include flex(row, space-between, center);
+    padding: 0px 16px;
+    margin-top: 8px;
+    margin-bottom: 32px;
+  }
+
+  .details {
+    @include respondTo(mobile) {
+      @include font(14px, 600, $grey-7A);
+    }
+
+    &.active {
+      color: $primary-color;
+      cursor: default;
+    }
+
+    &.completed {
+      color: $primary-color;
+      cursor: default;
+      opacity: 0.8;
+    }
+  }
+}

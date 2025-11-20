@@ -1,0 +1,139 @@
+@import "../../../styles/variables.scss";
+
+.contactContainer {
+  @include flex(column);
+  padding: 150px 0 50px 0;
+  @include respondTo(mobile) {
+    padding: 140px 0 32px 0;
+  }
+}
+
+.mainContainer {
+  @include flex(row, "", start);
+  gap: 24px;
+
+  @include respondTo(mobile) {
+    @include flex(column);
+    gap: 16px;
+  }
+
+  .first {
+    @include flex(column);
+    padding: 20px 16px 40px 16px;
+    border: 1px solid $grey-EE;
+    border-radius: 12px;
+    box-shadow: 0px 4px 8px 0px $shadow;
+    width: 100%;
+    gap: 12px;
+
+    @include respondTo(mobile) {
+      padding: 12px 15px 20px 15px;
+      gap: 8px;
+      width: 100%;
+    }
+
+    .contact {
+      @include font(20px, 600, $black);
+      padding-bottom: 16px;
+      border-bottom: 1px solid $grey-EE;
+
+      @include respondTo(mobile) {
+        @include font(16px, 600, $black);
+        padding-bottom: 8px;
+      }
+    }
+
+    .box {
+      @include flex(column);
+    }
+
+    .content {
+      @include flex(row, start, center);
+      gap: 8px;
+
+      .call {
+        @include font(16px, 500, $grey-77);
+
+        @include respondTo(mobile) {
+          @include font(14px, 500, $grey-77);
+        }
+      }
+    }
+
+    .text {
+      @include font(18px, 500, $black);
+      padding: 8px 16px 8px 27px;
+      text-decoration: none;
+
+      @include respondTo(mobile) {
+        @include font(14px, 500, $black);
+      }
+
+      .text-CIN {
+        @include font(16px, 400, $black);
+        margin-top: 4px;
+
+        @include respondTo(mobile) {
+          @include font(14px, 400, $black);
+          margin-top: 8px;
+        }
+      }
+    }
+  }
+
+  .second {
+    @include flex(column);
+    padding: 20px;
+    border: 1px solid $grey-EE;
+    border-radius: 12px;
+    box-shadow: 0px 4px 8px 0px $shadow;
+    width: 100%;
+    gap: 20px;
+
+    .formFieldContainer {
+      @include flex(column);
+      gap: 8px;
+
+      .form-label {
+        @include font(16px, 400, $black);
+
+        @include respondTo(mobile) {
+          @include font(16px, 500, $black);
+        }
+
+        .asterisk {
+          color: $red-E2;
+        }
+      }
+
+      .formInput {
+        padding: 16px 16px;
+        border: 1px solid $grey-D9;
+        border-radius: 8px;
+        width: 100%;
+
+        @include respondTo(mobile) {
+          padding: 10px 16px;
+        }
+      }
+
+      .errorText {
+        @include font(12px, "", $red-E2);
+      }
+    }
+
+    .submitButton {
+      @include font(16px, 600, $white);
+      background-color: $primary-color;
+      padding: 10px 40px;
+      border: none;
+      border-radius: 5px;
+      width: 100%;
+
+      @include respondTo(mobile) {
+        @include font(14px, 600, $white);
+        padding: 8px 40px;
+      }
+    }
+  }
+}

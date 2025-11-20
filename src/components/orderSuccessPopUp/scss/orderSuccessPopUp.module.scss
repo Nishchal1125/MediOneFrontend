@@ -1,0 +1,23 @@
+@import "../../../styles/variables.scss";
+
+.popContainer {
+  @include flex(column, flex-start, center);
+  margin-bottom: 46px;
+  gap: 10px;
+
+  .heading {
+    @include font(24px, 500, $black);
+
+    @include respondTo(mobile) {
+      @include font(20px, 600, $black);
+    }
+  }
+
+  .msg {
+    @include font(18px, 500, $grey-7A);
+
+    @include respondTo(mobile) {
+      @include font(16px, 600, $grey-7A);
+    }
+  }
+}

@@ -1,0 +1,139 @@
+@import "../../../../../../styles/variables.scss";
+
+.addNewOutletWrapper {
+  @include flex(column);
+  gap: 28px;
+
+  @include respondTo(mobile) {
+    gap: 16px;
+  }
+}
+
+.outletNavigationContainer {
+  @include flex(row, "", center);
+  gap: 12px;
+
+  .outletNavigaitonContent {
+    @include font(18px, 600);
+
+    @include respondTo(mobile) {
+      @include font(14px, 600);
+    }
+  }
+
+  @include respondTo(mobile) {
+    @include flex(column);
+    gap: 8px;
+  }
+}
+
+.outletLocaitonContainer {
+  @include flex(column);
+  gap: 20px;
+  padding: 20px;
+
+  @include respondTo(mobile) {
+    padding: 16px;
+    gap: 12px;
+  }
+}
+
+.formFieldContainer {
+  @include flex(column);
+  gap: 8px;
+
+  @include respondTo(mobile) {
+    gap: 6px;
+  }
+}
+
+.addressTypeList {
+  @include flex(row);
+  gap: 16px;
+
+  @include respondTo(mobile) {
+    @include flex(row);
+    gap: 10px;
+  }
+}
+
+.form-label {
+  @include font(18px, 400, $black);
+
+  @include respondTo(mobile) {
+    @include font(14px, 400, $black);
+  }
+}
+
+.addressTypeButton {
+  @include flex(row, "", center);
+  gap: 4px;
+  padding: 13px 32px;
+  background-color: $light-color-FB;
+  border: 1px solid $light-color-FB;
+  border-radius: 60px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+
+  .addressFieldContent {
+    @include font(16px, 500, $grey-48);
+
+    @include respondTo(mobile) {
+      @include font(14px, 500, $grey-48);
+    }
+  }
+
+  @include respondTo(mobile) {
+    width: 100%;
+    @include flex(row, "", center);
+    gap: 2px;
+    padding: 4px 7px;
+  }
+
+  .itemhoverIconhide {
+    display: none;
+  }
+}
+
+.addressTypeButton:hover {
+  background: $primary-color;
+
+  .addressFieldContent {
+    color: $white;
+  }
+  .itemIcon {
+    display: none;
+  }
+  .itemhoverIconhide {
+    display: block;
+  }
+}
+
+.formInput {
+  padding: 16px 6px;
+  border: 1px solid $grey-D9;
+  border-radius: 8px;
+  width: 100%;
+
+  @include respondTo(mobile) {
+    padding: 12px 6px;
+  }
+}
+
+.outletDetailsWrapper,
+.outletFinancialDetailsWrapper {
+  border: 1px solid $grey-EE;
+  box-shadow: 12px 26px 50px $shadow2;
+  border-radius: 16px;
+
+  @include respondTo(mobile) {
+    box-shadow: 6px 12px 20px $shadow2;
+  }
+}
+
+.rowContainer {
+  @include respondTo(mobile) {
+    @include flex(column);
+    gap: 8px;
+  }
+}

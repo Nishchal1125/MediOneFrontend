@@ -1,0 +1,296 @@
+@import "../../../styles/variables.scss";
+
+.wishlistText {
+  @include font(28px, 600, $black);
+}
+
+.catLeftSection {
+  padding: 24px 0;
+  background-color: $white;
+  border: 1px solid $grey-EE;
+  border-radius: 16px;
+  box-shadow: 0px 0px 10px 0px $shadow3;
+  margin-bottom: 34px;
+
+  @include respondTo(mobile) {
+    padding: 0;
+    background-color: $white;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    margin-bottom: 0;
+    height: 100%;
+  }
+
+  .subHeading {
+    @include font(18px, 700, $black-1);
+    padding-left: 20px;
+    margin-bottom: 16px;
+
+    @include respondTo(mobile) {
+      display: none;
+    }
+  }
+
+  .categoryContainer {
+    @include respondTo(mobile) {
+      @include flex(column, flex-start, stretch);
+      gap: 15px;
+    }
+
+    .itemsContainer {
+      @include respondTo(mobile) {
+        width: 100%;
+      }
+
+      .item {
+        @include flex(row, flex-start, center);
+        @include font(16px, 500, $black-1);
+        gap: 8px;
+        text-decoration: none;
+        white-space: normal;
+        padding-left: 16px;
+        width: 100%;
+        cursor: pointer;
+        transition: all 0.3s ease;
+
+        &:hover {
+          background-color: lighten($light-color-EA, 2%);
+        }
+
+        @include respondTo(mobile) {
+          @include flex(column, center, center);
+          @include font(14px, 400, $grey-7A);
+          gap: 4px;
+          padding: 8px 0px;
+          text-align: center;
+          border-radius: 8px;
+          width: 100%;
+        }
+
+        .imgWrapper {
+          @include flex(row, center, center);
+          background-color: $light-color-EA;
+          border-radius: 50%;
+          padding: 8px;
+          margin: 12px 0;
+          overflow: hidden;
+
+          flex-shrink: 0;
+
+          @include respondTo(mobile) {
+            background: transparent;
+            border-radius: 0;
+            margin: 0;
+            width: 48px;
+            height: 48px;
+            margin: 0 8px;
+          }
+
+          .itemImage {
+            object-fit: contain;
+            border-radius: 50%;
+
+            @include respondTo(mobile) {
+              object-fit: contain;
+              width: 32px;
+              height: 32px;
+              border-radius: 0;
+              flex-shrink: 0;
+            }
+          }
+        }
+        .itemName {
+          white-space: normal;
+          padding: 16.5px 0;
+          word-break: break-word;
+          flex: 1;
+
+          @include respondTo(mobile) {
+            @include font(14px, 400, $grey-7A);
+            white-space: normal;
+            padding: 0;
+            word-break: break-word;
+            text-align: center;
+            max-width: 100%;
+          }
+        }
+
+        &.active {
+          background-color: $light-color-EA;
+          border-right: 3px solid $secondary-color;
+          animation-timing-function: ease-out;
+          animation-duration: 300ms;
+
+          @include respondTo(mobile) {
+            background: $active-subcategory-mobile;
+            border-right: none;
+
+            .itemName {
+              @include font(14px, 600, $primary-color);
+            }
+
+            .imgWrapper {
+              @include respondTo(mobile) {
+                width: 40px;
+                height: 40px;
+                border-radius: 87px;
+                background: transparent;
+                margin: 0 auto;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-shrink: 0;
+
+                .itemImage {
+                  width: 32px;
+                  height: 32px;
+                  border-radius: 50%;
+                  flex-shrink: 0;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.leftBannerContainer {
+  @include flex(row, start, center);
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+
+  @include respondTo(mobile) {
+    display: none;
+  }
+
+  .img {
+    box-shadow: 0px 0px 10px 0px $shadow3;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    margin: 0;
+    border-radius: 0;
+  }
+}
+
+// .mobileLayout {
+//   @include flex(row, flex-start, flex-start);
+//   gap: 0;
+//   padding: 0;
+// }
+
+.mobileSidebar {
+  width: 80px;
+  padding: 0 8px;
+  flex-shrink: 0;
+  overflow-y: auto;
+  background-color: $white;
+  border-right: 1px solid $grey-EE;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+
+  .subCategoryContainer {
+    @include flex(column, flex-start, stretch);
+
+    .itemsContainer {
+      width: 100%;
+      gap: 15px;
+
+      .productContainer,
+      .active {
+        @include flex(column, center, center);
+        @include font(14px, 400, $grey-7A);
+        gap: 4px;
+        padding: 8px 0px;
+        text-align: center;
+        border-radius: 8px;
+        width: 100%;
+        cursor: pointer;
+
+        img {
+          object-fit: contain;
+          width: 32px;
+          height: 32px;
+          border-radius: 0;
+          flex-shrink: 0;
+        }
+
+        .itemName {
+          @include font(14px, 400, $grey-7A);
+          white-space: normal;
+          padding: 0;
+          word-break: auto-phrase;
+          text-align: center;
+          max-width: 100%;
+        }
+      }
+
+      .active {
+        background: $active-subcategory-mobile;
+
+        .itemName {
+          @include font(14px, 600, $primary-color);
+        }
+      }
+    }
+  }
+}
+
+.mobileProducts {
+  flex: 1;
+  height: 100%;
+  overflow-y: auto;
+  padding: 0 12px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.head {
+  @include font(24px, 600, $black);
+  margin-top: 32px;
+
+  @include respondTo(mobile) {
+    @include font(18px, 600, $black);
+    margin-top: 16px;
+  }
+}
+
+.msg {
+  @include font(18px, 500, $grey-7A);
+
+  @include respondTo(mobile) {
+    @include font(14px, 400, $grey-7A);
+  }
+}
+
+.continue-shop {
+  @include font(16px, 600, $white);
+  padding: 12px 200px;
+  border: none;
+  background-color: $primary-color;
+  border-radius: 4px;
+  margin-top: 20px;
+  margin-bottom: 100px;
+
+
+  @include respondTo(mobile) {
+    @include font(14px, 600, $white);
+    padding: 10px 40px;
+     margin-top: 16px;
+  }
+}

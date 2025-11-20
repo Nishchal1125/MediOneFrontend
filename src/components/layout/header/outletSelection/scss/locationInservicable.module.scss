@@ -1,0 +1,53 @@
+@import '../../../../../styles/variables.scss';
+
+.non-servicable-text {
+    @include font(20px, 600, $black);
+    margin-top: 40px;
+}
+
+.non-servicable-locatin {
+    @include font(16px, 400, $grey-7A);
+    margin-top: 4px;
+}
+
+.static-supp-txt {
+    @include font(14px, 400, $grey-48);
+    margin-bottom: 8px;
+}
+
+.cities-list {
+    @include flex();
+    gap: 20px;
+    max-width: 465px;
+    overflow: auto;
+
+    @include respondTo(mobile) {
+        width: 100%;
+        max-width: unset;
+        display: grid;
+        grid-template-columns: auto auto auto;
+        max-height: 300px;
+        grid-column-gap: 10px;
+        grid-row-gap: 12px;
+        justify-content: unset;
+        align-items: unset;
+    }
+
+    &::-webkit-scrollbar {
+        display: none;
+    }
+
+    .cities-card {
+        padding: 9px 5px;
+        background-color: $non-servicable;
+        border-radius: 8px;
+        min-width: 92px;
+        width: 100%;
+        cursor: pointer;
+        @include flex(column, center, center);
+
+        .city-name {
+            @include font(12px, 400, $black);
+        }
+    }
+}

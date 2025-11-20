@@ -1,0 +1,172 @@
+@import "../../../../../styles/variables.scss";
+
+.dropdownWrapper {
+  position: relative;
+
+  .dropdownOverlay {
+    @include respondTo(mobile) {
+      display: block;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: $overlay-dark;
+      z-index: 12;
+    }
+  }
+
+  .dropdownToggle {
+    @include font(14px, 500, $grey-48);
+    background: $light-color-FB;
+    border: 1px solid $grey-EE;
+    border-radius: 60px;
+    padding: 14.5px 22.5px;
+    text-align: left;
+    cursor: pointer;
+
+    @include respondTo(mobile) {
+      @include font(12px, 500, $grey-48);
+      padding: 8px 10px;
+    }
+
+    &.open {
+      border-color: $primary-color;
+    }
+  }
+
+  .dropdownMenu {
+    position: absolute;
+    top: 110%;
+    left: 0;
+    width: 360px;
+    background: $white;
+    border: 1px solid $grey-EE;
+    border-radius: 16px;
+    box-shadow: 0 4px 8px $overlay-light;
+    z-index: 10;
+
+    @include respondTo(mobile) {
+      width: 100%;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      top: auto;
+      max-height: 70vh;
+      border-radius: 16px 16px 0 0;
+      overflow-y: auto;
+      z-index: 13;
+    }
+
+    .dropdownHeader {
+      @include flex(row, space-between, center);
+      padding: 12px 20px;
+      border-bottom: 1px solid $grey-EE;
+
+      .heading {
+        @include font(16px, 500, $black);
+      }
+
+      .clearAll {
+        @include font(16px, 500, $primary-color);
+        cursor: pointer;
+      }
+    }
+  }
+
+  .section {
+    @include flex(row, center);
+
+    .selectList {
+      @include flex(column);
+      padding: 12px 12px;
+      padding-right: 0px;
+      border-right: 1px solid $grey-EE;
+      max-width: 110px;
+      width: 100%;
+      gap: 12px;
+
+      .selectText {
+        @include font(16px, 400, $black);
+        @include lineClamp(1);
+        cursor: pointer;
+        padding-right: 12px;
+        border-right: 2px solid transparent;
+        transition: all 0.2s ease;
+        position: relative;
+        z-index: 1;
+
+        &:hover {
+          color: $primary-color;
+        }
+
+        @include respondTo(mobile) {
+          @include font(14px, 400, $black);
+        }
+
+        &.activeSection {
+          @include font(16px, 600, $primary-color);
+          border-right-color: $primary-color;
+
+          @include respondTo(mobile) {
+            @include font(14px, 600, $primary-color);
+          }
+        }
+      }
+    }
+
+    .dropdownList {
+      @include flex(column);
+      padding: 12px 20px;
+      max-height: 250px;
+      flex: 1;
+      overflow-y: auto;
+      gap: 12px;
+
+      .dropdownItem {
+        @include flex(row, space-between, center);
+        gap: 8px;
+        cursor: pointer;
+        flex: 2;
+
+        &:first-child {
+          margin-top: 0;
+        }
+
+        .optionText {
+          @include font(16px, 400, $black);
+
+          @include respondTo(mobile){
+            @include font(14px, 400, $black);
+          }
+        }
+
+        .checkBox {
+          cursor: pointer;
+          accent-color: $primary-color;
+        }
+      }
+    }
+  }
+
+  .dropdownFooter {
+    padding: 0px 20px;
+
+    .applyBtn {
+      @include font(16px, 600, $white);
+      width: 100%;
+      padding: 9px;
+      background: $primary-color;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-top: 16px;
+      margin-bottom: 12px;
+
+      &:hover {
+        background: darken($primary-color, 5%);
+      }
+    }
+  }
+}

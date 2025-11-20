@@ -1,0 +1,151 @@
+@import "../../../styles/variables.scss";
+
+.faqPageContainer {
+  @include flex(column);
+  padding: 125px 0px;
+  gap: 40px;
+  @include respondTo(mobile) {
+    padding: 32px 0px;
+  }
+}
+.faqAccordionList {
+  @include flex(column);
+  gap: 16px;
+  .faqAccordian {
+    @include flex(row, space-between, center);
+    border-radius: 16px;
+    gap: 64px;
+    background: $light-blue;
+    cursor: pointer;
+    .accrodianInner {
+      background: $light-green;
+      padding: 20px 24px;
+    }
+    .faqTittle {
+      @include font(24px, 500, $black);
+      @include respondTo(mobile) {
+        @include font(16px, 500, $black);
+      }
+    }
+  }
+  .faqAccordianAfterClick {
+    @include flex(row, space-between, center);
+    border-radius: 16px;
+    gap: 64px;
+    background: $light-green;
+    .faqTittle {
+      @include font(24px, 500, $black);
+      @include respondTo(mobile) {
+        @include font(16px, 600, $black);
+        min-width: fit-content;
+      }
+    }
+  }
+  .accrodianPading {
+    padding: 24px 28px;
+    border-radius: 16px;
+    transition: all 0.3s ease;
+    @include respondTo(mobile) {
+      padding: 20px 24px;
+      border-radius: 12px;
+    }
+  }
+
+  .afterClickAccordian {
+    background: $light-green;
+    @include flex(column);
+    gap: 20px;
+  }
+  .defaultAccordian {
+    background: $light-blue;
+  }
+}
+.accordion-button {
+  padding: 20px 16px !important;
+  @include flex(row, space-between, center);
+  @include font(16px, 600, $black !important);
+}
+.accordian-bodyText {
+  @include font(16px, 400, $grey-48);
+}
+.accordion-body {
+  padding: 8px 16px;
+}
+
+// +++++++++++++++++++++++
+.afterClickAccordian {
+  .afterClickAccordiantittle {
+    @include flex(column);
+    gap: 20px;
+
+    .accordinainnerHeadingClick {
+      cursor: pointer;
+      border-radius: 8px;
+      background: $white;
+      padding: 16px 24px;
+      @include flex(column);
+    }
+    .innerAccordiantittle {
+      cursor: pointer;
+      border-radius: 8px;
+      background: $white;
+      padding: 16px 24px;
+      @include flex(column);
+    }
+
+    .accordianinnerHead {
+      cursor: pointer;
+      border-radius: 8px;
+      background: $white;
+      padding: 16px 24px;
+      @include flex(column, space-between, center);
+      gap: 8px;
+      .acordionClick {
+        @include flex(row, space-between, center);
+        background: transparent;
+        outline: none;
+        border: none;
+        width: 100%;
+        padding: 0px;
+      }
+      .accordian-bodyText {
+        @include font(16px, 400, $grey-48);
+        @include respondTo(mobile) {
+          @include font(14px, 400, $grey-48);
+        }
+      }
+    }
+
+    .accordianinnerHeadingImg {
+      cursor: pointer;
+      border-radius: 8px;
+      background: $white;
+      padding: 16px 24px;
+      @include flex(row, space-between, center);
+      .accordianBtn {
+        background: transparent;
+        outline: none;
+        border: none;
+        width: 100%;
+        @include flex(row, space-between, center);
+        .heading {
+          @include font(18px, 600, $black);
+        }
+      }
+      .acordionClick {
+        @include flex(column);
+      }
+      .rotateIcon {
+        transform: rotate(180deg);
+        transition: transform 0.3s ease;
+      }
+    }
+  }
+
+  .heading {
+    @include font(18px, 600, $black);
+    @include respondTo(mobile) {
+      @include font(16px, 600, $black);
+    }
+  }
+}

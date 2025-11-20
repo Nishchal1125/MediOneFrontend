@@ -1,0 +1,112 @@
+@import '../../../../styles/variables.scss';
+
+// Modal Styles
+.modal-overlay {
+    @include position(fixed, 0, null, null, 0, 1040);
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.6);
+    @include flex(row, center, center, unset);
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+
+    .modal-content {
+        background-color: $white;
+        border-radius: 12px;
+        width: 100%;
+        max-width: 500px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        transform: translateY(0);
+        transition: transform 0.3s ease;
+
+        @include respondTo(mobile) {
+            width: 90%;
+        }
+
+        @include respondTo(tablet) {
+            width: 80%;
+        }
+    }
+
+    .modal-content-bottom {
+        background-color: $white;
+        border-radius: 12px 12px 0px 0px;
+        width: 100%;
+        @include position(absolute, null, null, null, null, unset);
+        max-width: 500px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        transform: translateY(0);
+        transition: transform 0.3s ease;
+
+        @include respondTo(mobile) {
+            margin: 0px 16px;
+            width: unset;
+            border-radius: 12px;
+        }
+    }
+
+    .modal-content-Payment-width{
+     max-width: 524px;
+    }
+
+    .modal-content-coupon-width {
+        max-width: 700px;
+    }
+
+    .modal-content-variable-width {
+        max-width: 387px;
+    }
+
+    .modal-content-login-width {
+        max-width: 945px;
+
+        @include respondTo(mobile) {
+            width: 100%;
+            border-radius: 0px;
+            top: 0;
+            bottom: 0;
+            max-width: none;
+            @include position(absolute, null, null, null, null, unset);
+        }
+    }
+
+    .locationModalMaxWidth {
+        max-width: 600px;
+    }
+
+    .profileCanvasContent {
+        border-radius: 0px;
+        max-width: 476px;
+        height: 100%;
+    }
+
+    .modal-close {
+        background: none;
+        border: none;
+        @include position(absolute, 6px, 6px, null, null, 2);
+        cursor: pointer;
+    }
+
+    .modal-footer {
+        margin-top: 2rem;
+
+        button {
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+
+            &:hover {
+                background-color: #0056b3;
+            }
+        }
+    }
+}
+
+.profileCanvasOverlay {
+    right: 0;
+    justify-content: flex-end;
+    align-items: start;
+}

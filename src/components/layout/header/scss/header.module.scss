@@ -1,0 +1,89 @@
+@import "../../../../styles/variables.scss";
+
+.headerBg {
+  @include position(fixed, 0, 0, null, 0, 1030);
+  background-color: $white;
+  border-radius: 0px 0px 40px 40px;
+  box-shadow: 0px 4px 8px 0px #0000001a;
+  background: $white;
+
+  .container-fluid {
+    height: 100px;
+    @include flex(row, space-between, center, unset);
+
+    @include respondTo(mobile) {
+      padding: 16px;
+      width: 100%;
+      height: auto;
+    }
+
+    .menuNavBar {
+      @include flex(row, space-between, center, unset);
+      grid-gap: 10px;
+      height: 100%;
+
+      @include respondTo(mobile) {
+        @include flex(column, normal, flex-start, unset);
+        width: 100%;
+      }
+
+      .logoLocationFlex {
+        @include flex(row, normal, center, unset);
+        gap: 14px;
+        width: 35%;
+        height: 100%;
+
+        @include respondTo(mobile) {
+          justify-content: space-between;
+          width: 100%;
+          gap: 8px;
+        }
+
+        .logoPosition {
+          width: 74px !important;
+          object-fit: contain;
+          position: relative !important;
+
+          @include respondTo(mobile) {
+            width: 55px !important;
+          }
+        }
+      }
+
+      .right-content-desktop {
+        width: 75%;
+        height: 100%;
+        @include flex(row, flex-end, center, unset);
+
+        @include respondTo(mobile) {
+          width: 100%;
+        }
+
+        .right-flexed-cntnr {
+          @include flex(row, flex-end, center, unset);
+          gap: 10px;
+          height: 100%;
+
+          @include respondTo(mobile) {
+            width: 100%;
+            @include flex(column-reverse, flex-end, center, unset);
+          }
+        }
+      }
+    }
+  }
+}
+
+.addShadow {
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+// .isMobileShow {
+//     @include position(fixed, null, null, 0, null, 99);
+//     width: 100%;
+//     padding: 0.5rem;
+//     background-color: $white;
+//     border-top-left-radius: 10px;
+//     border-top-right-radius: 10px;
+//     box-shadow: 5px -7px 12px 1px rgb(235 98 31 / 35%);
+// }

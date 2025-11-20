@@ -1,0 +1,240 @@
+@import "../../../../styles/variables.scss";
+
+.myOrder {
+  padding: 20px;
+  box-shadow: 0 2px 6px $shadow;
+  border-radius: 16px;
+
+  @include respondTo(mobile) {
+    padding: 0px;
+    border-radius: 0px;
+    box-shadow: none;
+    gap: 16px;
+  }
+
+  .title {
+    @include font(18px, 600, $black);
+    margin-bottom: 1rem;
+  }
+
+  .filters {
+    @include flex(row, flex-start, center, wrap);
+    gap: 8px;
+    margin-bottom: 1rem;
+
+    @include respondTo(mobile) {
+      gap: 12px;
+    }
+
+    select {
+      border: 1px solid $grey-48;
+      border-radius: 24px;
+      padding: 8px 16px;
+      background: $white;
+      cursor: pointer;
+      @include font(14px, 500, $grey-33);
+    }
+  }
+
+  .tableWrapper {
+    overflow-x: auto;
+
+    table {
+      border-collapse: separate;
+      border-spacing: 0 16px;
+    }
+
+    thead {
+      background: $white;
+
+      .heading {
+        @include font(14px, 600, $primary-color);
+        text-align: left;
+        padding: 20px 20px;
+        white-space: nowrap;
+        border-top: 1px solid $grey-EE;
+        border-bottom: 1px solid $grey-EE;
+      }
+
+      .heading:first-child {
+        border-top-left-radius: 8px;
+        border-bottom-left-radius: 8px;
+        border-left: 1px solid $grey-EE;
+      }
+      .heading:last-child {
+        border-top-right-radius: 8px;
+        border-bottom-right-radius: 8px;
+        border-right: 1px solid $grey-EE;
+      }
+    }
+
+    tbody {
+      tr {
+        transition: background 0.2s ease;
+        cursor: pointer;
+
+        .dataRow {
+          @include font(14px, 400, $black);
+          padding: 20px 20px;
+          text-align: left;
+          vertical-align: middle;
+          white-space: nowrap;
+
+          background: $white;
+          border-top: 1px solid $grey-EE;
+          border-bottom: 1px solid $grey-EE;
+        }
+
+        .dataRow:first-child {
+          border-top-left-radius: 8px;
+          border-bottom-left-radius: 8px;
+          border-left: 1px solid $grey-EE;
+        }
+        .dataRow:last-child {
+          border-top-right-radius: 8px;
+          border-bottom-right-radius: 8px;
+          border-right: 1px solid $grey-EE;
+        }
+
+        &:hover td {
+          background: $light-color-FB;
+        }
+      }
+    }
+
+    .priceColumn {
+      text-align: left !important;
+    }
+  }
+
+  @include respondTo(mobile) {
+    .card {
+      @include flex(column, space-between);
+      padding: 12px 16px;
+      border: 1px solid $grey-EE;
+      border-radius: 8px;
+      margin-bottom: 16px;
+      gap: 4px;
+
+      .orderDetails {
+        @include flex(row, space-between, center);
+        @include font(14px, 600, $black);
+
+        .id {
+          @include font(16px, 500, $black);
+        }
+        .status {
+          @include font(11px, 600, $grey-48);
+          padding: 4px 8px;
+          border-radius: 4px;
+          background-color: #1c60481a;
+        }
+
+        .statusContainer {
+          @include flex(row, space-between);
+          gap: 8px;
+        }
+      }
+
+      .date {
+        .fullDate {
+          padding: 4px 0px;
+          @include font(14px, 400, $grey-7A);
+        }
+      }
+
+      .payment {
+        @include flex(row, space-between, center);
+
+        .paid {
+          padding: 4px 0px;
+          @include font(14px, 500, $primary-color);
+        }
+
+        .amount {
+          @include flex(row, space-between, center);
+          gap: 8px;
+
+          padding: 4px 0px;
+          @include font(14px, 500, $black);
+        }
+      }
+    }
+  }
+}
+
+.mobileNoOutletText {
+  @include font(18px, 500, $grey-48);
+}
+
+.dropdownToggle {
+  background: $white;
+  border: 1px solid $grey-EE;
+  border-radius: 8px;
+  padding: 12px 16px;
+  color: $black;
+
+  &:hover {
+    background: $white;
+    border: 1px solid $grey-EE;
+    color: $black;
+  }
+
+  &.show,
+  &:active,
+  &:focus,
+  &:not(:disabled):not(.disabled):active {
+    background: $white !important;
+    color: $black !important;
+    border: 1px solid $grey-EE !important;
+    box-shadow: none !important;
+  }
+}
+
+@keyframes skeleton-loading {
+  0% {
+    background-color: #e3e3e3;
+  }
+  100% {
+    background-color: $grey-F4;
+  }
+}
+
+.skeletonTableWrapper {
+  .skeletonTable {
+    margin-top: 20px;
+  }
+
+  .skeletonRow {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+
+  .skeletonCell {
+    height: 25px;
+    border-radius: 6px;
+    animation: skeleton-loading 1s linear infinite alternate;
+  }
+}
+
+.skeletonMobileWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  .skeletonMobileCard {
+    padding: 12px;
+    border-radius: 12px;
+    background: $white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+  }
+
+  .skeletonLine {
+    height: 14px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    animation: skeleton-loading 1s linear infinite alternate;
+  }
+}

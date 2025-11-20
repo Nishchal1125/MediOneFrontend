@@ -1,0 +1,77 @@
+@import "../../../../styles/variables.scss";
+
+.bulk-add-Pdpcontainer {
+  padding: 12px 24px;
+}
+
+.bulk-add-container {
+  padding: 12px 16px;
+}
+
+.bulk-add-container,
+.bulk-add-Pdpcontainer {
+  background: $light-color-EA;
+  border-radius: 5px;
+  margin: 10px 0px 0px;
+
+  .variants-list {
+    @include flex(column);
+
+    .variant-item {
+      @include flex(row, space-between, center);
+
+      &:not(:last-child) {
+        border-bottom: 1px solid $slabBorder;
+        margin-bottom: 9px;
+        padding-bottom: 9px;
+      }
+
+      .variant-price {
+        @include font(14px, 600, $grey-41);
+        @include lineClamp(1);
+
+        @include respondTo(mobile) {
+          @include font(12px, 600, $grey-41);
+        }
+      }
+
+      .bulk-add-btn {
+        @include font(16px, 600, $primary-color);
+        background: transparent;
+        border: none;
+        border-radius: 4px;
+        padding: 0;
+        cursor: pointer;
+        transition: all 0.2s ease;
+        text-transform: uppercase;
+      }
+    }
+  }
+}
+
+.oos-slabs {
+  opacity: 0.4;
+}
+
+@include respondTo(mobile) {
+  .bulk-add-container {
+    position: relative;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    padding: 8px 14px;
+  }
+
+  .variants-list {
+    width: 100%;
+  }
+
+  .variant-item {
+    gap: 20px;
+    width: 100%;
+  }
+
+  .bulk-add-btn {
+    @include font(14px, 600);
+  }
+}

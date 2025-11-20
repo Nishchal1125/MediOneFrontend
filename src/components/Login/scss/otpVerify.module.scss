@@ -1,0 +1,128 @@
+@import "../../../styles/variables.scss";
+
+.formStyle-otp-cntnr {
+  width: 100%;
+  padding: 40px;
+
+  @include  respondTo(mobile){
+    padding: 0;
+  }
+
+  .otp-form-innr {
+    .top {
+      @include flex(column, start, center);
+
+      .log {
+        @include font(28px, 600, $black);
+        margin-top: 28px;
+      }
+    }
+
+    .middle {
+      @include flex(column, center, center);
+      margin-top: 48px;
+
+      .secndry-header {
+        @include font(20px, 600);
+        margin-bottom: 8px;
+      }
+
+      .supportive {
+        @include flex(row, center, center);
+        gap: 8px;
+
+        .supportive-text {
+          @include respondTo(mobile) {
+            @include font(16px, 400, $grey-7A);
+            text-align: center;
+          }
+        }
+        .edit {
+          @include font(14px, 400, $primary-color);
+          cursor: pointer;
+
+          @include respondTo(mobile){
+            margin-left: 8px;
+          }
+
+        }
+        .pencilIcon{
+          margin-left: 4px;
+        }
+      }
+    }
+
+    .otp-input-prnt {
+      margin: 27px 0px;
+
+      .passcodeWrappr {
+        grid-gap: 12px;
+        justify-content: center;
+
+        .otpInput {
+          background: $white;
+          border-radius: 8px;
+          @include font(18px, 600);
+          cursor: text;
+          outline: 0;
+          height: 44px;
+          width: 44px !important;
+          border: 1px solid $primary-color;
+        }
+
+        .otp_input_error {
+          border: 1px solid $error;
+        }
+      }
+
+      .centerieee {
+        margin-top: 10px;
+        text-align: center;
+        color: $error;
+      }
+    }
+  }
+
+  .timer-prnt-div {
+    @include flex(row, center, center, nowrap);
+    gap: 12px;
+
+    .otp-timing {
+      @include font(16px, 400, $grey-48);
+    }
+  }
+
+  .didnot-text-div {
+    margin-top: 9px;
+    @include flex(row, center, center);
+
+    @include respondTo(mobile){
+      @include font(14px, 600, $primary-color);
+      margin-top: 12px;
+    }
+
+    .ren {
+      color: $primary-color;
+      cursor: pointer;
+    }
+
+    .d-none {
+      display: none;
+    }
+  }
+
+  .btn-top-verify {
+    margin-top: 20px;
+
+    .verify-btn {
+      width: 100%;
+      padding: 12px 180px;
+      border-radius: 4px;
+      @include font(16px, 600, $white);
+      background-color: $primary-color-1;
+      border: none;
+      outline: none;
+      padding: 15px;
+    }
+  }
+}

@@ -1,0 +1,236 @@
+@import "../../../../styles/variables.scss";
+
+.top {
+  @include flex(column, start, center);
+
+  .log {
+    @include font(28px, 600, $black);
+    margin-top: 28px;
+  }
+}
+
+.middle {
+  @include flex(column, start, start);
+  padding: 40px;
+
+  @include respondTo(mobile) {
+    @include flex(column, center, center);
+    padding: 0;
+  }
+
+  .msg {
+    @include font(16px, 400, $grey-7A);
+    margin-top: 8px;
+    margin-bottom: 16px;
+
+    @include respondTo(mobile) {
+      @include font(14px, 400, $grey-7A);
+    }
+  }
+
+  .inputContainer {
+    width: 100%;
+    position: relative;
+    @include flex();
+
+    .icon {
+      @include flex(row, flex-start, center);
+      @include font(18px, 500, $grey-48);
+      gap: 4px;
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      pointer-events: none;
+    }
+
+    .countryCode {
+      margin-left: 4px;
+    }
+
+    .input {
+      @include font(18px, 500, $grey-48);
+      padding: 16px;
+      padding-left: 80px;
+      border: 1px solid $grey-EE;
+      border-radius: 8px;
+      width: 100%;
+    }
+  }
+
+  .refferal {
+    @include font(16px, 500, $primary-color);
+    @include flex("", flex-end);
+    width: 100%;
+    margin-top: 8px;
+
+    .referaltext {
+      cursor: pointer;
+    }
+
+    @include respondTo(mobile) {
+      @include font(14px, 500, $primary-color);
+    }
+  }
+
+  .referralCntr {
+    @include flex(column);
+    width: 100%;
+    gap: 8px;
+    margin-top: 16px;
+
+    .referralCode {
+      @include font(18px, 400, $black);
+    }
+
+    .inputRefr {
+      @include font(18px, 500, $grey-48);
+      padding: 16px;
+      border: 1px solid $grey-EE;
+      border-radius: 8px;
+      width: 100%;
+    }
+  }
+
+  .captchaContainer {
+    @include flex(row, space-between, start);
+    width: 100%;
+    margin-top: 20px;
+
+    @include respondTo(mobile) {
+      @include flex(column, space-between, start);
+      gap: 20px;
+    }
+
+    .captcha-refresh-box {
+      @include flex(column, space-between);
+      gap: 12px;
+
+      @include respondTo(mobile) {
+        @include flex(row, space-between, center);
+        gap: 20px;
+        width: 100%;
+      }
+
+      .refresh {
+        @include font(14px, 400, $grey-48);
+        @include flex(row, center, center);
+        gap: 10px;
+        cursor: pointer;
+
+        @include respondTo(mobile) {
+          padding: 12px 18px;
+        }
+      }
+    }
+
+    .verify-box {
+      @include flex(row, space-between, start);
+      gap: 16px;
+
+      @include respondTo(mobile) {
+        @include flex(row, space-between, center);
+        width: 100%;
+      }
+
+      .verify-input-error {
+        @include flex(column);
+        gap: 8px;
+      }
+    }
+
+    .captchaBox {
+      @include font(20px, 700);
+      @include flex(row, center, center);
+      background-color: #cdeff0;
+      padding: 8px 25px;
+      letter-spacing: 3px;
+      user-select: none;
+      width: 150px;
+
+      @include respondTo(mobile) {
+        width: 206px;
+      }
+    }
+
+    .captchaInput {
+      @include font(16px, 400, $grey-48);
+      padding: 12px 0;
+      padding-left: 16px;
+      border: 1px solid $grey-D9;
+      border-radius: 8px;
+      width: 152px;
+
+      @include respondTo(mobile) {
+        width: 206px;
+      }
+    }
+
+    .error-div {
+      @include flex(row, start, center);
+      gap: 4px;
+    }
+
+    .verifyBtn {
+      @include font(16px, 600, $primary-color);
+      padding: 8px 25px;
+      background: $white;
+      border: 1px solid $primary-color;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+  }
+
+  .tick {
+    @include flex(row, center, center);
+    gap: 4px;
+    margin-top: 16px;
+
+    @include respondTo(mobile) {
+      margin-top: 8px;
+      align-self: start;
+    }
+  }
+
+  .continuebtn {
+    @include font(16px, 600, $white);
+    margin-top: 20px;
+    cursor: pointer;
+    background-color:  #106B84;
+    border-radius: 4px;
+    padding: 12px 0px;
+    width: 100%;
+    border-radius: 4px;
+    // background-color: $primary-color-1;
+    border: none;
+  }
+
+  .skipbtn {
+    @include font(14px, 500, $grey-7A);
+    width: 100%;
+    border: none;
+    background-color: $white;
+    margin-top: 12px;
+  }
+
+  .err {
+    @include font(12px, 400, $red-E2);
+    align-self: start;
+    margin-top: 4px;
+  }
+
+  .consent {
+    @include flex(row, center, start);
+    margin-top: 8px;
+    gap: 8px;
+
+    .consent-tick {
+      accent-color: $primary-color;
+      cursor: pointer;
+    }
+
+    .consent-text {
+      @include font(12px, 400, $black);
+    }
+  }
+}

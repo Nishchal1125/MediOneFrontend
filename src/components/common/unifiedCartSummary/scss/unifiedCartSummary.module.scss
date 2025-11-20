@@ -1,0 +1,214 @@
+@import "../../../../styles/variables.scss";
+
+.checkoutContainer {
+  padding: 20px;
+  background-color: $white;
+  border-radius: 20px;
+  box-shadow: 0px 0px 5px 0px $shadow;
+
+  @include respondTo(mobile) {
+    padding: 12px;
+    border-radius: 12px;
+  }
+
+  .checkoutTop {
+    .checkoutHeaderContainer {
+      @include flex(row, start, center);
+      gap: 8px;
+      margin-bottom: 16px;
+
+      .amountIcon {
+        @include flex(row, center, center);
+        padding: 4px 1px;
+      }
+
+      .totalAmountText {
+        @include flex(row, center, center);
+        @include font(20px, 500, $black-1);
+
+        @include respondTo(mobile) {
+          @include font(16px, 600, $black-1);
+        }
+      }
+    }
+
+    .savingContainer {
+      background: $light-color-01;
+      border-radius: 4px;
+      padding: 8px 0;
+      text-align: center;
+      margin: 16px 0;
+
+      .savingText {
+        @include font(16px, 700, $primary-color-1);
+
+        @include respondTo(mobile) {
+          @include font(14px, 700);
+        }
+      }
+    }
+
+    .couponsApplied {
+      border-radius: 4px;
+      padding: 8px 16px;
+      background: $light-color-01;
+      margin-bottom: 16px;
+      @include font(14px, 700, $primary-color-1);
+
+      @include respondTo(mobile) {
+        @include font(12px, 700, $primary-color-1);
+        text-align: center;
+      }
+    }
+
+    .priceCalcContainer {
+      padding: 16px;
+      border: 1px solid $grey-EE;
+      border-radius: 8px;
+      @include flex(column, space-between);
+      gap: 9px;
+
+      @include respondTo(mobile) {
+        padding: 12px;
+        gap: 8px;
+      }
+
+      .priceCalcFlexRow {
+        @include flex(row, space-between, center);
+
+        .priceType {
+          @include font(16px, 500, $grey-48);
+
+          @include respondTo(mobile) {
+            @include font(14px, 500);
+          }
+        }
+
+        .priceAmount {
+          @include font(16px, 600, $black-1);
+
+          @include respondTo(mobile) {
+            @include font(14px, 600);
+          }
+        }
+
+        .deliveryCharges {
+          color: $black-1;
+        }
+
+        .freeDelivery {
+          color: $primary-color-1;
+        }
+      }
+
+      .totalAmountContainer {
+        border-top: 1.13px solid $grey-EE;
+        padding-top: 9px;
+
+        @include respondTo(mobile) {
+          padding-top: 8px;
+        }
+      }
+    }
+  }
+
+  .checkoutLink {
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: none;
+    }
+  }
+
+  .checkoutBtnContainer {
+    width: 100%;
+    background-color: $primary-color-1;
+    padding: 10px 0;
+    text-align: center;
+    border-radius: 4px;
+    margin-top: 24px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    @include respondTo(mobile) {
+      padding: 12px;
+      margin-top: 16px;
+    }
+
+    .checkoutBtn {
+      @include font(16px, 600, $white);
+      text-decoration: none;
+
+      @include respondTo(mobile) {
+        @include font(14px, 600);
+      }
+    }
+
+    &:hover {
+      background-color: $primary-color;
+    }
+
+    &:active {
+      transform: scale(0.98);
+    }
+
+    &.checkoutBtnDisabled {
+      cursor: not-allowed;
+      opacity: 0.6;
+      background-color: $grey-D9;
+
+      &:hover {
+        background-color: $grey-D9;
+      }
+
+      &:active {
+        transform: none;
+      }
+    }
+  }
+}
+
+.checkoutContainerMobile {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: $white;
+  padding: 12px 16px;
+  box-shadow: 0px -2px 10px rgba(0, 0, 0, 0.1);
+  z-index: 100;
+
+  .checkoutBtnMobile {
+    width: 100%;
+    background-color: $primary-color-1;
+    padding: 12px;
+    text-align: center;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    @include font(16px, 600, $white);
+    transition: all 0.3s ease;
+
+    &:hover {
+      background-color: $primary-color;
+    }
+
+    &:active {
+      transform: scale(0.98);
+    }
+
+    &.checkoutBtnDisabled {
+      cursor: not-allowed;
+      opacity: 0.6;
+      background-color: $grey-D9;
+
+      &:hover {
+        background-color: $grey-D9;
+      }
+
+      &:active {
+        transform: none;
+      }
+    }
+  }
+}

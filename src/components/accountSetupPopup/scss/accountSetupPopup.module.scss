@@ -1,0 +1,37 @@
+@import "../../../styles/variables.scss";
+
+.mainContainer {
+    @include flex(column, space-between, center);
+    padding: 32px;
+    border-radius: 24px;
+    background-color: $white;
+
+    @include respondTo(mobile) {
+        padding: 24px 16px;
+        border-radius: 16px;
+    }
+
+    .img {
+        margin-bottom: 16px;
+    }
+
+    .question {
+        @include font(20px, 600, $black);
+        margin-bottom: 12px;
+        text-align: center;
+
+        @include respondTo(mobile) {
+            @include font(18px, 600, $black);
+            margin-bottom: 8px;
+        }
+    }
+
+    .message {
+        @include font(16px, 500, $grey-7A);
+        text-align: center;
+
+        @include respondTo(mobile) {
+            @include font(14px, 500, $grey-7A);
+        }
+    }
+}

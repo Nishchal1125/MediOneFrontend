@@ -1,0 +1,56 @@
+@import "../../../styles/variables.scss";
+
+.datePicker {
+  @include font(14px, 500, $grey-48);
+  padding: 8px 16px;
+  border: 1px solid $grey-EE;
+  border-radius: 24px;
+  background-color: $white;
+  display: inline-block;
+  text-align: center;
+  position: relative;
+
+  @include respondTo(mobile) {
+    @include font(12px, 500, $grey-48);
+    padding: 8px 12px;
+    white-space: nowrap;
+  }
+
+  &:focus {
+    outline: none;
+    border-color: $grey-EE;
+  }
+}
+
+.reactDatepicker {
+  border: none;
+}
+
+.reactDatepickerDay {
+  border-radius: 8px;
+}
+
+.datePickerContainer {
+  position: relative;
+  display: inline-block;
+}
+
+.datePickerWrapper {
+  position: absolute;
+  top: 100%;
+  margin-top: 8px;
+  z-index: 10;
+}
+
+.alignLeft {
+  left: 0;
+}
+
+.alignRight {
+  right: 0;
+}
+
+.centerAlign {
+  left: 50%;
+  transform: translateX(-50%);
+}

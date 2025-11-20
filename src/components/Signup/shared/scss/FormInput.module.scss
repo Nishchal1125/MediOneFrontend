@@ -1,0 +1,41 @@
+@import "../../../../styles/variables.scss";
+
+.input-container {
+  margin-bottom: 12px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 16px 20px;
+  border: 1.5px solid $grey-D9;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 400;
+  color: $black;
+  background: $white;
+  transition: all 0.3s ease;
+  
+  &:focus {
+    border-color: #0C728A;
+    box-shadow: 0 0 0 3px rgba(12, 114, 138, 0.1);
+  }
+  
+  &::placeholder {
+    color: $grey-8C;
+  }
+  
+  &.error {
+    border-color: $red-E2;
+  }
+  
+  &:disabled {
+    background: $grey-F4;
+    cursor: not-allowed;
+  }
+}
+
+.error-text {
+  @include font(14px, 400, $red-E2);
+  margin-top: 6px;
+  display: block;
+}

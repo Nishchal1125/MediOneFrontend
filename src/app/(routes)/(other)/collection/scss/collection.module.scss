@@ -1,0 +1,14 @@
+@import "../../../../../styles/variables.scss";
+
+.collectionContainer {
+  width: 100%;
+  position: relative;
+
+  img {
+    position: relative;
+    top: -90px;
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}

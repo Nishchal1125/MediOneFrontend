@@ -1,0 +1,125 @@
+@import "../../../../../../styles/variables.scss";
+
+.outletLocaitonContainer {
+  @include flex(column);
+  gap: 20px;
+  padding: 20px;
+
+  .outletContent {
+    @include font(20px, 500);
+
+    @include respondTo(tablet) {
+      @include font(18px, 500);
+    }
+
+    @include respondTo(mobile) {
+      @include font(16px, 500);
+    }
+  }
+
+  @include respondTo(mobile) {
+    padding: 16px;
+    gap: 12px;
+  }
+}
+
+.formFieldContainer {
+  @include flex(column);
+  gap: 8px;
+
+  @include respondTo(mobile) {
+    gap: 6px;
+  }
+}
+
+.form-label {
+  @include font(18px, 400, $black);
+
+  @include respondTo(tablet) {
+    @include font(16px, 400, $black);
+  }
+
+  @include respondTo(mobile) {
+    @include font(14px, 400, $black);
+  }
+}
+
+.addressTypeList {
+  @include flex(row);
+  gap: 16px;
+
+  @include respondTo(mobile) {
+    // @include flex(row);
+    gap: 10px;
+  }
+}
+
+.addressTypeButton {
+  @include flex(row, "", center);
+  gap: 4px;
+  padding: 12px 32px;
+  background-color: $light-color-FB;
+  border: 1px solid $light-color-FB;
+  border-radius: 60px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+
+  .addressFieldContent {
+    @include font(16px, 500, $grey-48);
+
+    @include respondTo(mobile) {
+      @include font(14px, 500, $grey-48);
+    }
+  }
+
+  .itemhoverIconhide {
+    display: none;
+  }
+
+  @include respondTo(mobile) {
+    width: 100%;
+    justify-content: center;
+    padding: 12px 20px;
+  }
+}
+
+.addressTypeButton:hover {
+  background: $primary-color;
+
+  .addressFieldContent {
+    color: $white;
+  }
+}
+
+.formInput {
+  padding: 16px 6px;
+  border: 1px solid $grey-D9;
+  border-radius: 8px;
+  width: 100%;
+
+  @include respondTo(mobile) {
+    padding: 12px 6px;
+  }
+}
+
+.submitButton {
+  @include font(16px, 600, $white);
+  background-color: $primary-color-1;
+  padding: 12px 40px;
+  border: none;
+  border-radius: 4px;
+  width: 100%;
+  transition: opacity 0.3s ease;
+  margin-top: 20px;
+
+  @include respondTo(tablet) {
+    padding: 12px 30px;
+    @include font(15px, 600, $white);
+  }
+
+  @include respondTo(mobile) {
+    padding: 10px 20px;
+    @include font(14px, 600, $white);
+    margin-top: 16px;
+  }
+}

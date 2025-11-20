@@ -1,0 +1,90 @@
+@import "../../../../../styles/variables.scss";
+
+.search_prnt {
+  @include respondTo(mobile) {
+    width: 100%;
+  }
+
+  .search_position-relative {
+    position: relative;
+
+    .seach-control {
+      width: auto;
+      padding: 14px 21px;
+      padding-left: 42px;
+      border: 1px solid $grey-D7;
+      border-radius: 50px;
+      outline: none;
+
+      @include respondTo(mobile) {
+        width: 100%;
+      }
+    }
+
+    .seach-control::placeholder {
+      @include font(14px, 400, $grey-CD);
+    }
+
+    .searchIcon {
+      width: unset !important;
+      height: unset !important;
+      @include position(
+        absolute !important,
+        16px !important,
+        null,
+        null,
+        18px !important,
+        unset
+      );
+    }
+  }
+}
+
+.customeDropDown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  background: $white;
+  @include flex(column);
+  gap: 12px;
+  // padding: 4px 0px 4px 0px;
+  border: 1px solid $grey-EE;
+  box-shadow: 0px 0px 8px $shadow;
+  border-radius: 12px;
+  max-height: 400px;
+  overflow: auto;
+
+  .content {
+    @include flex(column);
+    // gap: 16px;
+    // padding: 10px 20px;
+
+    .timing {
+      @include flex(row);
+      //   border-bottom: 1px solid $grey-EE;
+      // padding: 0px 0px 12px 0px;
+      white-space: normal;
+      word-break: break-word;
+      padding: 6px 16px;
+      cursor: pointer;
+      gap: 8px;
+
+      &:first-child {
+        padding-top: 10px;
+      }
+      &:last-child{
+        padding-bottom: 10px;
+      }
+
+      &:hover {
+        background-color: $grey-EE;
+      }
+
+      .time {
+        @include font(16px, 400, $black);
+      }
+    }
+  }
+}

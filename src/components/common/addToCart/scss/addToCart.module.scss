@@ -1,0 +1,178 @@
+@import "../../../../styles/variables.scss";
+
+.price-section {
+  @include flex(column, center);
+  padding: 0px;
+
+  .current-price {
+    @include font(18px, 700, $primary-color-2);
+  }
+
+  .original-price {
+    @include font(14px, 500, $grey-7A);
+    text-decoration: line-through;
+  }
+}
+
+.oos-price {
+  opacity: 0.4;
+}
+
+.row-priceSection {
+  @include flex(row, space-between, center);
+  gap: 8px;
+  padding: 0px;
+
+  .current-price {
+    @include font(24px, 600, $primary-color);
+  }
+
+  .original-price {
+    @include font(18px, 400, $grey-7A);
+    text-decoration: line-through;
+  }
+}
+
+.atPerPrice {
+  @include font(14px, 500, $grey-7A);
+  margin-top: 4px;
+}
+
+.priceContainer {
+  @include flex(row, space-between, baseline);
+  gap: 8px;
+  padding: 0px;
+
+  .current-price {
+    @include font(24px, 600, $primary-color);
+  }
+
+  .original-price {
+    @include font(18px, 400, $grey-7A);
+    text-decoration: line-through;
+  }
+}
+
+.priceBtnWrapper {
+  @include flex(row, space-between, start);
+  width: 100%;
+}
+
+.wishlistPriceBtnWrapper {
+  @include flex(row, space-between);
+  width: 100%;
+}
+
+.add-component {
+  .add-btn,
+  .wishListCart {
+    background: $primary-color;
+    border-radius: 4px;
+    outline: none;
+    border: none;
+    padding: 10px 45px;
+    cursor: pointer;
+    @include font(14px, 600, $white);
+
+    &:hover {
+      background: $primary-color-1;
+    }
+  }
+
+  .wishListCart {
+    padding: 12px 37px;
+  }
+
+  .oos-addCart {
+    border: 2px solid $primary-color;
+    color: $primary-color;
+    border-radius: 4px;
+    padding: 6px 21px;
+    @include flex(row, center, center);
+    gap: 4px;
+    cursor: pointer;
+
+    svg {
+      display: block;
+    }
+  }
+
+  .oos-addCart-alert {
+    border: 2px solid $primary-color;
+    color: $primary-color;
+    border-radius: 4px;
+    padding: 6px 21px;
+    @include flex(row, center, center);
+    gap: 4px;
+
+    svg {
+      display: block;
+    }
+  }
+}
+
+.quantity-controls {
+  @include flex(row, center, center);
+  background: $white;
+  border: 1px solid $primary-color;
+  border-radius: 4px;
+  overflow: hidden;
+
+  .quantity-btn {
+    background: $primary-color;
+    border: none;
+    @include flex(row, center, center);
+    cursor: pointer;
+    transition: background 0.2s ease;
+    @include font(18px, 600, $white);
+
+    &:hover:not(:disabled) {
+      background: $primary-color-1;
+    }
+
+    &:active:not(:disabled) {
+      background: $primary-color-2;
+    }
+
+    &:disabled {
+      background: $grey-7A;
+      color: $grey-62;
+      cursor: not-allowed;
+    }
+
+    &.decrease {
+      border-right: 1px solid $white;
+    }
+
+    &.increase {
+      border-left: 1px solid $white;
+    }
+  }
+
+  .quantity-display {
+    @include font(14px, 600, $primary-color);
+    text-align: center;
+    @include flex(row, center, center);
+  }
+}
+
+@include respondTo(mobile) {
+  .add-component {
+    .add-btn,
+    .quantity-controls {
+      width: 120px;
+      height: 36px;
+    }
+
+    .add-btn {
+      @include font(14px, 600, $white);
+      padding: 10px;
+    }
+  }
+}
+
+.disabledAddBtn {
+  pointer-events: none;
+  cursor: not-allowed;
+  opacity: 0.3;
+}

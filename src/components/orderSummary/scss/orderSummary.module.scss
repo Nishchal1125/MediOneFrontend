@@ -1,0 +1,619 @@
+@import "../../../styles/variables.scss";
+
+.orderSummary {
+  @include respondTo(mobile) {
+    position: relative;
+  }
+
+  .header {
+    @include flex(row, space-between, center);
+    @include font(28px, 600, $black);
+
+    @include respondTo(mobile) {
+      @include flex(row, space-between, center);
+    }
+
+    .downloadOpt {
+      @include flex(row, center, center);
+      gap: 16px;
+
+      .downloadBtnCN {
+        @include font(16px, 500, $primary-color);
+        @include flex(row, center);
+        background: $white;
+        border: 1px solid $primary-color;
+        border-radius: 4px;
+        padding: 10px 40px;
+      }
+
+      .cnDropdown {
+        @include font(16px, 500, $primary-color);
+        background: $white;
+        border: 1px solid $primary-color;
+        border-radius: 4px;
+        padding: 10px 20px;
+        cursor: pointer;
+        outline: none;
+
+        &:hover {
+          background: rgba($primary-color, 0.05);
+        }
+
+        .itemOption {
+          @include font(14px, 400, $black);
+          padding: 8px;
+        }
+      }
+    }
+  }
+
+  .orderId {
+    @include font(24px, 500, $black);
+    margin: 16px 0 24px 0;
+
+    @include respondTo(mobile) {
+      @include font(18px, 500, $black);
+      margin: 12px 0;
+    }
+  }
+
+  .mainContent {
+    @include flex(row, flex-start, flex-start);
+    gap: 20px;
+    margin-top: 20px;
+
+    .left {
+      flex: 2;
+    }
+
+    .right {
+      flex: 1;
+    }
+  }
+
+  .card {
+    background: $white;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0px 5px rgba($black, 0.12);
+
+    @include respondTo(mobile) {
+      padding: 16px;
+    }
+
+    .cardTitle {
+      @include font(18px, 600, $black);
+      @include flex(row);
+      margin-bottom: 12px;
+      gap: 8px;
+
+      @include respondTo(mobile) {
+        @include font(16px, 600, $black);
+      }
+    }
+
+    .cardTitle2 {
+      @include flex(row, center, center);
+      margin-bottom: 0px;
+    }
+
+    .address {
+      border-radius: 8px;
+      border: 1px solid $grey-EE;
+      padding: 16px 20px;
+
+      .outlet-name {
+        @include font(16px, 500, $black);
+        margin-bottom: 4px;
+      }
+
+      .address-details {
+        @include font(14px, 400, $grey-77);
+
+        @include respondTo(mobile) {
+          @include font(12px, 400, $grey-77);
+        }
+      }
+    }
+
+    .top {
+      @include flex(row, space-between, center);
+      margin-bottom: 16px;
+
+      .top-length {
+        @include font(16px, 600, $grey-7A);
+
+        @include respondTo(mobile) {
+          @include font(16px, 600, $grey-7A);
+        }
+
+        .top-length-data {
+          @include font(16px, 600, $black);
+
+          @include respondTo(mobile) {
+            @include font(16px, 600, $black);
+          }
+        }
+      }
+
+      .end {
+        @include flex(row);
+        @include font(16px, 600, $white);
+        padding: 6px 20px;
+        background-color: $primary-color-1;
+        border-radius: 4px;
+        gap: 10px;
+        cursor: pointer;
+
+        @include respondTo(mobile) {
+          @include font(12px, 600, $white);
+          padding: 5px 10px;
+          gap: 4px;
+        }
+      }
+    }
+
+    .itemsList {
+      .item {
+        @include flex(row, space-between, center);
+        padding: 25px 0;
+        border-bottom: 1px solid $grey-D7;
+        border-bottom-style: dashed;
+        gap: 56px;
+
+        @include respondTo(mobile) {
+          padding: 20px 0;
+          gap: 30px;
+        }
+
+        &:first-child {
+          padding-top: 0px;
+        }
+
+        &:last-child {
+          border-bottom: none;
+          padding-bottom: 0px;
+        }
+
+        .itemImg {
+          overflow: hidden;
+          object-fit: contain;
+          border: 1px solid $grey-D7;
+          border-radius: 10px;
+          flex-shrink: 0;
+        }
+
+        .section-left {
+          @include flex(row, space-between, center);
+          gap: 16px;
+
+          @include respondTo(mobile) {
+            gap: 12px;
+          }
+        }
+
+        .itemDetails {
+          @include flex(column, space-between);
+          gap: 12px;
+
+          .name {
+            @include font(16px, 500, $grey-2A);
+            @include lineClamp(1);
+            width: 400px;
+
+            @include respondTo(mobile) {
+              @include font(14px, 500, $grey-2A);
+              @include lineClamp(2);
+              width: unset;
+            }
+          }
+
+          .weight {
+            @include font(14px, 400, $grey-7A);
+
+            @include respondTo(mobile) {
+              @include font(14px, 500, $grey-7A);
+            }
+          }
+
+          @include respondTo(mobile) {
+            @include flex(column, space-between, start);
+            gap: 0px;
+          }
+        }
+
+        .gap {
+          @include flex(column, space-between, flex-end);
+          gap: 10px;
+        }
+
+        .right-section {
+          @include respondTo(mobile) {
+            @include flex(row, space-between, center);
+            white-space: nowrap;
+          }
+        }
+
+        .qty-container {
+          @include flex(column, flex-start, flex-start);
+          gap: 4px;
+          font-size: 14px;
+
+          @include respondTo(mobile) {
+            gap: 2px;
+            font-size: 12px;
+          }
+        }
+
+        .price-wrapper {
+          @include flex(column, flex-end, flex-end);
+          gap: 4px;
+
+          @include respondTo(mobile) {
+            gap: 2px;
+          }
+        }
+
+        .right-section {
+          @include respondTo(mobile) {
+            min-width: auto;
+            width: fit-content;
+          }
+        }
+
+        .qty {
+          @include font(14px, 700, $grey-7A);
+
+          @include respondTo(mobile) {
+            white-space: nowrap;
+          }
+
+          color: $primary-color-1;
+        }
+
+        .qtyGap {
+          @include flex(row, null, center);
+          gap: 10px;
+        }
+
+        .price {
+          @include font(14px, 700, $black);
+          @include flex(column, space-between, flex-end);
+
+          @include respondTo(mobile) {
+            @include font(16px, 600, $primary-color);
+            white-space: nowrap;
+          }
+        }
+      }
+    }
+
+    .detailsList {
+      padding: 0;
+      margin: 0;
+
+      .right-content {
+        @include flex(row, space-between);
+        margin: 20px 0;
+
+        @include font(16px, 600, $black);
+
+        @include respondTo(mobile) {
+          @include font(14px, 600, $black);
+          margin: 9px 0;
+          gap: 32px;
+        }
+
+        .price-group {
+          @include flex(row, flex-start, center);
+          gap: 5px;
+        }
+
+        .left-content {
+          @include font(16px, 500, $grey-48);
+
+          @include respondTo(mobile) {
+            @include font(14px, 500, $grey-48);
+          }
+
+          .infoIconWrapper {
+            position: relative;
+            display: inline-block;
+            cursor: pointer;
+
+            .tooltip {
+              position: absolute;
+              bottom: 100%;
+              left: 50%;
+              transform: translateX(-50%);
+              opacity: 0;
+              visibility: hidden;
+              transition: opacity 0.2s ease-in-out,
+                visibility 0.2s ease-in-out;
+              z-index: 10;
+              pointer-events: none;
+
+              .tooltopContent {
+                @include font(14px, 600, $white);
+                background-color: $grey-48;
+                text-align: center;
+                padding: 6px 8px;
+                border-radius: 2px;
+                white-space: nowrap;
+
+                @include respondTo(mobile) {
+                  @include font(12px, 600, $white);
+                }
+              }
+
+              .tooltipArrow {
+                position: absolute;
+                top: 100%;
+                left: 50%;
+                transform: translateX(-50%);
+                width: 0;
+                height: 0;
+                border-left: 4px solid transparent;
+                border-right: 4px solid transparent;
+                border-top: 4px solid $grey-48;
+              }
+            }
+
+            &:hover .tooltip {
+              opacity: 1;
+              visibility: visible;
+            }
+          }
+        }
+
+        &.total {
+          font-weight: 600;
+          border-top: 1.13px solid $grey-EE;
+          padding-top: 9px;
+        }
+
+        &.free {
+          @include font(16px, 600, $primary-color-1);
+        }
+
+        @include respondTo(mobile) {
+          &:first-child {
+            margin: 0px;
+          }
+        }
+
+        &:last-child {
+          margin: 0px;
+        }
+      }
+    }
+  }
+
+  .delivery-details {
+    @include font(18px, 600, $grey-33);
+    @include flex(row);
+    margin-bottom: 16px;
+    gap: 8px;
+
+    @include respondTo(mobile) {
+      @include font(16px, 600, $grey-33);
+      margin-bottom: 12px;
+    }
+  }
+
+  .bill-details {
+    border: 1px solid $grey-EE;
+    border-radius: 8px;
+    padding: 0px 16px 16px 16px;
+
+    @include respondTo(mobile) {
+      padding: 16px 12px;
+    }
+  }
+
+  .downloadBtn {
+    @include font(16px, 500, $white);
+    @include flex(row, center);
+    background: $primary-color-1;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 40px;
+  }
+
+  @include respondTo(mobile) {
+    .mainContent {
+      @include flex(column);
+      gap: 0;
+
+      .left,
+      .right {
+        flex: unset;
+        width: 100%;
+      }
+    }
+
+    .large-list {
+      margin-bottom: 20px;
+    }
+
+    .btn-container {
+      @include flex(row, space-between, center);
+      padding: 12px 16px;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      border-radius: 0;
+      z-index: 100;
+      background-color: $white;
+      box-shadow: 0px -2px 4px 0px $shadow-1;
+      gap: 16px;
+
+      .downloadBtnCN {
+        @include font(14px, 600, $primary-color);
+        padding: 12px 30px;
+        background-color: $white;
+        border: 1px solid $primary-color;
+        border-radius: 4px;
+        cursor: pointer;
+        outline: none;
+        flex: 1;
+        text-align: center;
+
+        &:hover {
+          background: rgba($primary-color, 0.05);
+        }
+
+        option {
+          @include font(13px, 400, $black);
+        }
+      }
+
+      .downloadBtn {
+        @include font(14px, 600, $white);
+        padding: 12px 20px;
+        border-radius: 4px;
+        flex: 1;
+      }
+
+      .selectWrapper {
+        flex: 1;
+        border: 1px solid $primary-color;
+        border-radius: 4px;
+        overflow: hidden;
+        background: $white;
+
+        .cnDropdownMobile {
+          width: 100%;
+          padding: 12px 15px;
+          border: none;
+          background: transparent;
+          font-size: 14px;
+          color: $primary-color;
+        }
+      }
+    }
+  }
+}
+
+.selectWrapper {
+  flex: 1;
+  border: 1px solid $primary-color;
+  border-radius: 4px;
+  overflow: hidden;
+  background: $white;
+
+  .cnDropdownMobile {
+    width: 100%;
+    padding: 12px 20px;
+    border: none;
+    background: transparent;
+    @include font(14px, 400, $primary-color);
+  }
+}
+
+.test2 {
+  @include flex(row);
+  text-align: end;
+  white-space: normal;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+
+.text-strikethrough {
+  text-decoration: line-through;
+}
+
+.weight-flex {
+  @include flex(row, flex-start, center);
+  gap: 8px;
+  flex-wrap: nowrap;
+}
+
+.qty-container-mobile {
+  @include flex(column, flex-start, flex-start);
+  gap: 4px;
+  width: 100%;
+}
+
+.qty-row-mobile {
+  @include flex(row, flex-start, center);
+  flex-wrap: nowrap;
+  gap: 8px;
+  white-space: nowrap;
+  width: 100%;
+  @include font(13px, 500, inherit);
+}
+
+.qty-row-large {
+  @include flex(row, flex-start, center);
+  flex-wrap: nowrap;
+  gap: 8px;
+  white-space: nowrap;
+  width: 100%;
+  @include font(14px, 500, inherit);
+}
+
+.price-container {
+  @include flex(row, flex-start, center);
+  flex-wrap: wrap;
+  gap: 5px;
+  @include font(13px, 600, inherit);
+}
+
+.price-strikethrough {
+  text-decoration: line-through;
+  margin-left: 5px;
+  @include font(13px, 700, inherit);
+}
+
+.qty2 {
+  @include font(13px, 500, inherit);
+}
+
+.skeleton {
+  .skeleton-box {
+    background: linear-gradient(90deg,
+        $grey-F4 25%,
+        $grey-EE 50%,
+        $grey-F4 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.2s infinite linear;
+    border-radius: 4px;
+  }
+
+  .skeleton-line {
+    height: 14px;
+    margin: 6px 0;
+    @extend .skeleton-box;
+  }
+
+  .icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .btn {
+    width: 120px;
+    height: 36px;
+    border-radius: 6px;
+  }
+
+  .itemImg {
+    width: 64px;
+    height: 64px;
+    border-radius: 6px;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+
+  100% {
+    background-position: 200% 0;
+  }
+}

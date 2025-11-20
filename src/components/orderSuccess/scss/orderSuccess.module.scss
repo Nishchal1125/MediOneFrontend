@@ -1,0 +1,24 @@
+@import "../../../styles/variables.scss";
+
+.topContainer {
+  @include flex(column);
+  gap: 12px;
+  padding: 0;
+  margin-bottom: 24px;
+
+  .heading {
+    @include font(32px, 600, $black);
+
+    @include respondTo(mobile) {
+      @include font(18px, 600, $black);
+    }
+  }
+
+  .msg {
+    @include font(28px, 500, $black);
+
+    @include respondTo(mobile) {
+      @include font(16px, 500, $black);
+    }
+  }
+}

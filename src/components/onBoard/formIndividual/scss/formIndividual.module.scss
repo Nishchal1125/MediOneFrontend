@@ -1,0 +1,497 @@
+@import "../../../../styles/variables.scss";
+
+.heading {
+  @include flex(column);
+  padding: 0 16px;
+  gap: 12px;
+  margin-bottom: 40px;
+
+  .subHeading {
+    @include font(24px, 400, $grey-7A);
+
+    @include respondTo(mobile) {
+      @include font(16px, 400, $grey-7A);
+    }
+  }
+}
+
+.heading1 {
+  @include font(20px, 500, $black);
+
+  @include respondTo(mobile) {
+    @include font(20px, 600, $black);
+  }
+}
+
+.outletLocaitonContainer {
+  @include flex(column);
+  gap: 20px;
+  padding: 20px;
+  border: 1px solid $grey-EE;
+  border-radius: 16px;
+  margin-bottom: 20px;
+
+  @include respondTo(mobile) {
+    padding: 16px;
+    gap: 16px;
+  }
+}
+
+.formFieldContainer {
+  @include flex(column);
+  gap: 8px;
+
+  @include respondTo(mobile) {
+    gap: 8px;
+  }
+}
+
+.addressTypeList {
+  @include flex(row);
+  gap: 16px;
+
+  @include respondTo(mobile) {
+    @include flex(row, start, center, wrap);
+    gap: 10px;
+  }
+}
+
+.form-label {
+  @include font(18px, 400, $black);
+  text-transform: capitalize;
+
+  @include respondTo(mobile) {
+    @include font(16px, 500, $black);
+  }
+}
+
+.addressTypeButton {
+  @include flex(row, center, center);
+  gap: 4px;
+  padding: 13px 32px;
+  background-color: $light-color-FB;
+  border: 1px solid $light-color-FB;
+  border-radius: 60px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+
+  @include respondTo(mobile) {
+    @include flex(row, center, center);
+    gap: 2px;
+    padding: 8px 12px;
+  }
+
+  .addressFieldContent {
+    @include font(16px, 500, $grey-48);
+
+    @include respondTo(mobile) {
+      @include font(14px, 500, $grey-48);
+    }
+  }
+
+  .itemhoverIconhide {
+    display: none;
+  }
+}
+
+.addressTypeButton:hover {
+  background: $primary-color;
+
+  .addressFieldContent {
+    color: $white;
+  }
+  .itemIcon {
+    display: none;
+  }
+  .itemhoverIconhide {
+    display: block;
+  }
+}
+
+.addressTypeButton.active {
+  background-color: $primary-color;
+
+  .addressFieldContent {
+    color: $white;
+  }
+
+  .itemIcon {
+    display: none;
+  }
+
+  .itemhoverIconhide {
+    display: block;
+  }
+}
+
+.formInput {
+  padding: 16px 6px;
+  border: 1px solid $grey-D9;
+  border-radius: 8px;
+  width: 100%;
+
+  @include respondTo(mobile) {
+    padding: 10px 16px;
+  }
+}
+
+.outletDetailsWrapper,
+.outletFinancialDetailsWrapper {
+  border: 1px solid $grey-EE;
+  box-shadow: 12px 26px 50px $shadow2;
+  border-radius: 16px;
+
+  @include respondTo(mobile) {
+    box-shadow: 6px 12px 20px $shadow2;
+  }
+}
+
+.submitButton {
+  @include font(16px, 600, $white);
+  background-color: $primary-color-1;
+  padding: 12px 40px;
+  border: none;
+  border-radius: 4px;
+  width: 100%;
+  transition: opacity 0.3 ease;
+  margin-top: 20px;
+}
+
+@include respondTo(mobile) {
+  .btn-container {
+    padding: 12px 16px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    border-radius: 0;
+    z-index: 100;
+    background-color: $white;
+    border-top: 1px solid $white;
+
+    .submitButton {
+      @include font(14px, 600, $white);
+      margin-top: 0;
+      padding: 12px 0px;
+      border-radius: 4px;
+      width: 100%;
+      background: $primary-color;
+      border: none;
+    }
+  }
+}
+
+.buttonDisabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.buttonActive {
+  opacity: 1;
+  cursor: pointer;
+}
+
+.checkboxLabel {
+  @include font(16px, 400, $black);
+  @include flex(row, "", center);
+  gap: 10px;
+  cursor: pointer;
+
+  .checkboxInput {
+    accent-color: $primary-color;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+  }
+}
+
+.asterisk {
+  color: $red-E2;
+}
+
+.errorText {
+  @include font(12px, "", $red-E2);
+}
+
+.uploadBox {
+  border: 1px solid $grey-D9;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  @include respondTo(mobile) {
+    padding: 10px;
+  }
+
+  &:hover {
+    border-color: $primary-color;
+    background-color: $white;
+  }
+}
+
+.uploadContent {
+  @include flex(column, center, center);
+  gap: 16px;
+
+  @include respondTo(mobile) {
+    gap: 8px;
+  }
+
+  .uploadMsg {
+    @include flex(column, center, center);
+    width: 100%;
+    gap: 8px;
+  }
+
+  .click {
+    @include font(16px, 500, $grey-48);
+
+    @include respondTo(mobile) {
+      @include font(14px, 500, $grey-48);
+    }
+  }
+
+  .supported-text {
+    @include font(14px, 400, $grey-7A);
+
+    @include respondTo(mobile) {
+      @include font(12px, 400, $grey-7A);
+    }
+  }
+}
+
+.uploadContentView {
+  padding: 12px;
+}
+
+.hiddenInput {
+  display: none;
+}
+
+.uploadCmpt {
+  @include flex(column, center, center);
+  width: 100%;
+  gap: 2px;
+}
+
+.charCounter {
+  @include font(14px, 400, $grey-7A);
+
+  @include respondTo(mobile) {
+    @include font(12px, 400, $grey-7A);
+  }
+}
+
+.previewImage {
+  width: 100%;
+  height: 125px;
+  border-radius: 6px;
+}
+
+.uploadremove {
+  @include flex(row);
+  @include font(16px, 400, $black);
+  gap: 8px;
+
+  @include respondTo(mobile) {
+    @include font(14px, 400, $black);
+  }
+
+  .removeBtn {
+    @include font(16px, 400, $red-E2);
+    border: none;
+    background-color: $white;
+
+    @include respondTo(mobile) {
+      @include font(14px, 400, $red-E2);
+    }
+  }
+}
+
+.businessType {
+  flex-wrap: wrap;
+}
+
+.auto-complt-input {
+  @include flex(row, null, center);
+  gap: 16px;
+
+  .pin-absolte {
+    @include position(absolute, 13px, null, null, 20px);
+
+    @include respondTo(mobile) {
+      display: none;
+    }
+  }
+
+  .go-location {
+    cursor: pointer;
+  }
+}
+
+.LocationHeading {
+  @include flex(row, space-between, center);
+  @include font(18px, 400, $black);
+
+  @include respondTo(mobile) {
+    @include font(16px, 600, $black);
+  }
+
+  p {
+    margin: 0;
+    padding: 0;
+  }
+
+  p:last-child {
+    @include font(18px, 500, $primary-color);
+    cursor: pointer;
+
+    @include respondTo(mobile) {
+      @include font(16px, 600, $primary-color);
+    }
+  }
+}
+
+.mapBox {
+  box-shadow: 0px 4px 8px 0px $shadow;
+  border-radius: 8px;
+}
+
+.locationInputMobile {
+  @include respondTo(mobile) {
+    padding: 16px !important;
+  }
+}
+
+.previewPdf {
+  width: 100%;
+  height: 125px;
+  border: 1px solid $grey-D9;
+  border-radius: 8px;
+  object-fit: cover;
+  overflow: hidden;
+  background-color: $white;
+  display: block;
+  pointer-events: none;
+}
+
+.verifiedLocationContainer {
+  padding: 15px;
+  background-color: $white;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 1px solid $primary-color;
+  transition: all 0.3s ease;
+}
+
+.verifiedLocationContent {
+  @include flex(row, space-between, center);
+  gap: 15px;
+
+  @include respondTo(mobile) {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+.verifiedLocationInfo {
+  flex: 1;
+}
+
+.verifiedLocationTitle {
+  @include font(16px, 600, $primary-color-1);
+  margin: 0;
+}
+
+.verifiedLocationAddress {
+  @include font(14px, 400, $primary-color);
+  margin: 5px 0 0 0;
+}
+
+.editButton {
+  @include font(14px, 500, $white);
+  padding: 8px 16px;
+  background-color: $primary-color-1;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+
+  @include respondTo(mobile) {
+    width: 100%;
+    padding: 10px 16px;
+  }
+}
+
+.disable {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.doneIcon {
+  position: absolute;
+  right: 10px;
+  top: 15px;
+
+  @include respondTo(mobile) {
+    top: 10px;
+  }
+}
+
+.previewPdfContainer {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+}
+
+.infoIconWrapper {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+
+  .tooltip {
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease-in-out, visibility 0.2s ease-in-out;
+    z-index: 10;
+    pointer-events: none;
+
+    .tooltopContent {
+      @include font(14px, 600, $white);
+      background-color: $grey-48;
+      text-align: center;
+      padding: 6px 8px;
+      border-radius: 2px;
+      white-space: nowrap;
+
+      @include respondTo(mobile) {
+        @include font(12px, 600, $white);
+        white-space: unset;
+      }
+    }
+
+    .tooltipArrow {
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 0;
+      height: 0;
+      border-left: 4px solid transparent;
+      border-right: 4px solid transparent;
+      border-top: 4px solid $grey-48;
+    }
+  }
+
+  &:hover .tooltip {
+    opacity: 1;
+    visibility: visible;
+  }
+}

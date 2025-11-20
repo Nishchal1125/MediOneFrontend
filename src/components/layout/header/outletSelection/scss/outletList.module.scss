@@ -1,0 +1,110 @@
+@import '../../../../../styles/variables.scss';
+
+.outletListHeaderFlex {
+    @include flex(row, space-between, center);
+    margin-bottom: 16px;
+
+    .outletListHead {
+        @include font(18px, 600, $black);
+
+        @include respondTo(mobile) {
+            @include font(16px, 600, $grey-48);
+        }
+    }
+
+    .request_new_outlet {
+        @include font(14px, 600, $white);
+        border: none;
+        background: $primary-color;
+        border-radius: 4px;
+        padding: 7px 28px;
+
+        @include respondTo(mobile) {
+            @include font(12px, 600, $white);
+            padding: 6px 16px;
+        }
+    }
+}
+
+.outlet-separator {
+    @include flex(column, unset, unset);
+    gap: 16px;
+    max-height: 340px;
+    overflow: auto;
+
+    .outlet-notSelected {
+        border: 1.5px solid $grey-EE;
+        border-radius: 8px;
+        padding: 16px;
+        cursor: pointer;
+
+        @include respondTo(mobile) {
+            padding: 16px 12px;
+        }
+
+        .outlet-details-main-prnt {
+            @include flex(row, space-between, center);
+            gap: 20px;
+
+            .outlet-details-wrapper {
+                width: 100%;
+
+                .not-verified {
+                    @include flex(row, space-between, center);
+                }
+
+                .outlet-address {
+                    @include flex(row, start, center);
+                    text-transform: capitalize;
+                    gap: 8px;
+
+                    .outlet-name {
+                        @include font(16px, 600, $grey-48);
+                        width: 100%;
+                        white-space: normal;
+                        word-break: break-word;
+                        display: block;
+
+                        @include respondTo(mobile) {
+                            @include font(14px, 600, $grey-48);
+                        }
+                    }
+                }
+
+                .pdnging-approvl {
+                    background-color: $grey-7A;
+                    @include font(14px, 400, $white);
+                    padding: 4px 8px;
+                    border-radius: 4px;
+                    text-wrap: nowrap;
+                }
+
+                .outlet-contact {
+                    @include flex(row, start, center);
+                    gap: 8px;
+                    margin-top: 4px;
+                    width: 100%;
+                    white-space: normal;
+                    word-break: break-word;
+
+                    .outlet-address-normal {
+                        @include font(16px, 400, $grey-48);
+
+                        @include respondTo(mobile) {
+                            @include font(12px, 400, $grey-48);
+                            @include lineClamp(2);
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .outlet-active {
+        border: 1.5px solid $primary-color;
+    }
+
+    .outlet-inactive {
+        opacity: 0.4;
+    }
+}

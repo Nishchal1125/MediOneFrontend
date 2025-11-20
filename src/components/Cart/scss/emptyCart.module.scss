@@ -1,0 +1,32 @@
+@import "../../../styles//variables.scss";
+
+.emptyCartContainer {
+  @include flex(column, center, center);
+  gap: 20px;
+  text-align: center;
+
+  .messageText {
+    @include font(28px, 500, $grey-48);
+
+    @include respondTo(mobile) {
+      @include font(18px, 500, $grey-48);
+    }
+  }
+
+  .homeBtn {
+    text-decoration: none;
+    width: 100%;
+    background-color: $primary-color;
+    padding: 12px 100px;
+    border: none;
+    border-radius: 4px;
+    @include font(16px, 600, $white);
+    margin-top: auto;
+    width: 50%;
+
+    @include respondTo(mobile) {
+      padding: 16px 0;
+      width: 100%;
+    }
+  }
+}

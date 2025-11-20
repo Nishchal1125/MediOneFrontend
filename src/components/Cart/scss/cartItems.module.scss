@@ -1,0 +1,455 @@
+@import "../../../styles//variables.scss";
+
+.cartHeader {
+  @include flex(row, space-between, center);
+  width: 100%;
+  margin-bottom: 20px;
+
+  .cartHeading {
+    @include flex(row, space-between, center);
+    gap: 20px;
+
+    .cartTitle {
+      @include font(28px, 600, $grey-33);
+
+      @include respondTo(mobile) {
+        @include font(18px, 600, $grey-33);
+      }
+    }
+  }
+
+  .removeAllContainer {
+    @include flex(row, center, center);
+    gap: 4px;
+    cursor: pointer;
+
+    .removeAll {
+      @include font(16px, 400, $red-E2);
+      padding-top: 5px;
+
+      @include respondTo(mobile) {
+        @include font(12px, 600, $red-E2);
+        line-height: 1;
+      }
+    }
+  }
+}
+
+.deliveryContainers {
+  @include flex(column);
+  gap: 32px;
+
+  @include respondTo(mobile) {
+    gap: 24px;
+  }
+
+  .deliveryContainer {
+    background-color: $white;
+    border-radius: 16px;
+    box-shadow: 0px 0px 5px 0px $shadow;
+    padding: 16px;
+
+    &.outOfStockContainer {
+      background-color: $white;
+      box-shadow: 0px 0px 5px 0px $shadow;
+    }
+
+    .deliveryHeading {
+      @include flex(row, space-between, center);
+      margin: 0 -16px 16px -16px;
+      padding: 0px 0px 16px 0px;
+      border-bottom: 1px solid $grey-EE;
+
+      @include respondTo(mobile) {
+        padding: 0px 0px 12px 0px;
+      }
+
+      .deliveryTommorrowText {
+        @include font(18px, 600, $primary-color);
+        padding-left: 16px;
+
+        @include respondTo(mobile) {
+          @include font(14px, 700, $primary-color);
+        }
+
+        &.outOfStockHeading {
+          color: $grey-48;
+        }
+      }
+
+      .totalItemsText {
+        @include font(16px, 400, $grey-48);
+        margin-left: 8px;
+        padding-right: 16px;
+
+        @include respondTo(mobile) {
+          @include font(12px, 400, $grey-48);
+          margin-left: 4px;
+        }
+      }
+    }
+
+    .cartItem {
+      @include flex(row, flex-start, flex-start);
+      gap: 16px;
+
+      &:not(:first-child) {
+        margin-top: 20px;
+      }
+
+      &:not(:last-child) {
+        padding-bottom: 16px;
+        margin-bottom: 20px;
+        border-bottom: 1px dashed $grey-EE;
+      }
+
+      @include respondTo(mobile) {
+        gap: 12px;
+
+        &:not(:first-child) {
+          margin-top: 16px;
+        }
+
+        &:not(:last-child) {
+          padding-bottom: 12px;
+          margin-bottom: 16px;
+        }
+      }
+
+      &.outOfStockItem {
+        @include flex(row, flex-start, flex-start);
+        gap: 16px;
+
+        @include respondTo(mobile) {
+          gap: 12px;
+        }
+
+        .imageContainer {
+          position: relative;
+          flex-shrink: 0;
+
+          .productImageWrapper {
+            border: 1px solid $grey-D7;
+            border-radius: 10px;
+            padding: 4px 2px;
+            @include flex(row, center, center);
+            width: 64px;
+            height: 64px;
+
+            @include respondTo(mobile) {
+              width: 48px;
+              height: 48px;
+            }
+
+            img {
+              object-fit: contain;
+              width: 100%;
+
+              @include respondTo(mobile) {
+                width: 100%;
+                height: 100%;
+              }
+            }
+          }
+        }
+
+        .itemDetailsContainer {
+          @include flex(column, flex-start, flex-start);
+          flex: 1;
+          gap: 8px;
+
+          @include respondTo(mobile) {
+            gap: 4px;
+          }
+
+          .productName {
+            @include font(16px, 500, $grey-2A);
+            margin: 0;
+            word-break: break-word;
+
+            @include respondTo(mobile) {
+              @include font(14px, 600, $grey-2A);
+              @include lineClamp(2);
+            }
+
+            &.outOfStockproductName {
+              color: $grey-7A;
+            }
+          }
+
+          .productContainer {
+            .productQuantity {
+              @include font(14px, 500, $grey-7A);
+              margin: 0;
+
+              @include respondTo(mobile) {
+                @include font(12px, 500, $grey-2A);
+              }
+
+              &.outOfStockProductQuantity {
+                color: #adadad;
+              }
+            }
+          }
+        }
+      }
+
+      .imageContainer {
+        position: relative;
+        flex-shrink: 0;
+
+        .deleteIconWrapper {
+          position: absolute;
+          top: -8px;
+          left: -8px;
+          background-color: $white;
+          border: 0.5px solid $grey-EE;
+          border-radius: 10px;
+          padding: 4px;
+          @include flex(row, center, center);
+          z-index: 2;
+          cursor: pointer;
+        }
+
+        .productImageWrapper {
+          border: 1px solid $grey-D7;
+          border-radius: 10px;
+          padding: 4px 2px;
+          @include flex(row, center, center);
+          width: 64px;
+          height: 64px;
+
+          @include respondTo(mobile) {
+            width: 48px;
+            height: 48px;
+          }
+
+          img {
+            object-fit: contain;
+            width: 100%;
+
+            @include respondTo(mobile) {
+              width: 100%;
+              height: 100%;
+            }
+          }
+        }
+      }
+
+      .itemDetailsContainer {
+        @include flex(column, flex-start, stretch);
+        flex: 1;
+        gap: 8px;
+        min-height: 64px;
+
+        @include respondTo(mobile) {
+          gap: 4px;
+          min-height: 48px;
+        }
+
+        .topRow {
+          @include flex(row, space-between, flex-start);
+          gap: 80px;
+
+          @include respondTo(mobile) {
+            gap: 40px;
+          }
+        }
+
+        .bottomRow {
+          @include flex(row, space-between, flex-end);
+          gap: 8px;
+          margin-top: auto;
+
+          .productContainer {
+            .productInfoIconContainer {
+              @include flex(row, flex-start, center);
+              gap: 4px;
+
+              .infoIconWrapper {
+                position: relative;
+                display: inline-block;
+                cursor: pointer;
+
+                .tooltip {
+                  position: absolute;
+                  bottom: 100%;
+                  left: 50%;
+                  transform: translateX(-50%);
+                  opacity: 0;
+                  visibility: hidden;
+                  transition: opacity 0.2s ease-in-out,
+                    visibility 0.2s ease-in-out;
+                  z-index: 10;
+                  pointer-events: none;
+
+                  .tooltopContent {
+                    @include font(14px, 600, $white);
+                    background-color: $grey-48;
+                    text-align: center;
+                    padding: 6px 8px;
+                    border-radius: 2px;
+                    white-space: nowrap;
+
+                    @include respondTo(mobile) {
+                      @include font(12px, 600, $white);
+                    }
+                  }
+
+                  .tooltipArrow {
+                    position: absolute;
+                    top: 100%;
+                    left: 50%;
+                    transform: translateX(-50%);
+                    width: 0;
+                    height: 0;
+                    border-left: 4px solid transparent;
+                    border-right: 4px solid transparent;
+                    border-top: 4px solid $grey-48;
+                  }
+                }
+
+                &:hover .tooltip {
+                  opacity: 1;
+                  visibility: visible;
+                }
+              }
+            }
+            .inclGSTText {
+              @include font(12px, 400, $grey-7A);
+
+              @include respondTo(mobile) {
+                @include font(10px, 500, $grey-7A);
+              }
+            }
+          }
+        }
+
+        .productName {
+          @include font(16px, 500, $grey-2A);
+          margin: 0;
+          word-break: break-word;
+          flex: 1;
+          min-width: 0;
+
+          @include respondTo(mobile) {
+            @include font(14px, 600, $grey-2A);
+            @include lineClamp(2);
+          }
+        }
+
+        .productQuantity {
+          @include font(14px, 500, $grey-7A);
+          margin: 0;
+
+          @include respondTo(mobile) {
+            @include font(12px, 500, $grey-2A);
+          }
+        }
+
+        .priceContainer {
+          .price {
+            @include font(16px, 700, $black-1);
+            margin: 0;
+            text-align: right;
+            white-space: nowrap;
+
+            @include respondTo(mobile) {
+              @include font(16px, 600, $black-1);
+            }
+          }
+        }
+      }
+
+      .outOfStockActions {
+        @include flex(row, center, center);
+        gap: 12px;
+        flex-shrink: 0;
+
+        @include respondTo(mobile) {
+          gap: 8px;
+        }
+
+        .viewSimilarBtn {
+          @include font(14px, 500, $primary-color);
+          background-color: transparent;
+          border: 1px solid $primary-color;
+          border-radius: 6px;
+          padding: 8px 16px;
+          cursor: pointer;
+          white-space: nowrap;
+
+          @include respondTo(mobile) {
+            @include font(12px, 500, $primary-color);
+            padding: 6px 12px;
+          }
+        }
+
+        .deleteIconWrapper {
+          background-color: $white;
+          border: 0.5px solid $grey-EE;
+          border-radius: 10px;
+          padding: 4px;
+          @include flex(row, center, center);
+          cursor: pointer;
+
+          @include respondTo(mobile) {
+            padding: 6px;
+          }
+        }
+      }
+    }
+  }
+}
+
+.checkoutContainerMobile {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: $white;
+  border-top: 1px solid $grey-EE;
+  padding: 12px 16px;
+  z-index: 5;
+
+  .checkoutBtnMobile {
+    @include font(14px, 600, $white);
+    text-align: center;
+    padding: 12px 0;
+    background-color: $primary-color;
+    border: none;
+    border-radius: 4px;
+    width: 100%;
+    cursor: pointer;
+
+    &.checkoutBtnDisabled {
+      cursor: not-allowed;
+      opacity: 0.6;
+    }
+  }
+}
+
+.skeleton {
+  background: $grey-EE;
+  border-radius: 6px;
+  position: relative;
+  overflow: hidden;
+}
+
+.skeleton::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.5), transparent);
+  animation: shimmer 1.2s infinite;
+}
+
+@keyframes shimmer {
+  100% {
+    left: 100%;
+  }
+}
+

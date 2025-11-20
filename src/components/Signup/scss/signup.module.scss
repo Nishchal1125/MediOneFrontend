@@ -1,0 +1,289 @@
+@import "../../../styles/variables.scss";
+
+.signup-container {
+  display: flex;
+  width: 100%;
+  background: #0C728A;
+  height: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  min-height: 650px;
+  max-height: 700px;
+  box-shadow: 0 20px 60px rgba(12, 114, 138, 0.3), 0 8px 25px rgba(0, 0, 0, 0.1);
+
+  @include respondTo(mobile) {
+    flex-direction: column;
+    height: auto;
+    min-height: 500px;
+    max-height: none;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(12, 114, 138, 0.2);
+  }
+}
+
+/***** LEFT PANE *****/
+.left-pane {
+  width: 32%;
+  padding: 40px 25px;
+  color: #fff;
+  background: linear-gradient(180deg, #0C728A 0%, #094a5a 100%);
+  position: relative;
+  overflow: hidden;
+
+  @include respondTo(mobile) {
+    width: 100%;
+    padding: 24px 20px;
+  }
+}
+
+.background-patterns {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  opacity: 0.6;
+  z-index: 0;
+  overflow: hidden;
+  
+  @include respondTo(mobile) {
+    opacity: 0.4;
+  }
+}
+
+.pattern-image-left {
+  position: absolute;
+  bottom: -50px;
+  left: -80px;
+  width: auto !important;
+  height: 300px !important;
+  object-fit: contain;
+  
+  @include respondTo(mobile) {
+    height: 220px !important;
+    bottom: -30px;
+    left: -50px;
+  }
+}
+
+.pattern-image-center {
+  position: absolute;
+  bottom: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: auto !important;
+  height: 280px !important;
+  object-fit: contain;
+  
+  @include respondTo(mobile) {
+    height: 200px !important;
+    bottom: -40px;
+  }
+}
+
+.pattern-image-right {
+  position: absolute;
+  bottom: -40px;
+  right: -70px;
+  width: auto !important;
+  height: 290px !important;
+  object-fit: contain;
+  
+  @include respondTo(mobile) {
+    height: 210px !important;
+    bottom: -25px;
+    right: -40px;
+  }
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 40px;
+  line-height: 1.2;
+  position: relative;
+  z-index: 2;
+
+  @include respondTo(mobile) {
+    font-size: 24px;
+    margin-bottom: 24px;
+  }
+}
+
+.stepper {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  position: relative;
+  z-index: 2;
+}
+
+.step {
+  opacity: 0.5;
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+  padding: 20px 0;
+  position: relative;
+  transition: all 0.3s ease;
+
+  @include respondTo(mobile) {
+    font-size: 16px;
+    padding: 14px 0;
+  }
+
+  // Temporary CSS line fallback
+  &:not(:last-child) {
+    &::after {
+      content: '';
+      position: absolute;
+      left: 10px;
+      top: 48px;
+      width: 2px;
+      height: 40px;
+      background: rgba(255, 255, 255, 0.3);
+      border: 1px dashed rgba(255, 255, 255, 0.5);
+      transition: all 0.3s ease;
+
+      @include respondTo(mobile) {
+        top: 42px;
+        height: 36px;
+        left: 9px;
+      }
+    }
+  }
+}
+
+.stepperLine {
+  position: absolute;
+  left: 10px;
+  top: 48px;
+  width: 2px;
+  height: 40px;
+  z-index: 2;
+  
+  @include respondTo(mobile) {
+    top: 42px;
+    height: 36px;
+    left: 9px;
+  }
+  
+  img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain;
+    display: block;
+  }
+}
+
+  .circle {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    margin-right: 16px;
+    position: relative;
+    transition: all 0.3s ease;
+    @include flex(row, center, center);
+    background: transparent;
+    
+    @include respondTo(mobile) {
+      margin-right: 12px;
+      width: 18px;
+      height: 18px;
+    }
+
+    .checkIcon {
+      position: absolute;
+      width: 24px !important;
+      height: 24px !important;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      
+      @include respondTo(mobile) {
+        width: 20px !important;
+        height: 20px !important;
+      }
+    }
+  }
+
+  .label {
+    font-weight: 500;
+    transition: all 0.3s ease;
+  }
+
+
+.active {
+  opacity: 1;
+
+  .circle {
+    background: #fff;
+    
+    &.current {
+      background: #fff;
+      box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.3);
+    }
+  }
+
+  .label {
+    font-weight: 600;
+  }
+}
+
+.completed {
+  .circle {
+    background: transparent;
+    border-color: #fff;
+  }
+
+  &:not(:last-child) {
+    &::after {
+      background: rgba(255, 255, 255, 0.8) !important;
+      border: 1px solid rgba(255, 255, 255, 0.9) !important;
+    }
+  }
+}
+
+/***** RIGHT PANE *****/
+.right-pane {
+  width: 68%;
+  padding: 50px 60px;
+  background: $white;
+  position: relative;
+
+  @include respondTo(mobile) {
+    width: 100%;
+    padding: 40px 24px;
+  }
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(180deg, #0C728A 0%, #094a5a 100%);
+    
+    @include respondTo(mobile) {
+      display: none;
+    }
+  }
+}
+
+.card {
+  background: white;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  max-height: 580px;
+  overflow: hidden;
+  padding-left: 15px;
+
+  @include respondTo(mobile) {
+    max-height: none;
+    overflow-y: visible;
+    padding-left: 0;
+  }
+}

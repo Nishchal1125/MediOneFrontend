@@ -1,0 +1,99 @@
+@import "../../../styles/variables.scss";
+
+.mainContainer {
+  @include flex(column);
+  gap: 68px;
+  padding: 0 24px;
+  margin-bottom: 100px;
+
+  .top {
+    @include flex(column, "", center);
+    gap: 12px;
+
+    @include respondTo(mobile){
+      gap: 4px;
+    }
+
+    .heading {
+      @include font(32px, 600, $black);
+
+      @include respondTo(mobile) {
+        @include font(20px, 600, $black);
+      }
+    }
+
+    .msg {
+      @include font(24px, 400, $grey-8C);
+
+      @include respondTo(mobile) {
+        @include font(16px, 400, $grey-8C);
+      }
+    }
+  }
+
+  .middle {
+    @include flex(row, space-between, center);
+    gap: 100px;
+
+    @include respondTo(mobile) {
+      @include flex(column, space-between, center);
+    }
+
+    .left {
+      position: relative;
+      @include flex(row, flex-start, center);
+      padding: 40px 20px 40px 176px;
+      border-radius: 16px;
+      background: $white;
+      overflow: visible;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      height: 260px;
+      border: 1px solid $grey-EE;
+      gap: 18px;
+      cursor: pointer;
+
+      @include respondTo(mobile) {
+        height: 152px;
+        padding: 30px 6px 31px 108px;
+      }
+
+      .img {
+        position: absolute;
+        left: -15px;
+        bottom: 0;
+        height: auto;
+      }
+
+      .content {
+        @include flex(column);
+        gap: 8px;
+
+        .heading2 {
+          @include font(24px, 600, $black);
+
+          @include respondTo(mobile) {
+            @include font(16px, 600, $black);
+          }
+        }
+        .text {
+          @include font(18px, 400, $grey-8C);
+
+          @include respondTo(mobile) {
+            @include font(14px, 400, $grey-8C);
+          }
+        }
+      }
+
+      &:hover {
+        background-color: $primary-color;
+
+        .content {
+          .heading2,
+          .text {
+            color: $white;
+          }
+        }
+      }
+    }
+  }
+}

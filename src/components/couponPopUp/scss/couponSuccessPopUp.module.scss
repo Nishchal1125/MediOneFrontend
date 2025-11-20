@@ -1,0 +1,64 @@
+@import "../../../styles/variables.scss";
+
+.popupWrapper {
+  background: $white;
+  border-radius: 16px;
+  padding: 14px 32px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+  box-shadow: 0px 4px 20px $shadow;
+
+  @include respondTo(mobile) {
+    padding: 16px;
+  }
+
+  .animWrapper {
+    position: relative;
+    width: 120px;
+    height: 120px;
+    margin: auto;
+
+    .confetti {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 120px;
+      height: 120px;
+      z-index: 1;
+    }
+
+    .success {
+      position: relative;
+      width: 120px;
+      height: 120px;
+      margin: 0 auto;
+      z-index: 2;
+    }
+  }
+
+  .middle {
+    @include flex(column, center, center);
+    gap: 4px;
+
+    .apply {
+      @include font(16px, 500, $grey-7A);
+      @include respondTo(mobile) {
+        @include font(16px, 600, $grey-7A);
+      }
+    }
+
+    .msg {
+      @include font(18px, 700, $black);
+    }
+
+    .fail{
+      @include font(16px, 600, $red-E2);
+    }
+  }
+
+  .thanks {
+    @include font(16px, 700, $primary-color);
+    margin-top: 24px;
+  }
+}

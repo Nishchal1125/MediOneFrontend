@@ -1,0 +1,118 @@
+@import "../../../../styles/variables.scss";
+
+.flexing-profile_items {
+  @include flex(row, flex-start, center, unset);
+  gap: 10px;
+  height: 100%;
+
+  .loginBtn1 {
+    .login-btn-desk {
+      @include flex(row, center, center, unset);
+      gap: 10px;
+      padding: 15px 35px;
+      background-color: #106B84;
+      @include font(18px, 500, $black);
+      border-radius: 32px;
+      border: none;
+      outline: none;
+
+      .login-icon {
+        img {
+          display: block;
+        }
+      }
+    }
+  }
+
+.whiteText {
+  color: #ffffff !important;
+}
+  .profile_position-drop {
+    position: relative;
+    height: 100%;
+    @include flex(row, center, center, unset);
+
+    .profileBtn {
+      border: 1px solid $primary-color;
+      border-radius: 32px;
+      padding: 14px 20px;
+      cursor: pointer;
+      background: transparent;
+      @include font(16px, 500, $black);
+
+      .button_user_profile {
+        @include font(16px, 500, $black);
+        @include flex(row, center, center, unset);
+        gap: 10px;
+      }
+    }
+  }
+}
+
+.profile-dropdown {
+  position: absolute;
+  top: 82px;
+  right: 0;
+  min-width: 163px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0px 8px 50px 0px #0000001f;
+  z-index: 1000;
+  @include flex(column, center, flex-start, unset);
+
+  .profile-flexing {
+    @include flex(row, flex-start, center, unset);
+    text-decoration: none;
+    gap: 10px;
+    width: 100%;
+    padding: 12px 20px;
+    cursor: pointer;
+
+    .myacc_items_img {
+      @include flex(row, center, center, unset);
+      width: 16px;
+      height: 16px;
+    }
+
+    .myacc_items {
+      @include font(16px, 400, $grey-48);
+    }
+
+    &:hover {
+      background: $grey-D9;
+    }
+
+    &:first-child {
+      &:hover {
+        border-radius: 8px 8px 0px 0px;
+      }
+    }
+
+    &:last-child {
+      &:hover {
+        border-radius: 0px 0px 8px 8px;
+      }
+    }
+  }
+}
+
+.profile_position-relative {
+  position: relative;
+  display: inline-block;
+
+  .notiCount {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: $pink;
+    @include font(10px, 500, $white);
+    @include flex(row, center, center);
+    padding: 8px 3px;
+    border-radius: 50px;
+    min-width: 16px;
+    height: 16px;
+    text-align: center;
+    white-space: nowrap;
+    color: $white !important;
+  }
+}

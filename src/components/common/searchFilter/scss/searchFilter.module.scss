@@ -1,0 +1,14 @@
+@import "../../../../styles/variables.scss";
+
+.filterConatiner{
+    @include flex(row);
+    margin-bottom: 20px;
+    gap: 16px;
+
+
+    @include respondTo(mobile){
+        gap: 8px;
+        overflow-y: auto;
+        white-space: nowrap;
+    }
+}

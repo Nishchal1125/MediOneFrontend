@@ -1,0 +1,63 @@
+@import "../../../styles/variables.scss";
+
+.heading {
+  @include font(20px, 600, $black);
+}
+
+.notiCntr {
+  @include flex(column);
+  gap: 20px;
+  @include respondTo(mobile) {
+    padding: 0 20px;
+  }
+
+  .noti {
+    @include flex(column);
+    padding: 10px 0;
+    border-bottom: 1px solid #E7E7E7;
+    cursor: pointer;
+
+    &:last-child{
+      border-bottom: none;
+    }
+    .top {
+      @include flex(row, space-between, center);
+
+      .text {
+        @include font(16px, 600, $black);
+
+        @include respondTo(mobile) {
+          @include font(14px, 600, $black);
+        }
+      }
+
+      .time {
+        @include font(14px, 400, $grey-7A);
+
+        @include respondTo(mobile) {
+          @include font(12px, 400, $grey-7A);
+        }
+      }
+    }
+
+    .bottom {
+      @include font(14px, 400, $grey-48);
+    }
+  }
+}
+
+.clock-mobile {
+  @include flex(row, "", center);
+  margin-top: 8px;
+  gap: 4px;
+}
+
+.no-Notification {
+  @include font(24px, 600, $black);
+  margin-top: 16px;
+}
+.no-Notification-text {
+  @include font(20px, 400, $grey-7A);
+  margin-top: 4px;
+  margin-bottom: 80px;
+}

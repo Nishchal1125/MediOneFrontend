@@ -1,0 +1,67 @@
+@import "../../../styles/variables.scss";
+
+.mainContainer {
+  @include flex(column, space-between, center);
+  padding: 32px;
+  border-radius: 24px;
+  background-color: $white;
+
+  @include respondTo(mobile) {
+    padding: 24px 16px;
+    border-radius: 16px;
+  }
+
+  .img {
+    margin-bottom: 16px;
+  }
+
+  .question {
+    @include font(28px, 600, $black);
+    margin-bottom: 12px;
+    text-align: center;
+
+    @include respondTo(mobile) {
+      @include font(20px, 600, $black);
+      margin-bottom: 8px;
+    }
+  }
+
+  .message {
+    @include font(20px, 400, $grey-7A);
+    margin-bottom: 24px;
+    text-align: center;
+
+    @include respondTo(mobile) {
+      @include font(16px, 400, $grey-7A);
+    }
+  }
+
+  .cancelButton {
+    @include font(16px, 600, $grey-EE);
+    padding: 16px 0;
+    background-color: $primary-color-1;
+    border-radius: 4px;
+    border: none;
+    width: 100%;
+    margin-bottom: 16px;
+
+    @include respondTo(mobile) {
+      @include font(16px, 600, $white);
+      padding: 12px 0;
+    }
+  }
+
+  .confirmButton {
+    @include font(16px, 600, $primary-color-1);
+    padding: 16px 0;
+    background-color: $white;
+    border-radius: 4px;
+    border: 1px solid $primary-color;
+    width: 100%;
+
+    @include respondTo(mobile) {
+      @include font(16px, 600, $primary-color-1);
+      padding: 12px 0;
+    }
+  }
+}

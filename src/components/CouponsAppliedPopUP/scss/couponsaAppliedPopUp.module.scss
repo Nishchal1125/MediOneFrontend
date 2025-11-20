@@ -1,0 +1,237 @@
+@import "../../../styles/variables.scss";
+
+.couponWrapper {
+  @include flex(column);
+  gap: 20px;
+  padding: 40px;
+
+  @include respondTo(mobile) {
+    padding: 20px;
+    gap: 16px;
+  }
+
+  .couponTopContainer {
+    @include flex(column);
+    gap: 20px;
+
+    .availableCouponsContainer {
+      .available {
+        @include font(20px, 600, $black);
+
+        @include respondTo(mobile) {
+          @include font(18px, 600, $black);
+        }
+      }
+    }
+
+    .loginContainer {
+      .login {
+        @include font(16px, 400, $grey-7A);
+
+        @include respondTo(mobile) {
+          @include font(12px, 400, $grey-7A);
+        }
+      }
+    }
+    .couponApplied {
+      @include font(14px, 600, $primary-color);
+    }
+    .notValiedCoupon {
+      @include font(14px, 600, $red-E2);
+    }
+  }
+  .couponList {
+    @include flex(column);
+    gap: 20px;
+    max-height: 340px;
+    overflow-y: auto;
+    .couponCard {
+      @include flex(row);
+      gap: 10px;
+      border-radius: 20px;
+      box-shadow: 0px 6px 10px -4px $shadow;
+
+      @include respondTo(mobile) {
+        @include flex(row);
+        gap: 10px;
+      }
+      .couponImageContent {
+        position: relative;
+        img {
+          width: fit-content;
+          height: 100%;
+          object-fit: cover;
+        }
+        .offer {
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          transform: translate(-50%, -50%) rotate(-90deg);
+          padding: 4px 8px;
+          border-radius: 6px;
+          @include font(22px, 700, $white);
+          white-space: nowrap;
+
+          @include respondTo(mobile) {
+            @include font(21px, 600, $white);
+          }
+        }
+      }
+
+      .rightSideCard {
+        @include flex(row, space-between);
+        gap: 12px;
+        padding: 12px 20px;
+        width: 100%;
+
+        @include respondTo(mobile) {
+          @include flex(column);
+          gap: 8px;
+          padding: 10px 8px;
+        }
+
+        .couponName {
+          @include flex(column);
+          gap: 8px;
+          height: 100%;
+
+          .couponNameApplyBtn {
+            width: 100%;
+            @include flex(row, space-between, center);
+
+            @include respondTo(mobile) {
+              @include flex(column, flex-start, flex-start);
+              gap: 12px;
+            }
+
+            .offerCouponcode {
+              @include flex(column);
+              gap: 8px;
+
+              .coupon {
+                @include font(18px, 700, $black);
+
+                @include respondTo(mobile) {
+                  @include font(14px, 700, $black);
+                }
+              }
+              .couponCode {
+                @include font(18px, 500, $grey-G200);
+
+                @include respondTo(mobile) {
+                  @include font(12px, 500, $grey-G200);
+                }
+                .coupontext {
+                  @include font(18px, 500, $grey-G200);
+                  @include respondTo(mobile){
+                      @include font(12px, 500, $grey-G200);
+                  }
+                }
+                .copied {
+                  @include font(18px, 500, $primary-color-1);
+                  @include respondTo(mobile) {
+                    @include font(16px, 500, $primary-color-1);
+                  }
+                }
+                .copiedBtn {
+                  cursor: pointer;
+                  background: transparent;
+                  border: none;
+                }
+              }
+            }
+          }
+
+          .saveUpTo {
+            @include font(16px, 500, $primary-color);
+
+            @include respondTo(mobile) {
+              @include font(12px, 500, $primary-color);
+            }
+          }
+
+          .description {
+            @include font(14px, 400, $grey-7A);
+
+            @include respondTo(mobile) {
+              @include font(8px, 400, $grey-7A);
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .applyImage {
+    gap: 8px;
+    cursor: pointer;
+    @include font(24px, 600, $primary-color);
+
+    @include respondTo(mobile) {
+      @include font(20px, 600, $primary-color);
+    }
+    .applyRemove {
+      @include font(20px , 600 , $primary-color);
+      @include respondTo(mobile) {
+        @include flex(row, center, center);
+
+        @include font(14px, 600, $primary-color);
+        border: 1px solid $primary-color;
+        padding: 4px 24px;
+        border-radius: 16px;
+      }
+    }
+  }
+
+  .applyCouponManually {
+    @include flex(row, space-between, center);
+    gap: 20px;
+
+    @include respondTo(mobile) {
+      @include flex(row);
+      gap: 16px;
+      border: 1px solid $grey-CD;
+      border-radius: 8px;
+      padding: 12px 16px;
+    }
+
+    .input {
+      border: 1px solid $grey-CD;
+      border-radius: 8px;
+      padding: 14px 20px;
+      width: 100%;
+      @include font(16px, 400, $black);
+
+      @include respondTo(mobile) {
+        padding: 12px 16px;
+        @include font(14px, 400, $black);
+        border: none;
+        border-radius: none;
+        padding: 0px;
+        outline: none;
+      }
+    }
+
+    .applyBtn {
+      background: $primary-color;
+      @include font(16px, 600, $white);
+      padding: 14px 40px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      @include flex(row, center, center);
+      transition: all 0.3s ease;
+
+      &:active {
+        transform: scale(0.98);
+      }
+
+      @include respondTo(mobile) {
+        padding: 12px;
+        @include font(16px, 600, $primary-color);
+        border: none;
+        background: transparent;
+      }
+    }
+  }
+}

@@ -1,0 +1,364 @@
+@import "../../../styles/variables.scss";
+
+.contactContainer {
+  @include flex(column);
+  padding: 150px 0px;
+  @include respondTo(mobile) {
+    padding: 140px 0 32px 0;
+  }
+  .img-space {
+    position: relative;
+    top: -103px;
+    margin-bottom: -103px;
+    display: flex;
+    justify-content: center;
+
+    img {
+      border-radius: 8px;
+      max-width: 100%;
+      height: auto;
+    }
+
+    @include respondTo(mobile) {
+      margin-bottom: -60px;
+    }
+  }
+  .first {
+    @include flex(column);
+    gap: 40px;
+  }
+
+  .firstCntr {
+    @include flex(row, space-between, start);
+    padding: 40px 0;
+    gap: 40px;
+
+    @include respondTo(mobile) {
+      @include flex(column, center, center);
+      padding: 0;
+      text-align: center;
+      gap: 12px;
+    }
+
+    .question {
+      @include font(32px, 700, $black);
+      width: 30%;
+
+      @include respondTo(mobile) {
+        @include font(18px, 700, $black);
+        width: 100%;
+      }
+    }
+
+    .answer {
+      @include font(16px, 500, $grey-48);
+      width: 70%;
+
+      @include respondTo(mobile) {
+        @include font(14px, 500, $grey-48);
+        width: 100%;
+      }
+    }
+  }
+
+  .mapContent {
+    // @include flex(row, space-between, center);
+    display: flex;
+    margin: 40px 0;
+    gap: 20px;
+
+    @include respondTo(mobile) {
+      @include flex(column, center, center);
+      width: 100%;
+    }
+
+    .content {
+      // @include flex(column, space-between, center);
+      flex: 1;
+      padding: 20px;
+      text-align: center;
+      border: 1px solid $grey-EE;
+      border-radius: 20px;
+    }
+
+    .heading1 {
+      @include font(20px, 600, $primary-color);
+      margin-top: 20px;
+      margin-bottom: 8px;
+
+      @include respondTo(mobile) {
+        @include font(18px, 700, $primary-color);
+      }
+    }
+
+    .subhead {
+      @include font(16px, 500, $grey-7A);
+
+      @include respondTo(mobile) {
+        @include font(14px, 500, $grey-7A);
+      }
+    }
+
+    .ul-list {
+      text-align: start;
+    }
+  }
+
+  .deliverContent {
+    @include flex(column, center, center);
+    text-align: center;
+    gap: 16px;
+
+    .we-deliver {
+      @include font(32px, 700, $black);
+    }
+
+    .we-deliver-text {
+      @include font(18px, 500, $grey-7A);
+    }
+  }
+
+  .wrapper {
+    background-color: $white;
+    // padding: 4rem 2rem;
+    padding: 0;
+    text-align: center;
+
+    @include respondTo(mobile) {
+      padding: 0;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .heading {
+      @include font(32px, 700, $black);
+      margin-bottom: 0.5rem;
+
+      @include respondTo(mobile) {
+        @include font(18px, 700, $black);
+      }
+    }
+
+    .subtext {
+      @include font(18, 500, $grey-7A);
+      max-width: 750px;
+      margin: 0 auto 3rem auto;
+
+      @include respondTo(mobile) {
+        @include font(14px, 500, $grey-7A);
+      }
+    }
+
+    .grid {
+      @include flex(row, center, stretch, wrap);
+      gap: 1.5rem;
+
+      @include respondTo(mobile) {
+        gap: 16px;
+      }
+    }
+
+    .card {
+      background: #ffe27c26;
+      border-radius: 16px;
+      padding: 12px;
+      width: calc(20% - 1.5rem);
+      text-align: center;
+      transition: all 0.3s ease;
+
+      .imageBox {
+        height: 80px;
+        width: 80px;
+        margin: 0 auto 1rem;
+        @include flex(center, center);
+      }
+
+      h4 {
+        @include font(1rem, 700, $black);
+        margin-bottom: 0.5rem;
+      }
+
+      p {
+        @include font(0.9rem, 400, $grey-62, 1.4);
+        // @include lineClamp(2);
+      }
+    }
+
+    @include respondTo(mobile) {
+      .card {
+        width: calc(50% - 1rem);
+      }
+    }
+
+    @include respondTo(tablet) {
+      .card {
+        width: calc(33.33% - 1rem);
+      }
+    }
+
+    @include respondTo(desktop) {
+      .card {
+        width: calc(20% - 1.5rem);
+      }
+    }
+  }
+
+  .rewrapper {
+    padding: 4rem 2rem;
+    background-color: $white;
+    margin-top: 30px;
+
+    @include respondTo(mobile) {
+      padding: 0;
+    }
+
+    .container {
+      @include flex(row, space-between, flex-start);
+      gap: 4rem;
+      max-width: 1200px;
+      margin: 0 auto;
+
+      @include respondTo(mobile) {
+        flex-direction: column;
+        gap: 2rem;
+        text-align: center;
+      }
+    }
+
+    .left {
+      flex: 1;
+
+      h2 {
+        @include font(2rem, 700, $black);
+        margin-bottom: 1rem;
+        line-height: 1.3;
+
+        @include respondTo(mobile) {
+          @include font(18px, 700, $black);
+        }
+      }
+
+      p {
+        @include font(1rem, 400, $grey-62);
+        max-width: 380px;
+
+        @include respondTo(mobile) {
+          margin: 0 auto;
+        }
+      }
+    }
+
+    .right {
+      flex: 1.5;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .row {
+      @include flex(row, flex-start, flex-start);
+      gap: 0.75rem;
+      text-align: left;
+
+      @include respondTo(mobile) {
+        padding: 16px;
+        border: 1px solid $grey-EE;
+        border-radius: 8px;
+        align-items: center;
+      }
+
+      .icon {
+        flex-shrink: 0;
+        border-radius: 8px;
+        padding: 0.6rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        img {
+          object-fit: contain;
+        }
+      }
+
+      .content {
+        h4 {
+          @include font(18px, 600, $black);
+          margin-bottom: 0.25rem;
+
+          @include respondTo(mobile) {
+            @include font(14px, 600, $black);
+          }
+        }
+
+        p {
+          @include font(0.9rem, 400, $grey-62, 1.5);
+
+          @include respondTo(mobile) {
+            @include font(14px, 600, $grey-62);
+          }
+        }
+      }
+    }
+
+    @include respondTo(mobile) {
+      .row {
+        justify-content: center;
+        .content {
+          text-align: left;
+        }
+      }
+    }
+  }
+
+  .about-contact {
+    background: url("../../../../public/assets/images/aboutUs/background.svg")
+      no-repeat center center;
+    background-size: cover;
+    padding: 40px 250px;
+    margin-top: 20px;
+    border-radius: 12px;
+    text-align: center;
+    @include font(16px, 500, $white);
+    @include flex(column, center, center);
+
+    @include respondTo(mobile) {
+      background: url("../../../../public/assets/images/aboutUs/mobilebackground.svg")
+        no-repeat center center;
+      background-size: cover;
+      border-radius: 8px;
+      padding: 28px 16px;
+    }
+
+    .contact-text {
+      @include font(40px, 700, $white);
+
+      @include respondTo(mobile) {
+        @include font(20px, 600, $white);
+      }
+    }
+    .contact-msg {
+      @include font(16px, 400, $white);
+
+      @include respondTo(mobile) {
+        @include font(14px, 500, $white);
+      }
+    }
+
+    .contact-button {
+      @include font(14px, 700, $primary-color);
+      padding: 10px 100px;
+      border: none;
+      border-radius: 4px;
+      margin-top: 30px;
+
+      @include respondTo(mobile) {
+        @include font(14px, 500, $primary-color);
+        padding: 10px 50px;
+        margin-top: 16px;
+      }
+    }
+  }
+}

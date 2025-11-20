@@ -1,0 +1,89 @@
+@import '../../../../../../styles/variables.scss';
+
+.locationModalContent {
+    padding: 24px;
+
+    @include respondTo(mobile) {
+        @include font(20px, 600, $black);
+        padding: 24px 16px;
+    }
+
+    .locationTitle {
+        @include font(24px, 600, $black);
+        margin-bottom: 20px;
+
+        @include respondTo(mobile) {
+            @include font(20px, 600, $black);
+        }
+    }
+
+    .currentLocation_prnt_div {
+        @include flex(row, space-between, center);
+        margin: 15px 0px 18px;
+
+        @include respondTo(mobile) {
+            @include flex(row, center, center);
+            margin: 2px 0px 6px;
+        }
+
+        .locationTitle {
+            @include font(24px, 600, $black);
+            margin-bottom: 0px;
+
+            @include respondTo(mobile) {
+                @include font(20px, 600, $black);
+            }
+        }
+
+        .curr-locatn {
+            @include font(16px, 500, $primary-color);
+            cursor: pointer;
+            border-radius: 4px;
+            padding: 12px 28px;
+            border: 1px solid $primary-color;
+        }
+    }
+
+    .non-logg-header {
+        @include font(32px, 700, $black);
+        margin-bottom: 24px;
+
+        @include respondTo(mobile) {
+            @include font(20px, 600, $black);
+            margin-bottom: 20px;
+        }
+    }
+
+    .auto-complt-input {
+        @include flex(row, null, center);
+        margin-top: 32px;
+        gap: 16px;
+
+        .pin-absolte {
+            @include position(absolute, 13px, null, null, 20px);
+        }
+
+        .go-location {
+            cursor: pointer;
+        }
+    }
+
+    .support-or {
+        @include font(20px, 500, $grey-7A);
+        text-align: center;
+        margin-top: 16px;
+    }
+
+    .currntLocatin {
+        img {
+            position: absolute;
+            bottom: 12px;
+            right: 12px;
+            z-index: 999999;
+        }
+    }
+
+    .outlt_list {
+        margin: 0;
+    }
+}

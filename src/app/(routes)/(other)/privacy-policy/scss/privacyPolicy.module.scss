@@ -1,0 +1,28 @@
+@import "../../../../../styles/variables.scss";
+
+.privacyPolicyContainer {
+  padding: 75px 0 40px;
+  @include position(absolute, 60px, null, null, null);
+  width: 100%;
+
+  background: url("../../../../../../public/assets/images/privacyPolicy/HeroSection.svg");
+
+  @include respondTo(mobile) {
+    @include position(absolute, 20px, null, null, null);
+    padding: 50px 0 40px;
+    background: url("../../../../../../public/assets/images/privacyPolicy/mwebHeroSection.svg");
+  }
+
+  .headingContainer {
+    @include flex(row, center, center);
+
+    .privacyPolicy {
+      @include font(48px, 700, $white);
+
+      @include respondTo(mobile) {
+        margin-top: 26px;
+        @include font(28px, 700, $white);
+      }
+    }
+  }
+}

@@ -1,0 +1,156 @@
+@import '../../../../../styles/variables.scss';
+
+.desk_top_cntnr {
+    @include flex(null, null, center, unset);
+    background-color: $grey-F4;
+    border-radius: 30px;
+    border: 1px solid $grey-CD;
+    text-wrap: nowrap;
+    padding: 3px 4px;
+
+    @include respondTo(mobile) {
+        width: 100%;
+        padding: 6px;
+    }
+
+    .OrderDeliveryType {
+        border-radius: 30px;
+        padding: 5px 15px;
+        cursor: pointer;
+        text-align: center;
+
+        @include respondTo(mobile) {
+            width: 50%;
+        }
+
+        .standrd-text {
+            margin-bottom: 2px;
+            @include font(14px, 600, $black);
+            @include flex(row, center, center);
+            gap: 3px;
+        }
+
+        .nextDay-text {
+            @include font(12px, 500, $black);
+        }
+    }
+
+    .active {
+        padding: 5px 20px;
+        background-color: $primary-color;
+        color: $white;
+
+        .standrd-text {
+            @include font(14px, 600, $white);
+        }
+
+        .nextDay-text {
+            @include font(12px, 500, $white);
+        }
+    }
+
+    :first-child {
+        .active {
+            border-top-right-radius: 0;
+        }
+    }
+
+    :last-child {
+        .active {
+            border-top-left-radius: 0;
+        }
+    }
+}
+
+.switchStandQueck {
+    position: relative;
+    display: inline-block;
+    width: 90px;
+    height: 35px;
+    border-radius: 25px;
+}
+
+.switchStandQueck input {
+    display: none;
+}
+
+.switchStandQueck .slider {
+    @include position(absolute, 0, 0, 0, 0, unset);
+    cursor: pointer;
+    -webkit-transition: 0.4s;
+    transition: 0.4s;
+}
+
+.switchStandQueck .slider:before {
+    @include position(absolute, 0, null, 0, 4px, unset);
+    content: "";
+    height: 25px;
+    width: 25px;
+    margin: auto;
+    background-color: $white;
+    -webkit-transition: 0.4s;
+    transition: 0.4s;
+}
+
+.switchStandQueck input:checked+.slider:before {
+    background-color: $white;
+    background-image: url("/assets/images/header/panSelectTogg.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    border: 2px solid $primary-color;
+    width: 25px;
+    height: 25px;
+}
+
+// .switchStandQueck input:checked+.slider {
+//     background-color: $secondary-color6;
+// }
+
+.switchStandQueck input:checked+.slider:before {
+    -webkit-transform: translateX(56px);
+    -ms-transform: translateX(56px);
+    transform: translateX(56px);
+}
+
+/*------ ADDED CSS ---------*/
+.switchStandQueck .on {
+    display: none;
+}
+
+.switchStandQueck .on {
+    color: $white;
+    @include position(absolute, 50%, null, null, 0%, unset);
+    @include font(10px, 700, $white, 1);
+    transform: translate(20%, -50%);
+    user-select: none;
+    width: 54px;
+    text-align: center;
+}
+
+.switchStandQueck .off {
+    @include position(absolute, 50%, 0%, null, null, unset);
+    @include font(12px, 700, #9ac0ae, 1);
+    transform: translate(-11%, -50%);
+    user-select: none;
+    width: 50px;
+    text-align: center;
+}
+
+.switchStandQueck input:checked+.slider .on {
+    display: block;
+}
+
+.switchStandQueck input:checked+.slider .off {
+    display: none;
+}
+
+/*--------- END --------*/
+
+/* Rounded sliders */
+.switchStandQueck .slider.round {
+    border-radius: 25px;
+}
+
+.switchStandQueck .slider.round:before {
+    border-radius: 50%;
+}

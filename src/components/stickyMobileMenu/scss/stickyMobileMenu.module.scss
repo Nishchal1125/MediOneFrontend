@@ -1,0 +1,46 @@
+@import "../../../styles/variables.scss";
+
+@include respondTo(mobile) {
+  .stickyMenuContainer {
+    @include flex(row, space-between, center);
+    padding: 5px 0;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: $white;
+    border-top: 1px solid $grey-EE;
+    z-index: 99;
+
+    .itemContainer {
+      @include flex(column, center, center);
+      width: 100%;
+      gap: 5px;
+      text-decoration: none;
+      color: inherit;
+      padding: 9px 15px;
+
+      &:hover,
+      &:focus,
+      &:active,
+      &:visited {
+        text-decoration: none;
+        color: inherit;
+      }
+
+      .iconContainer {
+        @include flex(row, center, center);
+        min-height: 24px;
+
+        .icon {
+          color: $grey-7A;
+        }
+      }
+
+      .itemName {
+        @include font(12px, 500, $grey-7A);
+        margin-top: auto;
+      }
+    }
+  }
+}

@@ -1,0 +1,74 @@
+@import '../../../../styles/variables.scss';
+
+.swiper {
+    position: static;
+
+    .swiper-button-prev {
+        position: absolute;
+        left: -28px;
+        width: 40px;
+        height: 40px;
+        transform: translateY(-50%);
+
+        &::after {
+            content: "";
+            display: block;
+            width: 40px;
+            height: 40px;
+            background: url("/assets/images/navigationButton.svg") no-repeat center center;
+            background-size: contain;
+        }
+
+        transform: rotate(180deg);
+    }
+
+    .swiper-button-next {
+        position: absolute;
+        right: -28px;
+        width: 40px;
+        height: 40px;
+        transform: translateY(-50%);
+
+        &::after {
+            content: "";
+            display: block;
+            width: 40px;
+            height: 40px;
+            background: url("/assets/images/navigationButton.svg") no-repeat center center;
+            background-size: contain;
+        }
+
+        transform: rotate(0deg);
+    }
+
+    .swiper-button-disabled {
+        display: none;
+    }
+}
+
+.home-swiper {
+    border-radius: 20px;
+    max-height: 590px;
+
+    .swiper-pagination {
+        .swiper-pagination-bullet {
+            background: $white !important;
+            width: 20px !important;
+            height: 10px !important;
+            margin: 0 5px !important;
+            border-radius: 50px !important;
+        }
+
+        .swiper-pagination-bullet-active {
+            background: $primary-color !important;
+            width: 50px !important;
+        }
+    }
+}
+
+.category-swiper-head {
+
+    .swiper-slide {
+        width: auto !important;
+    }
+}

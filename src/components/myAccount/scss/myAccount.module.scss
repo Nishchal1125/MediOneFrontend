@@ -1,0 +1,159 @@
+@import "../../../styles/variables.scss";
+
+.myAccountWrappper {
+  width: 100%;
+  @include flex(row, space-between);
+  gap: 20px;
+
+  @include respondTo(mobile) {
+    @include flex(column);
+    gap: 16px;
+  }
+}
+
+.sidebarWrapper {
+  width: 30%;
+  border-radius: 16px;
+  padding: 20px;
+  gap: 24px;
+  box-shadow: 0px 0px 5px $shadow;
+  align-self: start;
+
+  @include respondTo(mobile) {
+    all: unset;
+  }
+}
+
+.sidebarContainer {
+  gap: 16px;
+  @include flex(column);
+
+  .sidebarItems {
+    @include flex(row, space-between, center);
+    border-radius: 8px;
+    padding: 16px;
+    color: $grey-48;
+    text-decoration: none;
+    background: transparent;
+    border: 1px solid $grey-EE;
+
+    .sidebarItemsText {
+      @include font(16px, 500);
+    }
+  }
+
+  .sidebarItems:hover {
+    background: $primary-color;
+    color: $white;
+  }
+
+  .active {
+    background-color: $primary-color;
+    color: $white;
+  }
+
+  .itemArrawIconhide {
+    display: block;
+  }
+
+  .sidebarItems:hover {
+    .itemArrawIconhide {
+      display: block;
+    }
+
+    .itemArrawIcon {
+      display: none;
+    }
+  }
+
+  .active {
+    background-color: $primary-color;
+    color: $white;
+
+    .itemArrawIconhide {
+      display: block;
+    }
+
+    .itemArrawIcon {
+      display: none;
+    }
+  }
+
+  .itemArrawIconhide {
+    display: none;
+  }
+}
+
+.gstContainer {
+  @include flex(row, space-between, center);
+  @include font(16px, 500, $grey-48);
+  margin-top: 16px;
+  width: 100%;
+  padding: 16px;
+  border: 1px solid $grey-EE;
+  border-radius: 8px;
+  background-color: $white;
+  cursor: pointer;
+}
+
+.logOutContainer {
+  display: none;
+
+  @include respondTo(mobile) {
+    @include flex();
+    margin-top: 40px;
+    width: 100%;
+    padding: 16px;
+    border: 1px solid $grey-EE;
+    border-radius: 8px;
+    background-color: $white;
+    cursor: pointer;
+  }
+
+  .logoutBtn {
+    @include flex(row, start, center);
+    gap: 9px;
+    align-items: center;
+    border: none;
+    background: transparent;
+    padding: 0;
+
+    .logoutIcon {
+      color: $light-color-2B;
+    }
+
+    .logout {
+      @include font(16px, 500, $light-color-2B);
+    }
+  }
+}
+
+.rightside {
+  width: 70%;
+
+  @include respondTo(mobile) {
+    width: 100%;
+    order: 2;
+  }
+}
+
+.notLogin {
+  @include flex(column, center, center);
+  margin-top: 120px;
+  margin-bottom: 100px;
+  gap: 20px;
+
+  .btnContainer {
+    width: 100%;
+
+    .btn {
+      @include font(16px, 600, $white);
+      background-color: $primary-color;
+      padding: 10px 0;
+      width: 100%;
+      border-radius: 4px;
+
+      border: none;
+    }
+  }
+}

@@ -1,0 +1,55 @@
+@import "../../../../../styles/variables.scss";
+
+.popupContainer {
+  @include flex(column, center, center);
+  border-radius: 24px;
+  padding: 40px 16px;
+  position: relative;
+
+  @include respondTo(mobile) {
+    padding: 28px 16px;
+  }
+
+  .crossIcon {
+    color: $grey-48;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+    z-index: 1;
+  }
+
+  .contentContainer {
+    text-align: center;
+
+    .imageContainer {
+      @include flex(row, center, center);
+      margin-bottom: 32px;
+
+      @include respondTo(mobile) {
+        margin-bottom: 24px;
+      }
+    }
+
+    .textContainer {
+      padding: 0 25px;
+
+      .submittedHeading {
+        @include font(24px, 600, $black);
+        margin-bottom: 8px;
+
+        @include respondTo(mobile) {
+          @include font(18px, 600, $black);
+        }
+      }
+
+      .thanksText {
+        @include font(18px, 400, $grey-7A);
+
+        @include respondTo(mobile) {
+          @include font(14px, 400, $grey-7A);
+        }
+      }
+    }
+  }
+}

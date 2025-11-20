@@ -1,0 +1,96 @@
+@import "../../../../../../styles/variables.scss";
+
+.popupWrapper {
+  @include flex(column, "center", center);
+  padding: 40px 16px;
+  gap: 10px;
+  .popupContainer {
+    @include flex(column, "", center);
+    gap: 20px;
+    .switch {
+      @include font(18px, 600, $black);
+      @include respondTo(mobile) {
+        @include font(11px , 400 , $black);
+      }
+
+    }
+
+    .heading {
+      @include font(28px, 700, $black);
+      justify-content: baseline;
+    }
+    .quickText {
+      @include font(12px, 500, $grey-7A);
+    }
+    .switchBtn {
+      width: 100%;
+      padding: 16px 40px;
+      border-radius: 8px; // smoother edges
+      background: $primary-color-1;
+      @include font(16px, 600, $white);
+      outline: none;
+      border: none;
+    }
+  }
+}
+
+// @import "../../../../../../styles/variables.scss";
+
+// .popupWrapper {
+//   @include flex(column, "center", center);
+//   padding: 40px 16px;
+//   gap: 10px;
+
+//   .popupContainer {
+//     @include flex(column, "", center);
+//     gap: 20px;
+
+//     .switch {
+//       @include font(1.125rem, 600, $black); // 18px -> rem
+//     }
+
+//     .heading {
+//       @include font(1.75rem, 700, $black); // 28px -> rem
+//       justify-content: baseline;
+//       text-align: center; // better alignment on mobile
+//     }
+
+//     .quickText {
+//       @include font(0.875rem, 500, $grey-7A); // 12px -> rem
+//       text-align: center;
+//     }
+
+//     .switchBtn {
+//       width: 100%;
+//       padding: 1rem 2rem; // 16px 40px -> rem
+//       border-radius: 8px;
+//       background: $primary-color-1;
+//       @include font(1rem, 600, $white); // 16px -> rem
+//       outline: none;
+//       border: none;
+//     }
+//   }
+// }
+
+// @include respondTo(mobile) {
+//   .popupWrapper {
+//     padding: 20px 12px;
+//     .popupContainer {
+//       gap: 12px;
+
+//       .switch {
+//         font-size: 1rem; // 16px
+//       }
+//       .heading {
+//         font-size: 1.25rem; // 20px
+//       }
+//       .quickText {
+//         font-size: 0.75rem; // 12px
+//       }
+//       .switchBtn {
+//         padding: 0.75rem 1.5rem;
+//         font-size: 0.9rem;
+//       }
+//     }
+//   }
+// }

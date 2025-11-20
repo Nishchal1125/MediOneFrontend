@@ -1,0 +1,25 @@
+@import "../../../styles/variables.scss";
+
+.rightBannerContainer {
+  @include flex(row, start, center);
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  margin-bottom: 12px;
+
+  @include respondTo(mobile) {
+    border-radius: 8px;
+  }
+
+  .img {
+    box-shadow: 0px 0px 10px 0px #1016300d;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    margin: 0;
+    border-radius: 0;
+  }
+}

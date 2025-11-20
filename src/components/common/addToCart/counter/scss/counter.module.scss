@@ -1,0 +1,43 @@
+@import '../../../../../styles/variables.scss';
+
+.cartUpdateCounter {
+    @include flex(row, center, stretch);
+    border: 2px solid $primary-color;
+    border-radius: 4px;
+
+    .minusAction {
+        padding: 12px 15px;
+        cursor: pointer;
+        @include flex(row, center, center);
+        background-color: $primary-color;
+
+        @include respondTo(mobile) {
+            padding: 8px;
+        }
+    }
+
+    .disabledQtyUpdte {
+        pointer-events: none;
+        cursor: not-allowed;
+        opacity: 0.3;
+    }
+
+    .inputAction {
+
+        input {
+            width: 52px;
+            text-align: center;
+            height: 100%;
+            border: none;
+            @include font(16px, 700, $black);
+
+            @include respondTo(mobile) {
+                width: 35px;
+            }
+
+            &:focus {
+                outline: none;
+            }
+        }
+    }
+}

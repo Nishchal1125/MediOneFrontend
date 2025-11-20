@@ -1,0 +1,190 @@
+@import "../../../../styles/variables.scss";
+
+.formContainer {
+  @include flex(column);
+  padding: 20px;
+  border-radius: 16px;
+  gap: 20px;
+  box-shadow: 0px 0px 5px 0px $shadow;
+  margin-bottom: 20px;
+
+  @include respondTo(mobile) {
+    padding: 0px;
+    border-radius: 0px;
+    box-shadow: none;
+    gap: 16px;
+  }
+
+  .main-heading {
+    @include flex(row, space-between, center);
+
+    .profileHeading {
+      @include font(18px, 600, $black);
+      margin: 0;
+      padding: 5px 0;
+    }
+
+    .btn {
+      @include flex(row, space-between, center);
+      gap: 20px;
+
+      .deleteBtn {
+        @include font(14px, 600, $red-E2);
+        @include flex(row, space-between, center);
+        padding: 7px 16px;
+        background-color: $white;
+        border-radius: 4px;
+        border: 1px solid $red-E2;
+        gap: 4px;
+        cursor: pointer;
+
+        .deleteText {
+          margin-top: 2px;
+        }
+      }
+
+      .editBtn {
+        @include font(14px, 600, $white);
+        padding: 8px 16px;
+        background-color: $primary-color-1;
+        border-radius: 4px;
+        border: none;
+      }
+    }
+  }
+
+  .data-Content {
+    @include flex(column);
+    gap: 8px;
+
+    .heading {
+      @include font(18px, 400, $black);
+
+      @include respondTo(mobile) {
+        @include font(16px, 500, $black);
+      }
+    }
+
+    .field {
+      @include font(16px, 400, $black);
+      border: 1px solid $grey-D9;
+      border-radius: 8px;
+      width: 100%;
+      padding: 16px 0px 16px 16px;
+
+      @include respondTo(mobile) {
+        @include font(14px, 400, $black);
+      }
+    }
+  }
+
+  .lift {
+    @include flex(row);
+    gap: 16px;
+
+    @include respondTo(mobile) {
+      @include flex(column);
+      gap: 10px;
+    }
+  }
+
+  .liftButton {
+    @include flex(row, "", center);
+    gap: 4px;
+    padding: 12px 32px;
+    background-color: $light-color-FB;
+    border: 1px solid $light-color-FB;
+    border-radius: 60px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+
+    &:disabled {
+      cursor: not-allowed;
+      opacity: 1;
+    }
+
+    .liftFieldContent {
+      @include font(16px, 500, $grey-48);
+
+      @include respondTo(mobile) {
+        @include font(14px, 500, $grey-48);
+      }
+    }
+
+    .liftFieldContent.activeLiftContent {
+      @include font(16px, 500, $white);
+    }
+
+    .itemhoverIconhide {
+      display: none;
+    }
+
+    @include respondTo(mobile) {
+      width: 100%;
+      @include flex(row, center);
+      padding: 12px 20px;
+    }
+  }
+
+  .liftButton.activeLift {
+    background-color: $primary-color;
+    @include font(16px, 500, $white);
+    border-color: $primary-color;
+  }
+
+  @include respondTo(mobile) {
+    .btn-container {
+      padding: 12px 16px;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      border-radius: 0;
+      z-index: 100;
+      background-color: $white;
+      box-shadow: 0px -2px 4px 0px $shadow-1;
+
+      .editBtn {
+        @include font(14px, 600, $white);
+        padding: 12px 0px;
+        border-radius: 4px;
+        width: 100%;
+        background: $primary-color;
+        border: none;
+      }
+    }
+  }
+}
+
+.formFieldContainer {
+  @include flex(column);
+  gap: 8px;
+
+  @include respondTo(mobile) {
+    gap: 8px;
+  }
+  .form-label {
+    @include font(18px, 400, $black);
+
+    @include respondTo(mobile) {
+      @include font(16px, 500, $black);
+    }
+  }
+  .formInput {
+    padding: 16px 6px;
+    border: 1px solid $grey-D9;
+    border-radius: 8px;
+    width: 100%;
+  }
+}
+
+.errorMsg {
+  @include font(12px, 500, $red-E2);
+  margin-top: 2px;
+  margin-left: 2px;
+}
+
+.disable {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

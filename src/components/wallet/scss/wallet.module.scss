@@ -1,0 +1,346 @@
+@import "../../../styles/variables.scss";
+
+.wallet-container {
+  margin-bottom: 60px;
+
+  @include respondTo(mobile) {
+    margin-bottom: 40px;
+  }
+
+  .wallet-header-section {
+    @include flex(row, space-between, center);
+    margin-bottom: 32px;
+
+    @include respondTo(mobile) {
+      flex-direction: column;
+      align-items: flex-start;
+      margin-bottom: 15px;
+    }
+
+    .wallet-title {
+      @include font(1.5rem, 600, $black);
+      margin-bottom: 0;
+
+      @include respondTo(mobile) {
+        display: none;
+      }
+    }
+
+    .balance-info {
+      @include flex(row, flex-start, center);
+      gap: 0.5rem;
+
+      @include respondTo(mobile) {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+      }
+
+      .balance-label {
+        @include font(20px, 400, $grey-7A);
+        margin-bottom: 0;
+
+        @include respondTo(mobile) {
+          @include font(14px, 400, $grey-7A);
+          order: 2;
+        }
+      }
+
+      .balance-amount {
+        @include font(24px, 700, $primary-color);
+        margin-bottom: 0;
+
+        @include respondTo(mobile) {
+          @include font(32px, 700, $primary-color);
+          order: 1;
+        }
+      }
+    }
+  }
+
+  .wallet-main-section {
+    @include flex(row, space-between, center);
+
+    @include respondTo(mobile) {
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .wallet-topup-card {
+      @include flex(column, space-between);
+      background-color: $white;
+      border-radius: 16px;
+      border: $grey-EE 1px solid;
+      padding: 20px;
+      width: 700px;
+
+      @include respondTo(mobile) {
+        width: 100%;
+        padding: 16px;
+      }
+
+      .wallet-topup-title {
+        @include font(18px, 600, $black);
+        margin-bottom: 20px;
+        flex-shrink: 0;
+
+        @include respondTo(mobile) {
+          @include font(14px, 600, $black);
+          margin-bottom: 16px;
+        }
+      }
+
+      .wallet-topup-options {
+        @include flex(row, flex-start, center, wrap);
+        gap: 16px;
+        margin-bottom: 28px;
+        flex-shrink: 0;
+
+        @include respondTo(mobile) {
+          gap: 8px;
+          margin-bottom: 20px;
+        }
+
+        .wallet-topup-btn {
+          @include font(20px, 600, $primary-color);
+          @include flex(row, center, center);
+          padding: 0.75rem 1.5rem;
+          border-radius: 60px;
+          border: 1px solid $primary-color;
+          background-color: transparent;
+          color: $primary-color;
+          transition: 0.2s ease;
+          cursor: pointer;
+
+          @include respondTo(mobile) {
+            @include font(16px, 600, $primary-color);
+            padding: 8px 16px;
+            min-width: 50px;
+            flex: 1;
+            max-width: calc(33.333% - 6px);
+            border-radius: 60px;
+          }
+
+          &.active {
+            background-color: $primary-color;
+            color: $white;
+            border-color: $primary-color;
+          }
+
+          &:hover {
+            background-color: $primary-color;
+            color: $white;
+          }
+        }
+      }
+
+      .wallet-topup-input-wrapper {
+        @include flex(column, center);
+        position: relative;
+        flex-grow: 1;
+        margin-bottom: 20px;
+
+        @include respondTo(mobile) {
+          margin-bottom: 20px;
+          flex-grow: 0;
+        }
+
+        .wallet-topup-subtitle {
+          @include font(17px, 400, $black);
+
+          @include respondTo(mobile) {
+            @include font(13px, 400, $black);
+            margin-bottom: 8px;
+          }
+        }
+
+        .wallet-topup-input {
+          @include font(16px, 400, $grey-77);
+          width: 100%;
+          padding: 0.6rem 1rem;
+          border-radius: 8px;
+          border: 1px solid $grey-7A;
+
+          @include respondTo(mobile) {
+            @include font(14px, 400, $grey-77);
+            padding: 0.4rem 0.6rem;
+            margin-top: 6px;
+          }
+
+          &::placeholder {
+            color: $grey-62;
+          }
+        }
+      }
+
+      .wallet-topup-submit {
+        text-align: center;
+        margin-top: auto;
+        flex-shrink: 0;
+
+        @include respondTo(mobile) {
+          margin-top: 0;
+        }
+
+        .wallet-topup-submit-btn {
+          @include font(16px, 600, $white);
+          background: $primary-color-1;
+          padding: 0.75rem 2rem;
+          border-radius: 4px;
+          display: inline-block;
+          width: 100%;
+          cursor: pointer;
+          transition: background 0.3s ease;
+
+          @include respondTo(mobile) {
+            @include font(14px, 600, $white);
+            padding: 0.6rem 1rem;
+          }
+
+          &:hover {
+            background: $primary-color;
+          }
+        }
+      }
+    }
+
+    .wallet-image-section {
+      @include flex(row, center, flex-start);
+      flex: none;
+
+      @include respondTo(mobile) {
+        @include flex(row, space-between, center);
+        width: 100%;
+        order: -1;
+      }
+    }
+  }
+
+  .date-filters {
+    @include flex(row, flex-end, center);
+    gap: 1rem;
+
+    .date-input-group {
+      @include flex(column, flex-start, flex-start);
+
+      label {
+        @include font(0.875rem, 600, $black);
+        margin-bottom: 0.25rem;
+      }
+
+      input {
+        padding: 0.5rem;
+        border: 1px solid $grey-7A;
+        border-radius: 4px;
+      }
+    }
+  }
+
+  .OrderHistory {
+    @include flex(column);
+    padding: 20px;
+    gap: 20px;
+    border: 1px solid $grey-EE;
+    border-radius: 16px;
+    box-shadow: 0px 0px 5px 0px #0000001f;
+    margin-top: 40px;
+
+    .transaction-header {
+      @include flex(row, space-between, center);
+
+      .transaction-title1 {
+        @include font(20px, 600, $black);
+        margin-bottom: 0;
+
+        @include respondTo(mobile) {
+          @include font(16px, 600, $black);
+        }
+      }
+    }
+
+    .transactionHistoryList {
+      @include flex(column);
+      gap: 12px;
+      padding: 20px;
+      border: 1px solid $grey-EE;
+      border-radius: 12px;
+
+      @include respondTo(mobile){
+        padding: 0px;
+        border: none;
+      }
+    }
+  }
+
+  .transaction-item {
+    @include flex(row, space-between, center);
+    background-color: $white;
+
+    border-bottom: 1px solid $grey-EE;
+
+    &:last-child {
+      border-bottom: none;
+    }
+
+    .transaction-details {
+      width: 100%;
+
+      .transaction-row {
+        @include flex(row, space-between, flex-start);
+        width: 100%;
+
+        .transaction-title2 {
+          @include font(18px, 600, $black);
+          @include lineClamp(1);
+          margin-bottom: 4px;
+          flex: 1;
+          margin-right: 12px;
+
+          @include respondTo(mobile) {
+            @include font(12px, 500, $black);
+          }
+        }
+
+        .transaction-amount {
+          @include font(20px, 600, null);
+          white-space: nowrap;
+          flex-shrink: 0;
+
+          @include respondTo(mobile) {
+            @include font(12px, 600, null);
+          }
+        }
+      }
+
+      .transaction-date {
+        @include font(16px, 400, $grey-7A);
+        margin-bottom: 12px;
+
+        @include respondTo(mobile){
+           @include font(12px, 400, $grey-7A);
+        }
+      }
+    }
+
+    .transaction-amount {
+      @include flex(column, start, start);
+      @include font(20px, 600, $black);
+      margin-bottom: 0;
+
+      @include respondTo(mobile) {
+        @include font(12px, 600, $black);
+      }
+
+      &.positive {
+        color: $green-25;
+      }
+
+      &.negative {
+        color: $red-E2;
+      }
+    }
+  }
+  .walletImg{
+    @include flex(row, center, center);
+  }
+}

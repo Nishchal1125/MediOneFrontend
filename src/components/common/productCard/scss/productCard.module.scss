@@ -1,0 +1,49 @@
+@import "../../../../styles/variables.scss";
+
+.product-card {
+  background: $white;
+  box-sizing: border-box;
+  border: 1px solid $grey-EE;
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  @include flex(column);
+  box-shadow: 0px 0px 10px rgba(16, 22, 48, 0.05);
+  height: 525px;
+
+  .product-footer {
+    @include flex(row, space-between, center);
+    padding: 15px 20px 25px;
+  }
+
+  .bulkAll {
+    padding: 0 20px;
+    min-height: 134.33px;
+  }
+
+  .separator-line {
+    width: 100%;
+    border-top: 1px solid $grey-EE;
+  }
+
+  @include respondTo(mobile) {
+    width: 100%;
+    border-radius: 20px;
+    height: 510px;
+
+    .product-footer {
+      padding: 0px 10px;
+      gap: 20px;
+    }
+
+    .bulkAll {
+      width: 100%;
+      padding: 16px 10px;
+      min-height: 148.33px;
+    }
+
+    .separator-line {
+      width: 100%;
+    }
+  }
+}

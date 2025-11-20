@@ -1,0 +1,67 @@
+@import "../../../../styles/variables.scss";
+
+.supportPopupContainer {
+  padding: 40px 16px;
+  position: relative;
+  @include flex(column);
+
+  @include respondTo(mobile) {
+    padding: 28px 16px;
+  }
+
+  .supportContainer {
+    flex: 1;
+    @include flex(column, center, center);
+    text-align: center;
+
+    .helpHeading {
+      @include font(32px, 700, $black);
+      margin-bottom: 40px;
+
+      @include respondTo(mobile) {
+        @include font(20px, 600, $black);
+        margin-bottom: 28px;
+        margin-top: 8px;
+      }
+    }
+
+    .supportImage {
+      margin-bottom: 32px;
+
+      @include respondTo(mobile) {
+        margin-bottom: 24px;
+      }
+    }
+
+    .supportHeading {
+      @include font(24px, 600, $black);
+      margin-bottom: 8px;
+
+      @include respondTo(mobile) {
+        @include font(18px, 600, $black);
+        margin-bottom: 8px;
+      }
+    }
+
+    .callText {
+      @include font(18px, 500, $grey-7A);
+      margin-bottom: 20px;
+
+      @include respondTo(mobile) {
+        @include font(16px, 500, $grey-7A);
+        margin-bottom: 16px;
+      }
+    }
+
+    .chatButton {
+      text-decoration: none;
+      width: 100%;
+      background-color: $primary-color-1;
+      padding: 16px 40px;
+      border: none;
+      border-radius: 4px;
+      @include font(16px, 600, $white);
+      margin-top: auto;
+    }
+  }
+}
