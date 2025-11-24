@@ -124,7 +124,7 @@
 
     .submitButton {
       @include font(16px, 600, $white);
-      background-color: $primary-color;
+      background-color: #106B84;
       padding: 10px 40px;
       border: none;
       border-radius: 5px;
@@ -137,3 +137,4 @@
     }
   }
 }
+

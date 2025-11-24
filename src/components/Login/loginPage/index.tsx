@@ -332,6 +332,23 @@ height={18}
         <button type="submit" className={styles["continuebtn"]}>
           Login with Otp
         </button>
+        
+        <div className={styles["linkContainer"]}>
+          <button
+            type="button"
+            className={styles["linkBtn"]}
+            onClick={() => {
+              if (formik.values.mobile && !formik.errors.mobile) {
+                setPhoneNumber(formik.values.mobile);
+                setPageName("Password");
+              } else {
+                formik.setFieldError("mobile", "Please enter a valid mobile number first");
+              }
+            }}
+          >
+            Login with Password
+          </button>
+        </div>
         {isMobile && (
           <button
             className={styles["skipbtn"]}

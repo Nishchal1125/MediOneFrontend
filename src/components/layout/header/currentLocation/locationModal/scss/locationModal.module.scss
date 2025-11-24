@@ -36,11 +36,11 @@
         }
 
         .curr-locatn {
-            @include font(16px, 500, $primary-color);
+            @include font(16px, 500, #106B84);
             cursor: pointer;
             border-radius: 4px;
             padding: 12px 28px;
-            border: 1px solid $primary-color;
+            border: 1px solid #106B84;
         }
     }
 
@@ -87,3 +87,4 @@
         margin: 0;
     }
 }
+

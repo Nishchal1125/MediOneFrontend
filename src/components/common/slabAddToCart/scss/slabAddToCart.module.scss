@@ -36,7 +36,7 @@
       }
 
       .bulk-add-btn {
-        @include font(16px, 600, $primary-color);
+        @include font(16px, 600, #106B84);
         background: transparent;
         border: none;
         border-radius: 4px;
@@ -75,3 +75,4 @@
     @include font(14px, 600);
   }
 }
+

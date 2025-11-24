@@ -127,7 +127,7 @@
             border-right: none;
 
             .itemName {
-              @include font(14px, 600, $primary-color);
+              @include font(14px, 600, #106B84);
             }
 
             .imgWrapper {
@@ -240,7 +240,7 @@
         background: $active-subcategory-mobile;
 
         .itemName {
-          @include font(14px, 600, $primary-color);
+          @include font(14px, 600, #106B84);
         }
       }
     }
@@ -282,7 +282,7 @@
   @include font(16px, 600, $white);
   padding: 12px 200px;
   border: none;
-  background-color: $primary-color;
+  background-color: #106B84;
   border-radius: 4px;
   margin-top: 20px;
   margin-bottom: 100px;
@@ -294,3 +294,4 @@
      margin-top: 16px;
   }
 }
+

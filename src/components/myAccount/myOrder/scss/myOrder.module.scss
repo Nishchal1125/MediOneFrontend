@@ -48,7 +48,7 @@
       background: $white;
 
       .heading {
-        @include font(14px, 600, $primary-color);
+        @include font(14px, 600, #106B84);
         text-align: left;
         padding: 20px 20px;
         white-space: nowrap;
@@ -148,7 +148,7 @@
 
         .paid {
           padding: 4px 0px;
-          @include font(14px, 500, $primary-color);
+          @include font(14px, 500, #106B84);
         }
 
         .amount {
@@ -238,3 +238,4 @@
     animation: skeleton-loading 1s linear infinite alternate;
   }
 }
+

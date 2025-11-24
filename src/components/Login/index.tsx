@@ -5,10 +5,14 @@ import { __isMobile, getImage } from "@/factory/DIT";
 import Image from "next/image";
 import LoginPage from "./loginPage";
 import OTPPage from "./otpPage";
+import PasswordPage from "./passwordPage/index";
+import ForgotPasswordPage from "./forgotPasswordPage/index";
+import CreatePasswordPage from "./createPasswordPage/index";
 import { useState } from "react";
 
 const LoginModal = ({ isOpen, handleShow, pageName, setPageName }) => {
   const [phoneNumber, setPhoneNumber] = useState();
+  const [userData, setUserData] = useState({});
   const isMobile = __isMobile();
 
   return (
@@ -53,6 +57,25 @@ const LoginModal = ({ isOpen, handleShow, pageName, setPageName }) => {
                 <OTPPage
                   handleShow={handleShow}
                   setPageName={setPageName}
+                  phoneNumber={phoneNumber}
+                />
+              ) : pageName === "Password" ? (
+                <PasswordPage
+                  setPageName={setPageName}
+                  handleShow={handleShow}
+                  phoneNumber={phoneNumber}
+                  userData={userData}
+                />
+              ) : pageName === "ForgotPassword" ? (
+                <ForgotPasswordPage
+                  setPageName={setPageName}
+                  handleShow={handleShow}
+                  setPhoneNumber={setPhoneNumber}
+                />
+              ) : pageName === "CreatePassword" ? (
+                <CreatePasswordPage
+                  setPageName={setPageName}
+                  handleShow={handleShow}
                   phoneNumber={phoneNumber}
                 />
               ) : (

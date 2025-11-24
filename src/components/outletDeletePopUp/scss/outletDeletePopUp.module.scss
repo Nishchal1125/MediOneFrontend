@@ -43,19 +43,20 @@
         .cancelButton {
             @include font(16px, 600, $grey-EE);
             padding: 12px 0;
-            background-color: $primary-color-1;
+            background-color: #106B84;
             border-radius: 4px;
             border: none;
             width: 100%;
         }
 
         .confirmButton {
-            @include font(16px, 600, $primary-color-1);
+            @include font(16px, 600, #106B84);
             padding: 12px 0;
             background-color: $white;
             border-radius: 4px;
-            border: 1px solid $primary-color;
+            border: 1px solid #106B84;
             width: 100%;
         }
     }
 }
+

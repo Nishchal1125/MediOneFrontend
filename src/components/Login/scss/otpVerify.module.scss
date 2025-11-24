@@ -38,7 +38,7 @@
           }
         }
         .edit {
-          @include font(14px, 400, $primary-color);
+          @include font(14px, 400, #106B84);
           cursor: pointer;
 
           @include respondTo(mobile){
@@ -67,7 +67,7 @@
           outline: 0;
           height: 44px;
           width: 44px !important;
-          border: 1px solid $primary-color;
+          border: 1px solid #106B84;
         }
 
         .otp_input_error {
@@ -97,12 +97,15 @@
     @include flex(row, center, center);
 
     @include respondTo(mobile){
-      @include font(14px, 600, $primary-color);
+      @include font(14px, 600, $white);
       margin-top: 12px;
+      background-color: #106B84;
+      padding: 8px 16px;
+      border-radius: 4px;
     }
 
     .ren {
-      color: $primary-color;
+      color: #106B84;
       cursor: pointer;
     }
 
@@ -119,10 +122,11 @@
       padding: 12px 180px;
       border-radius: 4px;
       @include font(16px, 600, $white);
-      background-color: $primary-color-1;
+      background-color: #106B84;
       border: none;
       outline: none;
       padding: 15px;
     }
   }
 }
+

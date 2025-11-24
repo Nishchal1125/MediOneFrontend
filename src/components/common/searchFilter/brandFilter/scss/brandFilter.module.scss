@@ -33,7 +33,7 @@
   }
 
   .open{
-    border-color: $primary-color;
+    border-color: #106B84;
   }
 
   .dropdownMenu {
@@ -70,7 +70,7 @@
       }
 
       .clearAll {
-        @include font(16px, 500, $primary-color);
+        @include font(16px, 500, #106B84);
         cursor: pointer;
       }
     }
@@ -98,7 +98,7 @@
 
         .checkBox {
           cursor: pointer;
-          accent-color: $primary-color;
+          accent-color: #106B84;
         }
       }
     }
@@ -111,7 +111,7 @@
       @include font(16px, 600, $white);
       width: 100%;
       padding: 9px;
-      background: $primary-color;
+      background: #106B84;
       border: none;
       border-radius: 4px;
       cursor: pointer;
@@ -119,8 +119,9 @@
       margin-bottom: 12px;
 
       &:hover {
-        background: darken($primary-color, 5%);
+        background: darken(#106B84, 5%);
       }
     }
   }
 }
+

@@ -43,12 +43,12 @@
   }
 
   .sidebarItems:hover {
-    background: $primary-color;
+    background: #106B84;
     color: $white;
   }
 
   .active {
-    background-color: $primary-color;
+    background-color: #106B84;
     color: $white;
   }
 
@@ -67,7 +67,7 @@
   }
 
   .active {
-    background-color: $primary-color;
+    background-color: #106B84;
     color: $white;
 
     .itemArrawIconhide {
@@ -148,7 +148,7 @@
 
     .btn {
       @include font(16px, 600, $white);
-      background-color: $primary-color;
+      background-color: #106B84;
       padding: 10px 0;
       width: 100%;
       border-radius: 4px;
@@ -157,3 +157,4 @@
     }
   }
 }
+

@@ -71,7 +71,7 @@
       border-radius: 5px;
       padding: 4px 8px;
       @include flex(row, center, center);
-      @include font(12px, 600, $primary-color);
+      @include font(12px, 600, #106B84);
     }
 
     .isPrepaid {
@@ -106,3 +106,4 @@
     }
   }
 }
+

@@ -59,7 +59,7 @@
   }
 
   .refferal {
-    @include font(16px, 500, $primary-color);
+    @include font(16px, 500, #106B84);
     @include flex("", flex-end);
     width: 100%;
     margin-top: 8px;
@@ -69,7 +69,7 @@
     }
 
     @include respondTo(mobile) {
-      @include font(14px, 500, $primary-color);
+      @include font(14px, 500, #106B84);
     }
   }
 
@@ -172,10 +172,10 @@
     }
 
     .verifyBtn {
-      @include font(16px, 600, $primary-color);
+      @include font(16px, 600, #106B84);
       padding: 8px 25px;
       background: $white;
-      border: 1px solid $primary-color;
+      border: 1px solid #106B84;
       border-radius: 4px;
       cursor: pointer;
     }
@@ -196,13 +196,34 @@
     @include font(16px, 600, $white);
     margin-top: 20px;
     cursor: pointer;
-    background-color:  #106B84;
+    background-color: #106B84;
     border-radius: 4px;
     padding: 12px 0px;
     width: 100%;
-    border-radius: 4px;
-    // background-color: $primary-color-1;
     border: none;
+  }
+
+  .linkContainer {
+    @include flex(row, center, center);
+    width: 100%;
+    margin-top: 16px;
+  }
+
+  .linkBtn {
+    @include font(16px, 500, #106B84);
+    background: none;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: 600;
+    
+    &:hover {
+      text-decoration: underline;
+    }
+
+    @include respondTo(mobile) {
+      @include font(14px, 500,#106B84);
+    }
   }
 
   .skipbtn {
@@ -225,7 +246,7 @@
     gap: 8px;
 
     .consent-tick {
-      accent-color: $primary-color;
+      accent-color: #106B84;
       cursor: pointer;
     }
 
@@ -234,3 +255,4 @@
     }
   }
 }
+

@@ -69,11 +69,11 @@
   @include flex(row, center, center);
   gap: 4px;
   padding: 13px 32px;
-  background-color: $light-color-FB;
+  background: $light-color-FB;
   border: 1px solid $light-color-FB;
   border-radius: 60px;
   cursor: pointer;
-  transition: background-color 0.2s ease;
+  transition: background#106B84 0.2s ease;
 
   @include respondTo(mobile) {
     @include flex(row, center, center);
@@ -95,7 +95,7 @@
 }
 
 .addressTypeButton:hover {
-  background: $primary-color;
+  background: #106B84;
 
   .addressFieldContent {
     color: $white;
@@ -109,7 +109,7 @@
 }
 
 .addressTypeButton.active {
-  background-color: $primary-color;
+  background: #106B84;
 
   .addressFieldContent {
     color: $white;
@@ -148,7 +148,7 @@
 
 .submitButton {
   @include font(16px, 600, $white);
-  background-color: $primary-color-1;
+  background: #106B84;
   padding: 12px 40px;
   border: none;
   border-radius: 4px;
@@ -166,7 +166,7 @@
     width: 100%;
     border-radius: 0;
     z-index: 100;
-    background-color: $white;
+    background: $white;
     border-top: 1px solid $white;
 
     .submitButton {
@@ -175,7 +175,7 @@
       padding: 12px 0px;
       border-radius: 4px;
       width: 100%;
-      background: $primary-color;
+      background: #106B84;
       border: none;
     }
   }
@@ -198,7 +198,7 @@
   cursor: pointer;
 
   .checkboxInput {
-    accent-color: $primary-color;
+    accent-color: #106B84;
     width: 18px;
     height: 18px;
     cursor: pointer;
@@ -226,8 +226,8 @@
   }
 
   &:hover {
-    border-color: $primary-color;
-    background-color: $white;
+    border-color: #106B84;
+    background: $white;
   }
 }
 
@@ -302,7 +302,7 @@
   .removeBtn {
     @include font(16px, 400, $red-E2);
     border: none;
-    background-color: $white;
+    background: $white;
 
     @include respondTo(mobile) {
       @include font(14px, 400, $red-E2);
@@ -345,11 +345,11 @@
   }
 
   p:last-child {
-    @include font(18px, 500, $primary-color);
+    @include font(18px, 500, #106B84);
     cursor: pointer;
 
     @include respondTo(mobile) {
-      @include font(16px, 600, $primary-color);
+      @include font(16px, 600, #106B84);
     }
   }
 }
@@ -372,17 +372,17 @@
   border-radius: 8px;
   object-fit: cover;
   overflow: hidden;
-  background-color: $white;
+  background: $white;
   display: block;
   pointer-events: none;
 }
 
 .verifiedLocationContainer {
   padding: 15px;
-  background-color: $white;
+  background: $white;
   border-radius: 8px;
   margin-bottom: 20px;
-  border: 1px solid $primary-color;
+  border: 1px solid #106B84;
   transition: all 0.3s ease;
 }
 
@@ -401,19 +401,19 @@
 }
 
 .verifiedLocationTitle {
-  @include font(16px, 600, $primary-color-1);
+  @include font(16px, 600, #106B84);
   margin: 0;
 }
 
 .verifiedLocationAddress {
-  @include font(14px, 400, $primary-color);
+  @include font(14px, 400, #106B84);
   margin: 5px 0 0 0;
 }
 
 .editButton {
   @include font(14px, 500, $white);
   padding: 8px 16px;
-  background-color: $primary-color-1;
+  background: #106B84;
   border: none;
   border-radius: 6px;
   cursor: pointer;
@@ -465,7 +465,7 @@
 
     .tooltopContent {
       @include font(14px, 600, $white);
-      background-color: $grey-48;
+      background: $grey-48;
       text-align: center;
       padding: 6px 8px;
       border-radius: 2px;
@@ -495,3 +495,4 @@
     visibility: visible;
   }
 }
+

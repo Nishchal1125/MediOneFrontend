@@ -37,7 +37,7 @@
 
     .active {
         padding: 5px 20px;
-        background-color: $primary-color;
+        background-color: #106B84;
         color: $white;
 
         .standrd-text {
@@ -97,7 +97,7 @@
     background-image: url("/assets/images/header/panSelectTogg.svg");
     background-repeat: no-repeat;
     background-size: contain;
-    border: 2px solid $primary-color;
+    border: 2px solid #106B84;
     width: 25px;
     height: 25px;
 }
@@ -154,3 +154,4 @@
 .switchStandQueck .slider.round:before {
     border-radius: 50%;
 }
+

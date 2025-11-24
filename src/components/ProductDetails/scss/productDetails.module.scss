@@ -92,7 +92,7 @@
     }
 
     .active-img {
-      border: 2px solid $primary-color;
+      border: 2px solid #106B84;
     }
 
     &::-webkit-scrollbar {
@@ -163,7 +163,7 @@
   background: $delivery-days;
 
   .delivery {
-    @include font(14px, 600, $primary-color);
+    @include font(14px, 600, #106B84);
   }
 }
 
@@ -215,7 +215,7 @@
   }
 
   .productDiscountedPrice {
-    @include font(24px, 600, $primary-color);
+    @include font(24px, 600, #106B84);
 
     @include respondTo(mobile) {
       font-size: 18px;
@@ -232,9 +232,9 @@
 }
 
 .addBtn {
-  background: $primary-color;
+  background: #106B84;
   border-radius: 4px;
-  border: 1px solid $primary-color;
+  border: 1px solid #106B84;
   @include font(16px, 600, $white);
   padding: 12px 40px;
   cursor: pointer;
@@ -273,9 +273,9 @@
   gap: 8px;
 
   .notifyMeBtn {
-    background: $primary-color;
+    background: #106B84;
     border-radius: 4px;
-    border: 1px solid $primary-color;
+    border: 1px solid #106B84;
     @include font(16px, 600, $white);
     padding: 12px 40px;
     cursor: pointer;
@@ -296,3 +296,4 @@
     }
   }
 }
+

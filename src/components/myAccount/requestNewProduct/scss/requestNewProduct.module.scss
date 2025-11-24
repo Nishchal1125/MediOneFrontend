@@ -71,7 +71,7 @@
 
   .submitButton {
     @include font(16px, 600, $white);
-    background-color: $primary-color-1;
+    background-color: #106B84;
     padding: 12px 40px;
     border: none;
     border-radius: 4px;
@@ -98,7 +98,7 @@
         padding: 12px 0px;
         border-radius: 4px;
         width: 100%;
-        background: $primary-color;
+        background: #106B84;
         border: none;
       }
     }
@@ -114,3 +114,4 @@
     cursor: pointer;
   }
 }
+

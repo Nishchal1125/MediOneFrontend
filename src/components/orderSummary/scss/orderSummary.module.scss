@@ -18,25 +18,25 @@
       gap: 16px;
 
       .downloadBtnCN {
-        @include font(16px, 500, $primary-color);
+        @include font(16px, 500, #106B84);
         @include flex(row, center);
         background: $white;
-        border: 1px solid $primary-color;
+        border: 1px solid #106B84;
         border-radius: 4px;
         padding: 10px 40px;
       }
 
       .cnDropdown {
-        @include font(16px, 500, $primary-color);
+        @include font(16px, 500, #106B84);
         background: $white;
-        border: 1px solid $primary-color;
+        border: 1px solid #106B84;
         border-radius: 4px;
         padding: 10px 20px;
         cursor: pointer;
         outline: none;
 
         &:hover {
-          background: rgba($primary-color, 0.05);
+          background: rgba(#106B84, 0.05);
         }
 
         .itemOption {
@@ -141,7 +141,7 @@
         @include flex(row);
         @include font(16px, 600, $white);
         padding: 6px 20px;
-        background-color: $primary-color-1;
+        background: #106B84;
         border-radius: 4px;
         gap: 10px;
         cursor: pointer;
@@ -269,7 +269,7 @@
             white-space: nowrap;
           }
 
-          color: $primary-color-1;
+          color: #106B84;
         }
 
         .qtyGap {
@@ -282,7 +282,7 @@
           @include flex(column, space-between, flex-end);
 
           @include respondTo(mobile) {
-            @include font(16px, 600, $primary-color);
+            @include font(16px, 600, #106B84);
             white-space: nowrap;
           }
         }
@@ -336,7 +336,7 @@
 
               .tooltopContent {
                 @include font(14px, 600, $white);
-                background-color: $grey-48;
+                background: $grey-48;
                 text-align: center;
                 padding: 6px 8px;
                 border-radius: 2px;
@@ -374,7 +374,7 @@
         }
 
         &.free {
-          @include font(16px, 600, $primary-color-1);
+          @include font(16px, 600, #106B84);
         }
 
         @include respondTo(mobile) {
@@ -415,7 +415,7 @@
   .downloadBtn {
     @include font(16px, 500, $white);
     @include flex(row, center);
-    background: $primary-color-1;
+    background: #106B84;
     border: none;
     border-radius: 4px;
     padding: 10px 40px;
@@ -446,15 +446,15 @@
       width: 100%;
       border-radius: 0;
       z-index: 100;
-      background-color: $white;
+      background: $white;
       box-shadow: 0px -2px 4px 0px $shadow-1;
       gap: 16px;
 
       .downloadBtnCN {
-        @include font(14px, 600, $primary-color);
+        @include font(14px, 600, #106B84);
         padding: 12px 30px;
-        background-color: $white;
-        border: 1px solid $primary-color;
+        background: $white;
+        border: 1px solid #106B84;
         border-radius: 4px;
         cursor: pointer;
         outline: none;
@@ -462,7 +462,7 @@
         text-align: center;
 
         &:hover {
-          background: rgba($primary-color, 0.05);
+          background: rgba(#106B84, 0.05);
         }
 
         option {
@@ -479,7 +479,7 @@
 
       .selectWrapper {
         flex: 1;
-        border: 1px solid $primary-color;
+        border: 1px solid #106B84;
         border-radius: 4px;
         overflow: hidden;
         background: $white;
@@ -490,7 +490,7 @@
           border: none;
           background: transparent;
           font-size: 14px;
-          color: $primary-color;
+          color: #106B84;
         }
       }
     }
@@ -499,7 +499,7 @@
 
 .selectWrapper {
   flex: 1;
-  border: 1px solid $primary-color;
+  border: 1px solid #106B84;
   border-radius: 4px;
   overflow: hidden;
   background: $white;
@@ -509,7 +509,7 @@
     padding: 12px 20px;
     border: none;
     background: transparent;
-    @include font(14px, 400, $primary-color);
+    @include font(14px, 400, #106B84);
   }
 }
 
@@ -617,3 +617,5 @@
     background-position: 200% 0;
   }
 }
+
+
