@@ -59,7 +59,7 @@
   }
 
   .refferal {
-    @include font(16px, 500, #106B84);
+    @include font(16px, 500,$primary-color);
     @include flex("", flex-end);
     width: 100%;
     margin-top: 8px;
@@ -69,7 +69,7 @@
     }
 
     @include respondTo(mobile) {
-      @include font(14px, 500, #106B84);
+      @include font(14px, 500,$primary-color);
     }
   }
 
@@ -172,10 +172,10 @@
     }
 
     .verifyBtn {
-      @include font(16px, 600, #106B84);
+      @include font(16px, 600,$primary-color);
       padding: 8px 25px;
       background: $white;
-      border: 1px solid #106B84;
+      border: 1px solid$primary-color;
       border-radius: 4px;
       cursor: pointer;
     }
@@ -196,7 +196,7 @@
     @include font(16px, 600, $white);
     margin-top: 20px;
     cursor: pointer;
-    background-color: #106B84;
+    background-color:$primary-color;
     border-radius: 4px;
     padding: 12px 0px;
     width: 100%;
@@ -210,7 +210,7 @@
   }
 
   .linkBtn {
-    @include font(16px, 500, #106B84);
+    @include font(16px, 500,$primary-color);
     background: none;
     border: none;
     cursor: pointer;
@@ -246,7 +246,7 @@
     gap: 8px;
 
     .consent-tick {
-      accent-color: #106B84;
+      accent-color:$primary-color;
       cursor: pointer;
     }
 

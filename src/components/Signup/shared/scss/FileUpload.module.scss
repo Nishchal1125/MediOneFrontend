@@ -1,28 +1,28 @@
 @import "../../../../styles/variables.scss";
 
 .upload-container {
-  margin-bottom: 12px;
+  margin-bottom: 8px;
 }
 
 .upload-area {
   border: 2px dashed $grey-D9;
   border-radius: 8px;
-  padding: 16px;
+  padding: 12px;
   text-align: center;
   cursor: pointer;
   transition: all 0.3s ease;
   background: $white;
-  min-height: 80px;
+  min-height: 70px;
   @include flex(column, center, center);
   
   &:hover {
-    border-color: #0C728A;
-    background: rgba(12, 114, 138, 0.02);
+    border-color:$primary-color;
+    background: rgba(16, 107, 132, 0.02);
   }
   
   &.drag-active {
-    border-color: #0C728A;
-    background: rgba(12, 114, 138, 0.05);
+    border-color:$primary-color;
+    background: rgba(16, 107, 132, 0.05);
   }
   
   &.error {
@@ -40,25 +40,25 @@
 }
 
 .upload-icon {
-  font-size: 32px;
-  margin-bottom: 8px;
+  font-size: 28px;
+  margin-bottom: 6px;
   opacity: 0.6;
 }
 
 .upload-text {
-  @include font(16px, 500, $black);
-  margin-bottom: 4px;
+  @include font(14px, 500, $black);
+  margin-bottom: 2px;
 }
 
 .upload-subtext {
-  @include font(14px, 400, $grey-8C);
+  @include font(13px, 400, $grey-8C);
 }
 
 .uploaded-file {
   @include flex(row, center, center);
-  gap: 12px;
-  padding: 12px;
-  background: rgba(12, 114, 138, 0.05);
+  gap: 10px;
+  padding: 10px;
+  background: rgba(16, 107, 132, 0.05);
   border-radius: 8px;
   
   .file-icon {

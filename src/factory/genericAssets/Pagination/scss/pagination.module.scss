@@ -62,7 +62,7 @@
     }
 
     &.active .page-link {
-      background: #106B84;
+      background:$primary-color;
       color: $white !important;
       font-weight: bold;
     }

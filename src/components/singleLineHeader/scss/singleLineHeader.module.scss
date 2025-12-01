@@ -104,7 +104,7 @@
   .new-outlet-btn {
     @include flex(row, space-between, center);
     gap: 8px;
-    background-color: #106B84;
+    background-color:$primary-color;
     @include font(14px, 600, $white);
     padding: 6px 12px;
     text-align: center;
@@ -179,7 +179,7 @@
       cursor: pointer;
 
       .see-less-text {
-        @include font(12px, 500, #106B84);
+        @include font(12px, 500,$primary-color);
       }
     }
   }

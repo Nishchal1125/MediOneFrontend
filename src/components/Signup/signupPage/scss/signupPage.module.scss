@@ -6,9 +6,10 @@
 }
 
 .page-title {
-  @include font(26px, 600, #0C728A);
-  margin-bottom: 18px;
+  @include font(22px, 600,$primary-color);
+  margin-bottom: 12px;
   position: relative;
+  flex-shrink: 0;
   
   &::after {
     content: '';
@@ -17,41 +18,46 @@
     left: 0;
     width: 35px;
     height: 2px;
-    background: linear-gradient(90deg, #0C728A, #5fb3c1);
+    background: linear-gradient(90deg,$primary-color, #5fb3c1);
     border-radius: 2px;
   }
   
   @include respondTo(mobile) {
-    @include font(22px, 600, #0C728A);
-    margin-bottom: 16px;
+    @include font(20px, 600,$primary-color);
+    margin-bottom: 14px;
   }
 }
 
 .form-content {
   flex: 1;
   margin-bottom: 12px;
+  overflow: visible;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
 }
 
 .section-label {
-  @include font(16px, 600, #0C728A);
-  margin-bottom: 8px;
-  margin-top: 4px;
+  @include font(14px, 600,$primary-color);
+  margin-bottom: 4px;
+  margin-top: 0;
   display: block;
 }
 
 .proceed-btn {
   width: 100%;
-  padding: 18px 24px;
-  background: linear-gradient(135deg, #0C728A 0%, #094a5a 100%);
+  padding: 12px 24px;
+  background: linear-gradient(135deg,$primary-color 0%, #0a4a57 100%);
   color: $white;
   border: none;
-  border-radius: 12px;
-  @include font(16px, 600);
+  border-radius: 10px;
+  @include font(15px, 600);
   cursor: pointer;
   transition: all 0.3s ease;
-  margin-top: auto;
+  margin-top: 0;
   position: relative;
   overflow: hidden;
+  flex-shrink: 0;
   
   &::before {
     content: '';
@@ -65,9 +71,9 @@
   }
   
   &:hover {
-    background: linear-gradient(135deg, #094a5a 0%, #0C728A 100%);
+    background: linear-gradient(135deg, #0a4a57 0%,$primary-color 100%);
     transform: translateY(-2px);
-    box-shadow: 0 8px 25px rgba(12, 114, 138, 0.3);
+    box-shadow: 0 8px 25px rgba(16, 107, 132, 0.3);
     
     &::before {
       left: 100%;

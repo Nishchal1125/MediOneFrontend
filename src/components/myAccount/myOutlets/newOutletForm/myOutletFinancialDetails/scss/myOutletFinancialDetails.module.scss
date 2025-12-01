@@ -84,7 +84,7 @@
 }
 
 .addressTypeButton:hover {
-  background: #106B84;
+  background:$primary-color;
 
   .addressFieldContent {
     color: $white;
@@ -104,7 +104,7 @@
 
 .submitButton {
   @include font(16px, 600, $white);
-  background-color: #106B84;
+  background-color:$primary-color;
   padding: 12px 40px;
   border: none;
   border-radius: 4px;

@@ -108,7 +108,7 @@
 
         .allName {
           @include respondTo(mobile) {
-            @include font(14px, 600, #106B84);
+            @include font(14px, 600,$primary-color);
           }
         }
 
@@ -123,7 +123,7 @@
             border-right: none;
 
             .itemName {
-              @include font(14px, 600, #106B84);
+              @include font(14px, 600,$primary-color);
             }
 
             .imgWrapper {

@@ -146,7 +146,7 @@ const DocumentPage: React.FC<DocumentPageProps> = ({ setStep, formData, onDataCh
 
   return (
     <div className={styles["document-page"]}>
-      <h3 className={styles["page-title"]}>Add Documents</h3>
+      {/* <h3 className={styles["page-title"]}>Add Documents</h3> */}
 
       <div className={styles["form-content"]}>
         <div className={styles["section"]}>

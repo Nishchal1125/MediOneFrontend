@@ -82,12 +82,12 @@
     }
 
     .heading1 {
-      @include font(20px, 600, #106B84);
+      @include font(20px, 600,$primary-color);
       margin-top: 20px;
       margin-bottom: 8px;
 
       @include respondTo(mobile) {
-        @include font(18px, 700, #106B84);
+        @include font(18px, 700,$primary-color);
       }
     }
 
@@ -348,14 +348,14 @@
     }
 
     .contact-button {
-      @include font(14px, 700, #106B84);
+      @include font(14px, 700,$primary-color);
       padding: 10px 100px;
       border: none;
       border-radius: 4px;
       margin-top: 30px;
 
       @include respondTo(mobile) {
-        @include font(14px, 500, #106B84);
+        @include font(14px, 500,$primary-color);
         padding: 10px 50px;
         margin-top: 16px;
       }

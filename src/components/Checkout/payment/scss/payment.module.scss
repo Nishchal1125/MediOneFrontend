@@ -30,7 +30,7 @@
         }
 
         .offer {
-          @include font(14px, 600, #106B84);
+          @include font(14px, 600,$primary-color);
         }
       }
     }
@@ -104,7 +104,7 @@
       }
 
       .view {
-        @include font(16px, 600, #106B84);
+        @include font(16px, 600,$primary-color);
         cursor: pointer;
       }
     }
@@ -112,7 +112,7 @@
 
   .paymentBtn {
     width: 100%;
-    background: #106B84;
+    background:$primary-color;
     @include font(16px, 600, $white);
     padding: 10px 40px 9px 40px;
     border: none;
@@ -123,7 +123,7 @@
     margin-top: 24px;
 
     &:hover {
-      background-color: #106B84;
+      background-color:$primary-color;
     }
 
     &:active {

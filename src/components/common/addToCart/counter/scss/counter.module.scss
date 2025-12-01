@@ -2,14 +2,14 @@
 
 .cartUpdateCounter {
     @include flex(row, center, stretch);
-    border: 2px solid #106B84;
+    border: 2px solid$primary-color;
     border-radius: 4px;
 
     .minusAction {
         padding: 12px 15px;
         cursor: pointer;
         @include flex(row, center, center);
-        background-color: #106B84;
+        background-color:$primary-color;
 
         @include respondTo(mobile) {
             padding: 8px;

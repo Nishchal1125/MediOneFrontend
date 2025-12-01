@@ -26,7 +26,7 @@
       width: 100%;
       padding: 16px 40px;
       border-radius: 8px; // smoother edges
-      background: #106B84;
+      background:$primary-color;
       @include font(16px, 600, $white);
       outline: none;
       border: none;
@@ -64,7 +64,7 @@
 //       width: 100%;
 //       padding: 1rem 2rem; // 16px 40px -> rem
 //       border-radius: 8px;
-//       background: #106B84;
+//       background:$primary-color;
 //       @include font(1rem, 600, $white); // 16px -> rem
 //       outline: none;
 //       border: none;

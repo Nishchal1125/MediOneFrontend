@@ -27,7 +27,7 @@
     .newOutletButton {
       @include flex(row, space-between, center);
       @include font(14px, 600, $white);
-      background-color: #106B84;
+      background-color:$primary-color;
       padding: 4px 8px;
       color: $white;
       border: none;
@@ -83,9 +83,9 @@
         padding-bottom: 12px;
 
         .outletEditButton {
-          @include font(14px, 500, #106B84);
+          @include font(14px, 500,$primary-color);
           @include flex(row, center, center);
-          border: 1px solid #106B84;
+          border: 1px solid$primary-color;
           border-radius: 4px;
           padding: 6px 12px;
           background-color: $white;

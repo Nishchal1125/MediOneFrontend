@@ -38,7 +38,7 @@
       }
 
       &.active {
-        background-color: #106B84;
+        background-color:$primary-color;
         color: $white;
         animation-timing-function: ease-out;
         animation-duration: 300ms;

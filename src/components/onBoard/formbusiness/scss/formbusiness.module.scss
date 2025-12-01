@@ -24,7 +24,7 @@
     }
 
     &.completed {
-      background: #106B84;
+      background:$primary-color;
     }
   }
 
@@ -50,14 +50,14 @@
     }
 
     &.active {
-      background: #106B84;
+      background:$primary-color;
       color: $white;
       cursor: default;
-      box-shadow: 0px 0px 12px -1px #106B84;
+      box-shadow: 0px 0px 12px -1px$primary-color;
     }
 
     &.completed {
-      background: #106B84;
+      background:$primary-color;
       color: $white;
       cursor: default;
       opacity: 0.8;
@@ -79,12 +79,12 @@
     }
 
     &.active {
-      color: #106B84;
+      color:$primary-color;
       cursor: default;
     }
 
     &.completed {
-      color: #106B84;
+      color:$primary-color;
       cursor: default;
       opacity: 0.8;
     }

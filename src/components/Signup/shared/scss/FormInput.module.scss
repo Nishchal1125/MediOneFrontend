@@ -1,23 +1,23 @@
 @import "../../../../styles/variables.scss";
 
 .input-container {
-  margin-bottom: 12px;
+  margin-bottom: 8px;
 }
 
 .form-input {
   width: 100%;
-  padding: 16px 20px;
+  padding: 12px 16px;
   border: 1.5px solid $grey-D9;
   border-radius: 8px;
-  font-size: 16px;
+  font-size: 15px;
   font-weight: 400;
   color: $black;
   background: $white;
   transition: all 0.3s ease;
   
   &:focus {
-    border-color: #0C728A;
-    box-shadow: 0 0 0 3px rgba(12, 114, 138, 0.1);
+    border-color:$primary-color;
+    box-shadow: 0 0 0 3px rgba(16, 107, 132, 0.1);
   }
   
   &::placeholder {

@@ -39,10 +39,10 @@
     }
 
     :global(.swiper-pagination-bullet-active) {
-      background: #106B84 !important;
+      background:$primary-color !important;
       width: 10px !important;
       height: 10px !important;
-      border: 3px solid #106B84 !important;
+      border: 3px solid$primary-color !important;
       border-radius: 16px !important;
       box-shadow: 0 4px 16px rgba(28, 96, 72, 0.6) !important;
 
@@ -407,7 +407,7 @@
 }
 
 .collectionHead {
-  @include font(32px, 700, #106B84);
+  @include font(32px, 700,$primary-color);
   margin-bottom: 24px;
   margin-top: 10px;
 

@@ -48,7 +48,7 @@
       background: $white;
 
       .heading {
-        @include font(14px, 600, #106B84);
+        @include font(14px, 600,$primary-color);
         text-align: left;
         padding: 20px 20px;
         white-space: nowrap;
@@ -148,7 +148,7 @@
 
         .paid {
           padding: 4px 0px;
-          @include font(14px, 500, #106B84);
+          @include font(14px, 500,$primary-color);
         }
 
         .amount {

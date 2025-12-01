@@ -25,11 +25,13 @@ import {
   eventName,
   userAttributes,
 } from "@/factory/webengage/eventNameConstants";
+import { useRouter } from "next/navigation";
 
 const OTPPage = ({ handleShow, setPageName, phoneNumber }) => {
   const [seconds, setSeconds] = useState(30);
   const isMobile = __isMobile();
   const { setLoading } = useLoading();
+  const router = useRouter();
   const FMCToken = getCookie(DIT_Config.FCM_TOKEN);
   const deviceId = getCookie(DIT_Config.DEVICE_ID);
   const code = getCookie(DIT_Config.COUNTRY_CODE);
@@ -110,7 +112,7 @@ const OTPPage = ({ handleShow, setPageName, phoneNumber }) => {
             // ref_code: referralCode || "",
           });
           handleShow();
-          if (isMobile) window.location.href = "/";
+          router.push("/signup");
         } else if (res?.message?.toLowerCase() === "invalid otp") {
           formik.setFieldError("otp", "Invalid OTP");
         } else {

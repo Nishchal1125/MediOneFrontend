@@ -18,18 +18,18 @@
       gap: 16px;
 
       .downloadBtnCN {
-        @include font(16px, 500, #106B84);
+        @include font(16px, 500,$primary-color);
         @include flex(row, center);
         background: $white;
-        border: 1px solid #106B84;
+        border: 1px solid$primary-color;
         border-radius: 4px;
         padding: 10px 40px;
       }
 
       .cnDropdown {
-        @include font(16px, 500, #106B84);
+        @include font(16px, 500,$primary-color);
         background: $white;
-        border: 1px solid #106B84;
+        border: 1px solid$primary-color;
         border-radius: 4px;
         padding: 10px 20px;
         cursor: pointer;
@@ -141,7 +141,7 @@
         @include flex(row);
         @include font(16px, 600, $white);
         padding: 6px 20px;
-        background: #106B84;
+        background:$primary-color;
         border-radius: 4px;
         gap: 10px;
         cursor: pointer;
@@ -269,7 +269,7 @@
             white-space: nowrap;
           }
 
-          color: #106B84;
+          color:$primary-color;
         }
 
         .qtyGap {
@@ -282,7 +282,7 @@
           @include flex(column, space-between, flex-end);
 
           @include respondTo(mobile) {
-            @include font(16px, 600, #106B84);
+            @include font(16px, 600,$primary-color);
             white-space: nowrap;
           }
         }
@@ -374,7 +374,7 @@
         }
 
         &.free {
-          @include font(16px, 600, #106B84);
+          @include font(16px, 600,$primary-color);
         }
 
         @include respondTo(mobile) {
@@ -415,7 +415,7 @@
   .downloadBtn {
     @include font(16px, 500, $white);
     @include flex(row, center);
-    background: #106B84;
+    background:$primary-color;
     border: none;
     border-radius: 4px;
     padding: 10px 40px;
@@ -451,10 +451,10 @@
       gap: 16px;
 
       .downloadBtnCN {
-        @include font(14px, 600, #106B84);
+        @include font(14px, 600,$primary-color);
         padding: 12px 30px;
         background: $white;
-        border: 1px solid #106B84;
+        border: 1px solid$primary-color;
         border-radius: 4px;
         cursor: pointer;
         outline: none;
@@ -479,7 +479,7 @@
 
       .selectWrapper {
         flex: 1;
-        border: 1px solid #106B84;
+        border: 1px solid$primary-color;
         border-radius: 4px;
         overflow: hidden;
         background: $white;
@@ -490,7 +490,7 @@
           border: none;
           background: transparent;
           font-size: 14px;
-          color: #106B84;
+          color:$primary-color;
         }
       }
     }
@@ -499,7 +499,7 @@
 
 .selectWrapper {
   flex: 1;
-  border: 1px solid #106B84;
+  border: 1px solid$primary-color;
   border-radius: 4px;
   overflow: hidden;
   background: $white;
@@ -509,7 +509,7 @@
     padding: 12px 20px;
     border: none;
     background: transparent;
-    @include font(14px, 400, #106B84);
+    @include font(14px, 400,$primary-color);
   }
 }
 

@@ -90,7 +90,7 @@ const SignupPage: React.FC<SignupPageProps> = ({ setStep, formData, onDataChange
 
   return (
     <div className={styles["signup-page"]}>
-      <h3 className={styles["page-title"]}>Business Details</h3>
+      {/* <h3 className={styles["page-title"]}>Business Details</h3> */}
 
       <div className={styles["form-content"]}>
         <FormSelect

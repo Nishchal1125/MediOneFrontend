@@ -18,7 +18,7 @@
       }
 
       p {
-        @include font(20px, 600, #106B84);
+        @include font(20px, 600,$primary-color);
         cursor: pointer;
       }
     }
@@ -73,13 +73,13 @@
     .requestBtnContainer {
       width: 100%;
       border-radius: 4px;
-      background: #106B84;
+      background:$primary-color;
 
       .requestBtn {
         @include font(16px, 600, $white);
         padding: 16px 0px;
         text-align: center;
-        background: #106B84;
+        background:$primary-color;
         border: none;
         cursor: pointer;
       }

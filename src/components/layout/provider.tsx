@@ -117,7 +117,7 @@ const Provider = (props: ProviderProps) => {
       {["Windows", "Android"].includes(deviceInfo?.name) && (
         <PushNotification />
       )}
-      {!isFromApp() && <Footer />}
+      {!isFromApp() && pathname !== "/signup" && !pathname.startsWith("/onboard") && <Footer />}
       {showBottomMenu && <StickyMobileMenu />}
     </div>
   );

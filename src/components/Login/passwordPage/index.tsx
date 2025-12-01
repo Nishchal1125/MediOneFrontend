@@ -7,11 +7,13 @@ import { useState } from "react";
 import * as Yup from "yup";
 import { useLoading } from "@/factory/genericAssets/Loader/loadingContext";
 import { useToast } from "@/factory/genericAssets/Toast";
+import { useRouter } from "next/navigation";
 
 const PasswordPage = ({ setPageName, phoneNumber, handleShow, userData }) => {
   const isMobile = __isMobile();
   const { setLoading } = useLoading();
   const showToast = useToast();
+  const router = useRouter();
 
   const formik = useFormik({
     initialValues: {
@@ -29,6 +31,7 @@ const PasswordPage = ({ setPageName, phoneNumber, handleShow, userData }) => {
         setLoading(false);
         showToast("Login successful!", "success");
         handleShow();
+        router.push("/signup");
       }, 2000);
     },
   });

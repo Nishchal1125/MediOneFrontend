@@ -3,30 +3,30 @@
 .signup-container {
   display: flex;
   width: 100%;
-  background: #0C728A;
-  height: 100%;
-  border-radius: 16px;
+  background:$primary-color;
+  height: 100vh;
+  border-radius: 0;
   overflow: hidden;
-  min-height: 650px;
-  max-height: 700px;
-  box-shadow: 0 20px 60px rgba(12, 114, 138, 0.3), 0 8px 25px rgba(0, 0, 0, 0.1);
+  min-height: 100vh;
+  max-height: 100vh;
+  box-shadow: none;
 
   @include respondTo(mobile) {
     flex-direction: column;
-    height: auto;
-    min-height: 500px;
-    max-height: none;
-    border-radius: 12px;
-    box-shadow: 0 10px 30px rgba(12, 114, 138, 0.2);
+    height: 100vh;
+    min-height: 100vh;
+    max-height: 100vh;
+    border-radius: 0;
+    box-shadow: none;
   }
 }
 
 /***** LEFT PANE *****/
 .left-pane {
-  width: 32%;
-  padding: 40px 25px;
+  width: 35%;
+  padding: 50px 40px;
   color: #fff;
-  background: linear-gradient(180deg, #0C728A 0%, #094a5a 100%);
+  background: linear-gradient(180deg,$primary-color 0%,$primary-color 100%);
   position: relative;
   overflow: hidden;
 
@@ -123,13 +123,18 @@
   display: flex;
   align-items: center;
   font-size: 18px;
-  padding: 20px 0;
+  padding: 0;
+  margin-bottom: 158px;
   position: relative;
   transition: all 0.3s ease;
 
+  &:last-child {
+    margin-bottom: 0;
+  }
+
   @include respondTo(mobile) {
     font-size: 16px;
-    padding: 14px 0;
+    margin-bottom: 140px;
   }
 
   // Temporary CSS line fallback
@@ -138,16 +143,16 @@
       content: '';
       position: absolute;
       left: 10px;
-      top: 48px;
+      top: 30px;
       width: 2px;
-      height: 40px;
+      height: 160px;
       background: rgba(255, 255, 255, 0.3);
       border: 1px dashed rgba(255, 255, 255, 0.5);
       transition: all 0.3s ease;
 
       @include respondTo(mobile) {
-        top: 42px;
-        height: 36px;
+        top: 28px;
+        height: 120px;
         left: 9px;
       }
     }
@@ -157,21 +162,21 @@
 .stepperLine {
   position: absolute;
   left: 10px;
-  top: 48px;
+  top: 30px;
   width: 2px;
-  height: 40px;
+  height: 160px;
   z-index: 2;
   
   @include respondTo(mobile) {
-    top: 42px;
-    height: 36px;
+    top: 28px;
+    height: 120px;
     left: 9px;
   }
   
   img {
     width: 100% !important;
     height: 100% !important;
-    object-fit: contain;
+    object-fit: stretch !important;
     display: block;
   }
 }
@@ -247,44 +252,39 @@
 
 /***** RIGHT PANE *****/
 .right-pane {
-  width: 68%;
-  padding: 50px 60px;
-  background: $white;
+  width: 65%;
+  padding: 50px;
+  background:$primary-color;
   position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
 
   @include respondTo(mobile) {
     width: 100%;
     padding: 40px 24px;
   }
 
-  &::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 4px;
-    height: 100%;
-    background: linear-gradient(180deg, #0C728A 0%, #094a5a 100%);
-    
-    @include respondTo(mobile) {
-      display: none;
-    }
-  }
 }
 
 .card {
   background: white;
-  height: 100%;
+  width: 100%;
+  max-width: 100%;
+  height: calc(100vh - 100px);
   display: flex;
   flex-direction: column;
-  max-height: 580px;
+  padding: 40px 50px;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
   overflow: hidden;
-  padding-left: 15px;
 
   @include respondTo(mobile) {
-    max-height: none;
-    overflow-y: visible;
-    padding-left: 0;
+    max-height: 100%;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 24px;
+    overflow-y: auto;
   }
 }
 

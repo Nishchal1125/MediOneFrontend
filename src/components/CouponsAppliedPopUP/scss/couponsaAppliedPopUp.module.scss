@@ -34,7 +34,7 @@
       }
     }
     .couponApplied {
-      @include font(14px, 600, #106B84);
+      @include font(14px, 600,$primary-color);
     }
     .notValiedCoupon {
       @include font(14px, 600, $red-E2);
@@ -128,9 +128,9 @@
                   }
                 }
                 .copied {
-                  @include font(18px, 500, #106B84);
+                  @include font(18px, 500,$primary-color);
                   @include respondTo(mobile) {
-                    @include font(16px, 500, #106B84);
+                    @include font(16px, 500,$primary-color);
                   }
                 }
                 .copiedBtn {
@@ -143,10 +143,10 @@
           }
 
           .saveUpTo {
-            @include font(16px, 500, #106B84);
+            @include font(16px, 500,$primary-color);
 
             @include respondTo(mobile) {
-              @include font(12px, 500, #106B84);
+              @include font(12px, 500,$primary-color);
             }
           }
 
@@ -165,18 +165,18 @@
   .applyImage {
     gap: 8px;
     cursor: pointer;
-    @include font(24px, 600, #106B84);
+    @include font(24px, 600,$primary-color);
 
     @include respondTo(mobile) {
-      @include font(20px, 600, #106B84);
+      @include font(20px, 600,$primary-color);
     }
     .applyRemove {
-      @include font(20px , 600 , #106B84);
+      @include font(20px , 600 ,$primary-color);
       @include respondTo(mobile) {
         @include flex(row, center, center);
 
-        @include font(14px, 600, #106B84);
-        border: 1px solid #106B84;
+        @include font(14px, 600,$primary-color);
+        border: 1px solid$primary-color;
         padding: 4px 24px;
         border-radius: 16px;
       }
@@ -213,7 +213,7 @@
     }
 
     .applyBtn {
-      background: #106B84;
+      background:$primary-color;
       @include font(16px, 600, $white);
       padding: 14px 40px;
       border: none;
@@ -228,7 +228,7 @@
 
       @include respondTo(mobile) {
         padding: 12px;
-        @include font(16px, 600, #106B84);
+        @include font(16px, 600,$primary-color);
         border: none;
         background: transparent;
       }

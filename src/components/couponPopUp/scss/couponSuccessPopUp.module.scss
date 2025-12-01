@@ -58,7 +58,7 @@
   }
 
   .thanks {
-    @include font(16px, 700, #106B84);
+    @include font(16px, 700,$primary-color);
     margin-top: 24px;
   }
 }

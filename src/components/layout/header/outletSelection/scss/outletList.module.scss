@@ -15,7 +15,7 @@
     .request_new_outlet {
         @include font(14px, 600, $white);
         border: none;
-        background: #106B84;
+        background:$primary-color;
         border-radius: 4px;
         padding: 7px 28px;
 
@@ -101,7 +101,7 @@
     }
 
     .outlet-active {
-        border: 1.5px solid #106B84;
+        border: 1.5px solid$primary-color;
     }
 
     .outlet-inactive {

@@ -10,7 +10,6 @@ import { DIT_Config } from "@/config";
 import styles from "../scss/profile.module.scss";
 import { getCookie, getImage, showErrorPopup } from "@/factory/DIT";
 import LoginModal from "@/components/Login";
-import SignupModal from "@/components/Signup";
 
 import Modal from "@/factory/genericAssets/Modal/modal";
 import LogoutConfirmationPopUp from "@/components/logoutConfirmationPopUp";
@@ -19,6 +18,7 @@ import Support from "@/components/myAccount/support";
 import { useDataStore } from "@/api/store/store";
 import { trackEvent } from "@/factory/webengage/webengage";
 import { eventName } from "@/factory/webengage/eventNameConstants";
+import { useRouter } from "next/navigation";
 
 type ProfileTypeProps = {
   isMobile: boolean;
@@ -35,6 +35,7 @@ const Profile = ({ isMobile }: ProfileTypeProps) => {
   const [pageName, setPageName] = useState("");
   const notificationCount = useDataStore((store) => store?.NotificationCounter);
   const { setNotificationCount } = useDataStore();
+  const router = useRouter();
 
   const handleShow = () => {
     setShow(false);
@@ -130,9 +131,7 @@ const Profile = ({ isMobile }: ProfileTypeProps) => {
     <div
       className={styles["loginBtn1"]}
       onClick={() => {
-        setModalName("Signup");
-
-        setShow(true);
+        router.push("/signup");
       }}
       role="button"
     >
@@ -293,12 +292,7 @@ const Profile = ({ isMobile }: ProfileTypeProps) => {
         />
       )}
 
-      {show && modalName === "Signup" && (
-  <SignupModal
-    isOpen={show}
-    handleShow={handleShow}
-  />
-)}
+
       {/* {show && modalName === "delete account" && (
         <DeleteAccount
           show={show}

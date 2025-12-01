@@ -46,7 +46,7 @@
       .editBtn {
         @include font(14px, 600, $white);
         padding: 8px 16px;
-        background-color: #106B84;
+        background-color:$primary-color;
         border-radius: 4px;
         border: none;
       }
@@ -127,9 +127,9 @@
   }
 
   .liftButton.activeLift {
-    background-color: #106B84;
+    background-color:$primary-color;
     @include font(16px, 500, $white);
-    border-color: #106B84;
+    border-color:$primary-color;
   }
 
   @include respondTo(mobile) {
@@ -149,7 +149,7 @@
         padding: 12px 0px;
         border-radius: 4px;
         width: 100%;
-        background: #106B84;
+        background:$primary-color;
         border: none;
       }
     }

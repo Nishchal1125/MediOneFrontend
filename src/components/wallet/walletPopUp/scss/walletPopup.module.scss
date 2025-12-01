@@ -38,7 +38,7 @@
     }
 
     .amount{
-      @include font(32px, 700, #106B84);
+      @include font(32px, 700,$primary-color);
     }
 
     .msg{

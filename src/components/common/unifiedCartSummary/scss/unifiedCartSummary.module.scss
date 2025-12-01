@@ -40,7 +40,7 @@
       margin: 16px 0;
 
       .savingText {
-        @include font(16px, 700, #106B84);
+        @include font(16px, 700,$primary-color);
 
         @include respondTo(mobile) {
           @include font(14px, 700);
@@ -53,10 +53,10 @@
       padding: 8px 16px;
       background: $light-color-01;
       margin-bottom: 16px;
-      @include font(14px, 700, #106B84);
+      @include font(14px, 700,$primary-color);
 
       @include respondTo(mobile) {
-        @include font(12px, 700, #106B84);
+        @include font(12px, 700,$primary-color);
         text-align: center;
       }
     }
@@ -97,7 +97,7 @@
         }
 
         .freeDelivery {
-          color: #106B84;
+          color:$primary-color;
         }
       }
 
@@ -122,7 +122,7 @@
 
   .checkoutBtnContainer {
     width: 100%;
-    background: #106B84;
+    background:$primary-color;
     padding: 10px 0;
     text-align: center;
     border-radius: 4px;
@@ -145,7 +145,7 @@
     }
 
     &:hover {
-      background: #106B84;
+      background:$primary-color;
     }
 
     &:active {
@@ -180,7 +180,7 @@
 
   .checkoutBtnMobile {
     width: 100%;
-    background: #106B84;
+    background:$primary-color;
     padding: 12px;
     text-align: center;
     border-radius: 4px;
@@ -190,7 +190,7 @@
     transition: all 0.3s ease;
 
     &:hover {
-      background: #106B84;
+      background:$primary-color;
     }
 
     &:active {

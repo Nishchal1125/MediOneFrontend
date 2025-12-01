@@ -175,11 +175,11 @@
               }
 
               .deliveryTommorrowText {
-                @include font(18px, 600, #106B84);
+                @include font(18px, 600,$primary-color);
                 padding-left: 16px;
 
                 @include respondTo(mobile) {
-                  @include font(14px, 700, #106B84);
+                  @include font(14px, 700,$primary-color);
                 }
               }
 
@@ -386,7 +386,7 @@
 
                 .quantityControls {
                   @include flex(row, center, center);
-                  border: 1px solid #106B84;
+                  border: 1px solid$primary-color;
                   border-radius: 4px;
                   overflow: hidden;
                   flex-shrink: 0;
@@ -397,7 +397,7 @@
 
                   .minusButton,
                   .plusButton {
-                    background-color: #106B84;
+                    background-color:$primary-color;
                     border: none;
                     padding: 6px 8px;
                     @include flex(row, center, center);
@@ -430,13 +430,13 @@
 
                 .priceContainer {
                   .price {
-                    @include font(16px, 700, #106B84);
+                    @include font(16px, 700,$primary-color);
                     margin: 0;
                     text-align: right;
                     white-space: nowrap;
 
                     @include respondTo(mobile) {
-                      @include font(16px, 600, #106B84);
+                      @include font(16px, 600,$primary-color);
                     }
                   }
                 }

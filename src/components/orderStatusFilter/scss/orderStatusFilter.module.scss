@@ -46,7 +46,7 @@
       }
 
       .clearAll {
-        @include font(16px, 500, #106B84);
+        @include font(16px, 500,$primary-color);
         cursor: pointer;
       }
     }
@@ -72,7 +72,7 @@
         }
 
         .radioBtn {
-          accent-color: #106B84;
+          accent-color:$primary-color;
         }
       }
     }
@@ -84,7 +84,7 @@
         @include font(16px, 600, $white);
         width: 100%;
         padding: 9px;
-        background: #106B84;
+        background:$primary-color;
         border: none;
         border-radius: 4px;
         cursor: pointer;

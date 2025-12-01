@@ -31,7 +31,7 @@
     }
 
     &.open {
-      border-color: #106B84;
+      border-color:$primary-color;
     }
   }
 
@@ -69,7 +69,7 @@
       }
 
       .clearAll {
-        @include font(16px, 500, #106B84);
+        @include font(16px, 500,$primary-color);
         cursor: pointer;
       }
     }
@@ -98,7 +98,7 @@
         z-index: 1;
 
         &:hover {
-          color: #106B84;
+          color:$primary-color;
         }
 
         @include respondTo(mobile) {
@@ -106,11 +106,11 @@
         }
 
         &.activeSection {
-          @include font(16px, 600, #106B84);
-          border-right: #106B84 #106B84;
+          @include font(16px, 600,$primary-color);
+          border-right:$primary-color$primary-color;
 
           @include respondTo(mobile) {
-            @include font(14px, 600, #106B84);
+            @include font(14px, 600,$primary-color);
           }
         }
       }
@@ -144,7 +144,7 @@
 
         .checkBox {
           cursor: pointer;
-          accent-color: #106B84;
+          accent-color:$primary-color;
         }
       }
     }
@@ -157,7 +157,7 @@
       @include font(16px, 600, $white);
       width: 100%;
       padding: 9px;
-      background: #106B84;
+      background:$primary-color;
       border: none;
       border-radius: 4px;
       cursor: pointer;
